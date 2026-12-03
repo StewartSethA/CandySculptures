@@ -1,0 +1,9 @@
+id,product,length_mm,width_mm,height_mm,package_price_usd,package_count,mass_g,shape
+life,Life Savers roll,78,22,22,1.19,1,32,cylinder
+mint,Starlight peppermint,8,23,23,1.58,55,5,disc
+hershey,Hershey snack-size bar,66,29,7,2.92,10,13,box
+kitkat,Kit Kat snack-size,48,30,12,2.92,10,14,box
+smart,Smarties roll,43,13,13,9,120,7,cylinder
+air,Airheads bar,105,29,5,1.97,6,16,box
+nerds,Nerds theater box,145,75,20,1,1,142,box
+milk,Milk Duds theater box,145,75,22,1,1,142,box
