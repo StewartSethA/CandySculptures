@@ -50,9 +50,34 @@ freely. Anything else: read it, use it, but check the notes column first.
 |---|---|---|
 | `browser.html`, `browser-engine.js`, `index.html`, `BROWSER_RULESETS.md`, `assets/` | Seth | Jaden's rating UI reads the Export file `browser-engine.js` produces. Fields it relies on are listed below. |
 | `run.py`, `RULESETS.md`, `experiment.html`, `inventory.csv` | Seth | The rating UI can also read `results.json` from `run.py`. |
-| `rating/`, `ratings/` | Jaden | Human rating UI, its server, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
+| `rating/`, `ratings/`, `human-link.js` | Jaden | Human rating UI, its server, the learned judge, the lab-side link module, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
 | `coordination/jaden.md`, `coordination/seth.md` | each their own | |
 | `README.md`, `AGENTS.md`, `.gitignore` | shared | Add your own section; leave the other person's sections alone. |
+
+### Being built right now (Jaden, started 2026-12-03)
+
+Human-in-the-loop judging that runs alongside the browser lab's evolution:
+
+1. **Live link.** The lab sends each candidate to the rating server as it is
+   generated, so people can rate a run while it is still evolving.
+   New file `human-link.js` (Jaden's). The rating server will also serve the
+   repo's static files, so `http://localhost:8765/browser.html` is the lab
+   with the link switched on. Opened any other way, the lab behaves exactly
+   as before.
+2. **Learned judge.** `rating/judge.py` fits a pairwise preference model on
+   the votes (geometry features plus CLIP image embeddings) and refits as
+   votes arrive.
+3. **Feedback into E.** When the learned judge beats the lab's own score on
+   held-out votes, its score is blended into each candidate's `score` as one
+   more criterion (`E.human`, default weight 0.3). Until then it changes
+   nothing.
+4. **Smarter pair choice** in the rating UI: pairs the judge is unsure about.
+
+**Planned edit to Seth's `browser-engine.js`:** one `import` line and two
+short calls in the generation loop (after `blindJudge`, before survivor
+selection), each marked `// COORD(jaden)`, in a commit of its own. Nothing
+else in that file. Seth: if you restructure that loop, keeping those marked
+lines in the equivalent place is all that is needed.
 
 **Interfaces Jaden's work depends on** (changing these is fine, but say so in
 `coordination/seth.md` in the same commit so the other side can follow):
