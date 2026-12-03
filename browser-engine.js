@@ -36,12 +36,12 @@ function choose(pool,role){let group=pool.filter(x=>role==="wheel"?["cup","hard"
 function collision(a,b){return a.p.every((x,i)=>Math.abs(x-b.p[i])<(a.d[i]+b.d[i])/2-1e-6)}
 function cost(parts,R){return parts.reduce((s,p)=>s+p.item.unit_cost_usd,0)+Math.max(0,parts.length-1)*R.glueCost}
 function generate(family,pool,R,T,budget,parent){
- const parts=[], template=grammars[family].map(x=>[...x]);let failed=0;
+ const parts=[], map=new Map(), template=grammars[family].map(x=>[...x]);let failed=0;
  if(rand()<T.detail)template.push([0,2,1,rand()*1.6-.8,"small"]);
  if(rand()<T.detail)template.push([0,0,-1,0,"small"]);
  if(parent&&rand()<T.mutation)template.push([0,pick([0,1,2]),pick([-1,1]),rand()*1.8-.9,"small"]);
  for(let i=0;i<Math.min(template.length,R.maxParts);i++){
-  let [orig,axis,sign,offset,role]=template[i];if(i>0&&orig>=parts.length){failed++;continue}
+  let [orig,axis,sign,offset,role]=template[i];if(i>0&&!map.has(orig)){failed++;continue}if(i>0)orig=map.get(orig);
   let prior=parent?.parts[i]?.item;let item=prior&&rand()>T.mutation&&pool.some(x=>x.id===prior.id)?prior:choose(pool,role);let d=oriented(item,role),p=[0,0,0],contact=null;
   if(i>0){let a=parts[orig];p=[...a.p];p[axis]+=sign*(a.d[axis]+d[axis])/2;let transverse=axis===0?1:0;p[transverse]+=offset*(a.d[transverse]+d[transverse])/2*.75;
    contact=[0,1,2].filter(k=>k!==axis).map(k=>Math.min(a.p[k]+a.d[k]/2,p[k]+d[k]/2)-Math.max(a.p[k]-a.d[k]/2,p[k]-d[k]/2));
@@ -49,7 +49,7 @@ function generate(family,pool,R,T,budget,parent){
   }
   let part={item,d,p,parent:i===0?-1:orig,axis,sign,contact};
   if(parts.some(a=>collision(a,part))||cost([...parts,part],R)>budget+1e-8){failed++;continue}
-  parts.push(part)
+  map.set(i,parts.length);parts.push(part)
  }
  if(parts.length<R.minParts)return null;
  return {family,parts,failed,cost:cost(parts,R),minutes:2+1.25*(parts.length-1)+.35*parts.filter(p=>p.axis===2&&p.sign<0).length}
