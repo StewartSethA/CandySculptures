@@ -5,3 +5,5 @@ QD v2: additive export fields selectionStatus, silhouette, visual.embedding, qdD
 Morphology v3: catalog IDs and export schema preserved; estimated geometry changes, item.geometry_version=2, item.morphology and audit[].materials added. Compare versions before combining ratings. Jaden's modules untouched.
 
 Morphology v4: versioned catalog fetch, actual mesh thumbnails, morphology filter and visible showcase; preserved Jaden's human-link integration.
+
+Morph5: recursive defaults for legacy/partial rules; preserve extra settings, human-link, blueprints and ads. No edits to Jaden's modules.

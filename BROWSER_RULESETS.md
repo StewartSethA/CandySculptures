@@ -39,3 +39,6 @@ Catalog v2 preserves item IDs but updates estimated dimensions by brand/format a
 
 ### Morphology v4 visibility and caching
 The catalog is fetched using a versioned URL and no-store, and rejected if geometry metadata is stale. The inventory contains a selectable 21-form showcase rendered by the same mesh routine used in sculptures; picker images are actual procedural mesh previews rather than schematic SVGs. Morphology search/filter and library version are visible. Previously generated gallery images do not change retroactively; start a new run.
+
+### Ruleset compatibility (morph5)
+Older and partial JSON rule documents inherit newly introduced defaults recursively, including T.materialSelection and quality-diversity fields. Explicit custom values and extra fields (including human-judge settings) remain intact; invalid values or object types still fail validation. The editor displays the completed rule document on successful validation.
