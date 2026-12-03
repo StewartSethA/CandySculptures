@@ -130,7 +130,7 @@ tr.top td{color:var(--gold);font-weight:600}
 <div id="lights"></div>
 <div id="app">
  <header>
-  <div><h1>Candy Sculpture Showdown</h1><div class="sub">Two sculptures enter. One goes on the mantel. Which would you rather build and show off?</div></div>
+  <div><h1>Candy Sculpture Showdown</h1><div class="sub"><a href="../browser.html" style="color:var(--gold)">← the lab</a> · Two sculptures enter. One goes on the mantel. Which would you rather build and show off?</div></div>
   <div id="hud">
    <div id="rank"><div class="row"><b id="title">Elf Intern</b><span id="goal"></span></div><div id="bar"><i></i></div></div>
    <div class="pill"><b id="mine">0</b> picks</div>
@@ -149,6 +149,7 @@ tr.top td{color:var(--gold);font-weight:600}
   <section class="card gone" id="cardR"></section>
  </main>
  <footer><div id="ticker">Drag a sculpture to spin both. Pick with the arrow keys.</div>
+  <button class="pill" id="dl" hidden title="Save your picks as a file you can send in">⬇ download my picks</button>
   <div class="keys"><span id="totals"></span></div></footer>
 </div>
 <div id="toast"></div>
@@ -170,10 +171,33 @@ let rater=params.get('rater')||localStorage.getItem('candy-rater')||'';
 let muted=localStorage.getItem('candy-muted')==='1';
 let BY={},cur=null,busy=true,shownAt=0,mine=0;
 
+let STATIC=false;  // true when there is no rating server (e.g. GitHub Pages): picks stay in this browser
 async function api(path,body){
+ if(STATIC)return local(path,body);
  const r=await fetch(path,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:undefined);
  if(!r.ok)throw new Error(path+': '+await r.text());
  return r.json();
+}
+/* No-server mode: the same answers the server would give, computed from localStorage. */
+function local(path,body){
+ const ids=Object.keys(BY),all=JSON.parse(localStorage.getItem('candy-votes')||'[]'),save=()=>localStorage.setItem('candy-votes',JSON.stringify(all));
+ const live=()=>all.filter(v=>BY[v.left]&&BY[v.right]);
+ const stats=()=>{const n=live().filter(v=>v.winner).length;return{mine:n,total:n,raters:n?1:0,sculptures:ids.length}};
+ const pair=()=>{const shown={},seen=new Set();for(const v of live()){shown[v.left]=(shown[v.left]||0)+1;shown[v.right]=(shown[v.right]||0)+1;seen.add(v.left+v.right).add(v.right+v.left)}
+  const order=ids.map(i=>[shown[i]||0,Math.random(),i]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]),a=order[Math.floor(Math.random()*Math.min(8,order.length))][2];
+  let pool=ids.filter(i=>i!==a&&!seen.has(a+i));if(!pool.length)pool=ids.filter(i=>i!==a);
+  const b=pool[Math.floor(Math.random()*pool.length)];return Math.random()<.5?{left:a,right:b}:{left:b,right:a}};
+ if(path.startsWith('/api/pair'))return{next:pair(),stats:stats()};
+ if(path==='/api/vote'){all.push({type:'vote',rater:body.rater,left:body.left,right:body.right,winner:body.winner,ms:body.ms,t:new Date().toISOString()});save();return{next:pair(),stats:stats()}}
+ if(path==='/api/undo'){const u=all.pop();save();return{next:u&&BY[u.left]&&BY[u.right]?{left:u.left,right:u.right}:null,stats:stats()}}
+ if(path==='/api/leaderboard'){const r={},w={},l={};for(const i of ids){r[i]=1000;w[i]=l[i]=0}
+  for(const v of live()){if(!v.winner)continue;const a=v.winner,b=a===v.left?v.right:v.left,e=1/(1+10**((r[b]-r[a])/400));r[a]+=24*(1-e);r[b]-=24*(1-e);w[a]++;l[b]++}
+  return{rows:ids.map(i=>({id:i,family:BY[i].family,rating:Math.round(r[i]),wins:w[i],losses:l[i],aliases:BY[i].aliases.map(a=>a.id),survivor:BY[i].aliases.some(a=>a.selected)})).sort((a,b)=>b.rating-a.rating),raters:{[rater]:live().length}}}
+ throw new Error('no such call '+path);
+}
+function downloadPicks(){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.parse(localStorage.getItem('candy-votes')||'[]').map(v=>JSON.stringify(v)).join('\n')+'\n'],{type:'application/jsonl'}));
+ a.download='votes-'+rater.replace(/\W+/g,'_')+'.jsonl';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 
 /* ---------- 3D candy ---------- */
@@ -358,7 +382,7 @@ async function leaderboard(){
   rated.slice(0,12).map((r,i)=>`<tr class="${i<3?'top':''}"><td>${['🥇','🥈','🥉'][i]||i+1}</td><td>${esc(r.family)}${r.survivor?' ★':''}</td><td>${r.aliases.slice(0,3).map(esc).join(', ')}${r.aliases.length>3?'…':''}</td><td class=n>${r.rating}</td><td class=n>${r.wins}–${r.losses}</td></tr>`).join('')+'</table><p style="font-size:12.5px;opacity:.6;margin-top:10px">★ = also chosen by the automatic scorer.</p>':'';
  $('#lb').hidden=false;
 }
-$('#skip').onclick=()=>vote('skip');$('#undo').onclick=undo;$('#board').onclick=leaderboard;$('#lbClose').onclick=()=>$('#lb').hidden=true;
+$('#dl').onclick=downloadPicks;$('#skip').onclick=()=>vote('skip');$('#undo').onclick=undo;$('#board').onclick=leaderboard;$('#lbClose').onclick=()=>$('#lb').hidden=true;
 addEventListener('keydown',e=>{
  if(!$('#askName').hidden||e.metaKey||e.ctrlKey||e.altKey)return;
  if(!$('#lb').hidden){if(['Escape','l','L','Enter'].includes(e.key))$('#lb').hidden=true;return}
@@ -426,8 +450,14 @@ async function begin(){
  catch(e){$('#ticker').textContent='Could not reach the rating server: '+e.message}
 }
 (async()=>{
- try{const d=await api('/api/sculptures');for(const s of d.sculptures)BY[s.id]=s}
- catch(e){$('#ticker').textContent='Could not load sculptures: '+e.message;return}
+ let d;
+ try{d=await api('/api/sculptures')}
+ catch(e){  // no rating server here: fall back to the bundled demo set and browser-only picks
+  try{d=await(await fetch('demo-pool.json')).json();STATIC=true;$('#dl').hidden=false;
+   $('#ticker').innerHTML='Demo mode: your picks are saved in this browser only. Drag a sculpture to spin both; pick with the arrow keys.'}
+  catch(e2){$('#ticker').textContent='Could not load sculptures: '+e.message;return}
+ }
+ for(const s of d.sculptures)BY[s.id]=s;
  if(!cards.L.view.gl)$('#ticker').textContent='This browser has WebGL turned off, so the sculptures cannot be drawn.';
  rater?begin():askName();
 })();

@@ -32,6 +32,15 @@ no login). `?rater=NAME` in the URL skips the name prompt.
 | M | mute |
 | drag | spin both sculptures together |
 
+## Without a server (the live demo)
+
+Opened from a plain static host such as GitHub Pages (the joke ads in the
+lab link here), the page finds no rating server and switches to demo mode:
+it serves the bundled set in `demo-pool.json`, keeps picks in that browser's
+localStorage, and offers a "download my picks" button. The downloaded file is
+in the same format as `ratings/votes.jsonl`, so its lines can be appended
+there.
+
 ## What the rater sees, and does not see
 
 Shown: a 3D model of each sculpture, candy cost, build minutes, piece count,
