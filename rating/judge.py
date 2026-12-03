@@ -9,9 +9,14 @@ supplied one, the 512-number CLIP image embedding.
 Needs numpy. The rating server works without it; it just has no learned judge.
 """
 import math
+import os
 import random
 
-import numpy as np
+# Tiny matrices: many BLAS threads only fight each other (a refit took 30 s on a 24-core box).
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+
+import numpy as np  # noqa: E402
 
 EMB = 512
 MIN_VOTES = 40      # decisive votes needed before the judge may steer anything
@@ -89,9 +94,12 @@ class Judge:
         if n < 8:
             return self.status
         allphi = np.array(list(phi.values()))
-        self.mean, self.scale = allphi.mean(0), np.maximum(allphi.std(0), 1e-3)
-        self.scale[len(GEOMETRY):] = 1  # leave the embedding block on its own scale
-        z = {i: (f - self.mean) / self.scale for i, f in phi.items()}
+        keep = allphi.std(0) > 1e-9  # drop columns that never vary (e.g. the embedding block when no run sent one)
+        names = [GEOMETRY[i] if i < len(GEOMETRY) else None for i in np.flatnonzero(keep)]
+        self.keep, self.mean = keep, allphi[:, keep].mean(0)
+        self.scale = np.maximum(allphi[:, keep].std(0), 1e-3)
+        self.scale[[n is None for n in names]] = 1  # leave the embedding block on its own scale
+        z = {i: (f[keep] - self.mean) / self.scale for i, f in phi.items()}
         X = np.array([z[w] - z[l] for w, l in rows])
         # Held-out accuracy: 5 folds, each predicted by a model that never saw it.
         order = list(range(n))
@@ -121,14 +129,14 @@ class Judge:
                 else "steering: predicts held-out picks better than chance"
         else:
             reason = f"not steering: {accuracy:.0%} on held-out picks does not beat {bar:.0%}"
-        top = sorted(zip(np.abs(self.w[:len(GEOMETRY)]), GEOMETRY, self.w[:len(GEOMETRY)]), reverse=True)[:5]
+        top = sorted(((abs(v), n, v) for v, n in zip(self.w, names) if n), reverse=True)[:5]
         self.status = dict(fitted=True, active=bool(active), votes=n, needed=MIN_VOTES, accuracy=round(accuracy, 3),
                            baseline=None if baseline is None else round(baseline, 3), baseline_votes=len(scored),
                            reason=reason, leans=[dict(feature=name, weight=round(float(v), 3)) for _, name, v in top])
         return self.status
 
     def raw(self, f):
-        return float(((f - self.mean) / self.scale) @ self.w)
+        return float(((f[self.keep] - self.mean) / self.scale) @ self.w)
 
     def score(self, f):
         """0..1: chance this sculpture is picked over a typical one in the pool. None before any fit."""

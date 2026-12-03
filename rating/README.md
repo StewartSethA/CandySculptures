@@ -32,54 +32,19 @@ no login). `?rater=NAME` in the URL skips the name prompt.
 | M | mute |
 | drag | spin both sculptures together |
 
-## Live link and learned judge
-
-Open the lab **from the rating server** (`http://localhost:8765/browser.html`)
-and the two talk to each other while a run is going:
-
-1. The lab sends every candidate to the server as it is made
-   (`human-link.js` -> `POST /api/candidates`), so they show up for rating
-   straight away. New arrivals are shown first.
-2. `judge.py` (needs numpy) fits a model to the picks: the chance A is chosen
-   over B from the difference of their features (18 geometry numbers plus the
-   lab's 512-number CLIP embedding when it sent one). It refits every 5 picks.
-3. The server tells the lab the judge's score for each candidate. The lab
-   blends it into the candidate's score with weight `E.human` (default 0.3)
-   only while the judge is "steering".
-4. The judge steers only when it has at least 40 picks and predicts held-out
-   picks (5-fold) better than both 55% and the lab's own score does on the
-   same pairs. Otherwise it changes nothing. The rating page footer and the
-   leaderboard show its current state.
-5. Half of all pairs are chosen as close calls according to the judge, since
-   those teach it most.
-
-Tested so far: the judge on simulated picks, and the link with the lab in
-"geometry preview" mode (candidates arrive, pairs are served). Not yet tested
-end to end: a CLIP-judged run with a steering judge, because headless test
-browsers here have no WebGPU.
-
-A lab hosted elsewhere can use a rating server with
-`browser.html?ratings=http://localhost:8765` (add `--allow-origin` on the
-server for origins other than localhost).
-
-## Without a server (the live demo)
-
-Opened from a plain static host such as GitHub Pages (the joke ads in the
-lab link here), the page finds no rating server and switches to demo mode:
-it serves the bundled set in `demo-pool.json`, keeps picks in that browser's
-localStorage, and offers a "download my picks" button. The downloaded file is
-in the same format as `ratings/votes.jsonl`, so its lines can be appended
-there.
-
 ## What the rater sees, and does not see
 
-Shown: a 3D model of each sculpture, candy cost, build minutes, piece count,
+Shown: a 3D model of each sculpture, what it is meant to be, candy cost, build minutes, piece count,
 difficulty (or number of candy kinds for browser-lab runs) and which candies
-it uses. Not shown until after the pick: the family label ("sailboat"),
-candidate ID, generation, machine score, and whether the machine picked it.
-The point is to find out what people prefer without telling them what the
-generator meant to build. The footer names both sculptures once you have
-chosen.
+it uses. Not shown until after the pick: candidate ID, generation, machine
+score, and whether the machine picked it. (The intended name was hidden at
+first; Jaden's first session showed the game is unplayable without it,
+because few sculptures are recognizable on their own.)
+
+**Screening.** When a run was judged by the lab's blind CLIP judge, people
+are only shown candidates whose blind guess matched the intended family; if
+fewer than 12 did, the most recognizable quarter. Unjudged runs are shown
+whole. The footer says how many are held back.
 
 Cylinders are drawn round here when the shape is unambiguous, while the
 browser lab's own renderer (and so its CLIP judge) sees boxes. People are
