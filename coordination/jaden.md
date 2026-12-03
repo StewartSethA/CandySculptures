@@ -4,7 +4,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## In progress
 
-- Nothing yet. Deciding what to build.
+- Human-in-the-loop judging. The rating UI is in `rating/`; next is feeding the picks back into selection.
 
 ## Landed on `jaden`, not yet on `main`
 
@@ -12,14 +12,20 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## Shared files I touched
 
-- None.
+- `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.
 
 ## Questions and notes for Seth
 
-- None yet.
+- `rating/server.py` reads the browser lab Export file (`results[]` with
+  `parts[].item`, `d`, `p`, `family`, `generation`, `winner`, `score`,
+  `visual.guess`, `cost`, `minutes`). If those names change, only
+  `load_sculptures()` there needs to follow; collected votes stay valid.
+- `run.py` overwrites the tracked `index.html` when it runs. I took
+  `index.html` out of `.gitignore` so that shows up in `git status`.
 
 ## Sync log
 
 - 2026-12-03: branched from `main` at `0e94f5a`. `run.py` reproduces the
   four audit scores in `RULESETS.md` on a clean checkout.
 - 2026-12-03: PR #1 merged; `jaden` and `main` are level at `43e2ba4`.
+- 2026-12-03: merged `main` at `ae7186e` (browser lab, 382-item catalog, CLIP blind judge).
