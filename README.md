@@ -19,3 +19,11 @@ Requires DejaVu Sans fonts (on Debian/Ubuntu: `sudo apt install fonts-dejavu-cor
 - [Candy inventory](inventory.csv) — estimated dimensions, mass, package count and prices used by the simulation; not local store stock.
 
 Running `run.py` recreates the separate PNGs, `results.json`, the linked HTML gallery and the finalist contact sheet. The recorded gallery is self-contained.
+
+## Browser visual evolution lab (new)
+
+- [Open the browser lab](browser.html) (use static HTTP/HTTPS; not GitHub's code viewer).
+- [Browser rules and limitations](BROWSER_RULESETS.md)
+- [Expanded modeled asset library](assets/candy/catalog.json)
+
+For local use: `python -m http.server 8000`, then open `http://localhost:8000/browser.html`. The original `run.py` regenerates `index.html`; `browser.html` is the stable browser-lab entry point. GitHub Pages source: main, root. The browser lab does not require ChatGPT; model weights download on first use. Visual inference has not been tested in a real browser in this session.

@@ -1,0 +1,32 @@
+{
+  "seed": 2701,
+  "budget": 5,
+  "mode": "geometry and selection only; no images or model inference",
+  "iterations": [
+    {
+      "admitted": 200,
+      "attempts": 200,
+      "survivors": 12
+    },
+    {
+      "admitted": 200,
+      "attempts": 210,
+      "survivors": 12
+    },
+    {
+      "admitted": 200,
+      "attempts": 207,
+      "survivors": 12
+    },
+    {
+      "admitted": 200,
+      "attempts": 210,
+      "survivors": 12
+    },
+    {
+      "admitted": 200,
+      "attempts": 201,
+      "survivors": 12
+    }
+  ]
+}
