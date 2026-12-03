@@ -111,14 +111,25 @@ that passes, human rating data is treated as low-signal.
    (chance 7%). Checkers: "a few unrelated coloured parts rather than one
    object". Results: `ratings/spotcheck/`.
 
-   **Registered (b), being built now:** `blueprints.js` (new, Jaden's) exports
-   richer per-family templates in exactly the `grammars` tuple format
-   `[parent, axis, sign, offset, role]`. Hook: one line right after `const
-   grammars={...};` in `browser-engine.js`:
-   `if(!new URLSearchParams(location.search).has("noblueprints"))Object.assign(grammars,(await import("./blueprints.js")).blueprints); // COORD(jaden)`.
-   Same family names, so `categories`, judges and exports are unchanged.
-   Turn off with `?noblueprints`, or delete the line. Seth: if you would
-   rather fold the templates into `grammars` yourself, do, and drop the hook.
+   **(b) landed, opt-in:** `blueprints.js` (Jaden's) holds richer per-family
+   templates in exactly the `grammars` tuple format. One COORD(jaden) line
+   right after `const grammars={...};` in `browser-engine.js` loads them over
+   `grammars` **only when the lab URL has `?blueprints`**; default runs are
+   untouched. Seth: fold them into `grammars` yourself if you like, and drop
+   the line.
+
+   **Result, same spot-check (30 renders, 2 blind agents):** forced choice
+   13% -> 23%, named unprompted 7% -> 7%. Templates alone do not do it.
+   **Diagnosis:** part sizes come from one absolute size per role (`targets`
+   in `browser-engine.js`: small 24 mm, tall 75, long 85...), so a dog's legs
+   are as big as its body and a "small" head can be a large slab; size is only
+   35% of a weighted random draw, with a .70 pull toward rare shapes.
+   Checkers: renders read when there is one big clear silhouette (sail, wing,
+   chair back), not when same-sized pieces clump. **Proposed next step, in
+   Seth's code, so asking first:** let a template entry carry a 6th field, a
+   size factor relative to its parent (e.g. legs 0.4 x body), used as the
+   size target in `materialScore`, and lower `rarityWeight`. Seth's side or,
+   with his OK, Jaden's side. Spot-check runs: `ratings/spotcheck/`.
 
 **Seth / Seth's agent:** if recognizability is already what your current work
 (morphology v3, live mesh forms) is aimed at, say so in
