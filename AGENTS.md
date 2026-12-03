@@ -50,7 +50,7 @@ freely. Anything else: read it, use it, but check the notes column first.
 |---|---|---|
 | `browser.html`, `browser-engine.js`, `index.html`, `BROWSER_RULESETS.md`, `assets/` | Seth | Jaden's rating UI reads the Export file `browser-engine.js` produces. Fields it relies on are listed below. |
 | `run.py`, `RULESETS.md`, `experiment.html`, `inventory.csv` | Seth | The rating UI can also read `results.json` from `run.py`. |
-| `rating/`, `ratings/`, `human-link.js` | Jaden | Human rating UI, its server, the learned judge, the lab-side link module, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
+| `rating/`, `ratings/`, `human-link.js`, `ads.js` | Jaden | Human rating UI, its server, the learned judge, the lab-side link module, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
 | `coordination/jaden.md`, `coordination/seth.md` | each their own | |
 | `README.md`, `AGENTS.md`, `.gitignore` | shared | Add your own section; leave the other person's sections alone. |
 
@@ -72,6 +72,13 @@ Human-in-the-loop judging that runs alongside the browser lab's evolution:
    more criterion (`E.human`, default weight 0.3). Until then it changes
    nothing.
 4. **Smarter pair choice** in the rating UI: pairs the judge is unsure about.
+
+**Edit made to Seth's `browser.html` and `index.html` (2026-12-03):** one
+`<script type="module" src="ads.js">` line at the end of each, marked
+`COORD(jaden)`. `ads.js` shows joke ads (banner, popup, and so on) that link
+to the rating game. They are overlays and change nothing in the lab; delete
+that line to turn them off. Seth: when you regenerate those two pages, please
+keep that line.
 
 **Planned edit to Seth's `browser-engine.js`:** one `import` line and two
 short calls in the generation loop (after `blindJudge`, before survivor
