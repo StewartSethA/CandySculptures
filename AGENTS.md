@@ -80,10 +80,11 @@ to the rating game. They are overlays and change nothing in the lab; delete
 that line to turn them off. Seth: when you regenerate those two pages, please
 keep that line.
 
-**Planned edit to Seth's `browser-engine.js`:** one `import` line and two
-short calls in the generation loop (after `blindJudge`, before survivor
-selection), each marked `// COORD(jaden)`, in a commit of its own. Nothing
-else in that file. Seth: if you restructure that loop, keeping those marked
+**Edit made to Seth's `browser-engine.js` (2026-12-03):** one `import` line
+at the top and two short calls in the run loop (`humanLink.connect()` once
+per run, `humanLink.submit(x,RTE.E)` right after `x.score` is computed), each
+marked `// COORD(jaden)`. Nothing else in that file. It adds export fields
+`human`, `ratingId` and, when the judge steers, `machineScore`. Seth: if you restructure that loop, keeping those marked
 lines in the equivalent place is all that is needed.
 
 **Interfaces Jaden's work depends on** (changing these is fine, but say so in

@@ -32,6 +32,36 @@ no login). `?rater=NAME` in the URL skips the name prompt.
 | M | mute |
 | drag | spin both sculptures together |
 
+## Live link and learned judge
+
+Open the lab **from the rating server** (`http://localhost:8765/browser.html`)
+and the two talk to each other while a run is going:
+
+1. The lab sends every candidate to the server as it is made
+   (`human-link.js` -> `POST /api/candidates`), so they show up for rating
+   straight away. New arrivals are shown first.
+2. `judge.py` (needs numpy) fits a model to the picks: the chance A is chosen
+   over B from the difference of their features (18 geometry numbers plus the
+   lab's 512-number CLIP embedding when it sent one). It refits every 5 picks.
+3. The server tells the lab the judge's score for each candidate. The lab
+   blends it into the candidate's score with weight `E.human` (default 0.3)
+   only while the judge is "steering".
+4. The judge steers only when it has at least 40 picks and predicts held-out
+   picks (5-fold) better than both 55% and the lab's own score does on the
+   same pairs. Otherwise it changes nothing. The rating page footer and the
+   leaderboard show its current state.
+5. Half of all pairs are chosen as close calls according to the judge, since
+   those teach it most.
+
+Tested so far: the judge on simulated picks, and the link with the lab in
+"geometry preview" mode (candidates arrive, pairs are served). Not yet tested
+end to end: a CLIP-judged run with a steering judge, because headless test
+browsers here have no WebGPU.
+
+A lab hosted elsewhere can use a rating server with
+`browser.html?ratings=http://localhost:8765` (add `--allow-origin` on the
+server for origins other than localhost).
+
 ## Without a server (the live demo)
 
 Opened from a plain static host such as GitHub Pages (the joke ads in the

@@ -40,4 +40,6 @@ python rating/server.py        # standard library only
 # open http://localhost:8765
 ```
 
+Opened from that server (`http://localhost:8765/browser.html`), the lab sends candidates over as it makes them, and a judge trained on the picks feeds its score back into selection once it predicts held-out picks better than the lab's own score.
+
 Keys: ← / → pick, ↓ can't decide, U undo, L leaderboard, drag to spin. It needs the small Python server (to save votes), so it does not run from GitHub Pages. Details, data format and how pairs are chosen: [rating/README.md](rating/README.md).
