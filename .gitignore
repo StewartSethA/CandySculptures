@@ -6,3 +6,5 @@ results.json
 candy_finalists.png
 # browser-lab exports dropped here for rating (large, embed PNGs)
 ratings/runs/
+# CLIP embeddings sent by the lab (4 KB per sculpture; can be regenerated)
+ratings/embeddings.jsonl
