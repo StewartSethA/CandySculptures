@@ -1,0 +1,17 @@
+{
+"01": {"open": "airplane or abstract crossed beams", "pick": "airplane", "why": "crossed yellow wing planks on a brown fuselage"},
+"02": {"open": "nothing recognizable (plank with hanging slab)", "pick": "abstract sculpture", "why": "no clear parts; blue plank, gray slab, red block"},
+"03": {"open": "nothing recognizable", "pick": "abstract sculpture", "why": "big red blob with purple bar, no structure"},
+"04": {"open": "rabbit or small animal with ears", "pick": "dog", "why": "two upright ears, red body, orange paws"},
+"05": {"open": "table or chair", "pick": "chair", "why": "red slab seat with leg-like orange piece"},
+"06": {"open": "small boat with mast", "pick": "sailboat", "why": "yellow hull plank, purple mast, brown lump"},
+"07": {"open": "pointed vehicle or rocket on a platform", "pick": "race car", "why": "long yellow body, cone nose, teal wheels"},
+"08": {"open": "little standing figure on a base", "pick": "robot", "why": "head, neck, torso, legs stacked on green base"},
+"09": {"open": "nothing recognizable", "pick": "abstract sculpture", "why": "jumble of red, blue, cyan blobs"},
+"10": {"open": "flower or lamp on a dish", "pick": "flower", "why": "teal petal cone on a stem above yellow base"},
+"11": {"open": "standing robot or backpack figure", "pick": "robot", "why": "red torso, side arms, upright legs"},
+"12": {"open": "toy airplane or gun-like shape", "pick": "airplane", "why": "slim red body with tail and blue nose"},
+"13": {"open": "nothing recognizable", "pick": "abstract sculpture", "why": "stacked colored blocks, no clear form"},
+"14": {"open": "flat slab with brown pole, unclear", "pick": "chair", "why": "red flat seat with brown upright back"},
+"15": {"open": "small cart or buggy with wheels", "pick": "race car", "why": "blue chassis, round brown wheels, orange blob"}
+}

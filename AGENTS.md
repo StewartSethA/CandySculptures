@@ -50,6 +50,7 @@ freely. Anything else: read it, use it, but check the notes column first.
 |---|---|---|
 | `browser.html`, `browser-engine.js`, `index.html`, `BROWSER_RULESETS.md`, `assets/` | Seth | Jaden's rating UI reads the Export file `browser-engine.js` produces. Fields it relies on are listed below. |
 | `run.py`, `RULESETS.md`, `experiment.html`, `inventory.csv` | Seth | The rating UI can also read `results.json` from `run.py`. |
+| `blueprints.js` | Jaden | Per-family templates loaded over `grammars` by one COORD(jaden) line; see recognizability section. |
 | `rating/`, `ratings/`, `human-link.js`, `ads.js` | Jaden | Human rating UI, its server, the learned judge, the lab-side link module, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
 | `coordination/jaden.md`, `coordination/seth.md` | each their own | |
 | `README.md`, `AGENTS.md`, `.gitignore` | shared | Add your own section; leave the other person's sections alone. |
@@ -103,6 +104,21 @@ that passes, human rating data is treated as low-signal.
    better templates in a new file that the engine can load alongside its own,
    registered here first with the exact hook. Nothing under (b) starts until
    it is written into this section.
+
+   **Status 2026-12-03 (Jaden's side):** step 2 is `rating/spotcheck.py`.
+   Baseline on a fresh morphology-v4 run (30 renders, 2 per family, two blind
+   agents): named unprompted 7%, forced choice from the 15 families 13%
+   (chance 7%). Checkers: "a few unrelated coloured parts rather than one
+   object". Results: `ratings/spotcheck/`.
+
+   **Registered (b), being built now:** `blueprints.js` (new, Jaden's) exports
+   richer per-family templates in exactly the `grammars` tuple format
+   `[parent, axis, sign, offset, role]`. Hook: one line right after `const
+   grammars={...};` in `browser-engine.js`:
+   `if(!new URLSearchParams(location.search).has("noblueprints"))Object.assign(grammars,(await import("./blueprints.js")).blueprints); // COORD(jaden)`.
+   Same family names, so `categories`, judges and exports are unchanged.
+   Turn off with `?noblueprints`, or delete the line. Seth: if you would
+   rather fold the templates into `grammars` yourself, do, and drop the hook.
 
 **Seth / Seth's agent:** if recognizability is already what your current work
 (morphology v3, live mesh forms) is aimed at, say so in
