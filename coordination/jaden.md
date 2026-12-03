@@ -12,6 +12,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## Shared files I touched
 
+- `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.
 
 ## Questions and notes for Seth
