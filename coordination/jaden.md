@@ -4,7 +4,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## In progress
 
-- Human-in-the-loop judging. The rating UI is in `rating/`; next is feeding the picks back into selection.
+- Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 
 ## Landed on `jaden`, not yet on `main`
 
