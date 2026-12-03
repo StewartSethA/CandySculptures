@@ -26,8 +26,17 @@ let inventory=[], selected=new Set(), results=[], audit=[], active=false, stop=f
 const pick=a=>a[Math.floor(rand()*a.length)];
 function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}
 function setStatus(s){$("status").textContent=s}
-function filtered(){let q=$("search").value.toLowerCase();return inventory.filter(x=>(x.name+" "+x.type).toLowerCase().includes(q))}
-function showInventory(){ $("selected").textContent=selected.size+" / "+inventory.length; $("inventory").innerHTML=filtered().map(x=>'<label class="item"><img loading="lazy" src="'+esc(x.image)+'" alt=""><input type="checkbox" data-id="'+x.id+'" '+(selected.has(x.id)?"checked":"")+'><span>'+esc(x.name)+'</span><small>'+esc(x.morphology?.kind||x.type)+' · '+esc(x.dimensions_mm.join('×'))+' mm · $'+x.unit_cost_usd.toFixed(2)+'</small></label>').join("")}
+const ASSET_VERSION="2026-12-03-morphology-v2", thumbnails=new Map();
+function filtered(){let q=$("search").value.toLowerCase(),kind=$("morphFilter")?.value||"all";return inventory.filter(x=>(x.name+" "+x.type+" "+x.morphology.kind+" "+x.dimensions_mm.join("x")).toLowerCase().includes(q)&&(kind==="all"||x.morphology.kind===kind))}
+function candyThumbnail(item){if(!thumbnails.has(item.id)){const p={item,p:[0,0,0],d:[...item.dimensions_mm]};thumbnails.set(item.id,render([p],.68,.42,140).toDataURL("image/png"))}return thumbnails.get(item.id)}
+function showMorphologies(){const group=new Map();for(const item of inventory){const key=item.morphology.kind;if(!group.has(key))group.set(key,[]);group.get(key).push(item)}
+ const all=[...group.entries()].sort(([a],[b])=>a.localeCompare(b));$("morphFilter").innerHTML='<option value="all">All '+all.length+' forms</option>'+all.map(([k,v])=>'<option value="'+esc(k)+'">'+esc(k)+' ('+v.length+')</option>').join("");
+ $("assetVersion").textContent=ASSET_VERSION+" · "+inventory.length+" candies · "+all.length+" morphology classes";
+ $("morphGallery").innerHTML=all.map(([k,v])=>{const x=v[Math.floor(v.length/2)];return '<button type="button" class="morphTile" data-kind="'+esc(k)+'"><img src="'+candyThumbnail(x)+'" alt="'+esc(k)+' rendered geometry"><b>'+esc(k)+'</b><small>'+v.length+' entries · '+esc(x.brand)+'</small></button>'}).join("");
+ $("morphGallery").onclick=e=>{const k=e.target.closest("[data-kind]")?.dataset.kind;if(k){$("morphFilter").value=k;$("search").value="";showInventory();$("inventory").scrollIntoView({behavior:"smooth",block:"nearest"})}};
+ $("morphFilter").onchange=showInventory
+}
+function showInventory(){ $("selected").textContent=selected.size+" / "+inventory.length; $("inventory").innerHTML=filtered().map(x=>'<label class="item"><img loading="lazy" src="'+candyThumbnail(x)+'" alt="Rendered candy geometry"><input type="checkbox" data-id="'+x.id+'" '+(selected.has(x.id)?"checked":"")+'><span>'+esc(x.name)+'</span><small>'+esc(x.morphology?.kind||x.type)+' · '+esc(x.dimensions_mm.join('×'))+' mm · $'+x.unit_cost_usd.toFixed(2)+'</small></label>').join("")}
 $("inventory").onchange=e=>{if(e.target.dataset.id){e.target.checked?selected.add(e.target.dataset.id):selected.delete(e.target.dataset.id);$("selected").textContent=selected.size+" / "+inventory.length}};
 $("search").oninput=showInventory;$("all").onclick=()=>{selected=new Set(inventory.map(x=>x.id));showInventory()};$("none").onclick=()=>{selected.clear();showInventory()};$("filtered").onclick=()=>{filtered().forEach(x=>selected.add(x.id));showInventory()};
 $("rules").value=JSON.stringify(defaults,null,2);$("resetRules").onclick=()=>{$("rules").value=JSON.stringify(defaults,null,2)};
@@ -85,7 +94,7 @@ function partMesh(part){
  const order=[0,1,2].sort((a,b)=>d[b]-d[a]);
  function lathe(axis,rings,offset=[0,0,0],steps=12,rounded=false){let o=[0,1,2].filter(k=>k!==axis),vs=rings.map(([z,r])=>Array.from({length:steps},(_,i)=>{let t=i*2*Math.PI/steps,v=[...offset],c=Math.cos(t),s=Math.sin(t);v[axis]+=z;v[o[0]]+=(rounded?Math.sign(c)*Math.sqrt(Math.abs(c)):c)*r*d[o[0]]/2;v[o[1]]+=(rounded?Math.sign(s)*Math.sqrt(Math.abs(s)):s)*r*d[o[1]]/2;return v}));for(let j=0;j<vs.length-1;j++)for(let i=0;i<steps;i++){let n=(i+1)%steps;emit([vs[j][i],vs[j][n],vs[j+1][n],vs[j+1][i]],.76+.25*Math.cos(i*2*Math.PI/steps-.8))}emit(vs[0],.68);emit(vs.at(-1),1.08)}
  if(m==="box"){const v=Array.from({length:8},(_,i)=>d.map((x,k)=>((i>>k&1)?1:-1)*x/2));[[0,2,6,4],[1,5,7,3],[0,4,5,1],[2,3,7,6],[0,1,3,2],[4,6,7,5]].forEach((a,i)=>emit(a.map(k=>v[k]),[.76,.93,.66,.88,.58,1.12][i]));return result}
- const a=m==="cylinder"&&morphology(part.item).kind!=="disc"?order[0]:order[2],h=d[a]/2;
+ const a=(m==="cylinder"&&morphology(part.item).kind!=="disc")||m==="cone"?order[0]:order[2],h=d[a]/2;
  if(m==="cylinder")lathe(a,[[-h,1],[h,1]]);
  else if(m==="frustum")lathe(a,[[-h,.72],[h,1]]);
  else if(m==="cone")lathe(a,[[-h,1],[h,.06]]);
@@ -105,7 +114,7 @@ function render(parts,azimuth,elevation=.43,size=256){
  for(const part of parts){for(const f of partMesh(part)){const q=f.vertices.map(project);points.push(...q);faces.push({q,depth:q.reduce((s,p)=>s+p[2],0)/q.length,color:shade(part.item.color,f.light),part})}}
  const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);const scale=(size-34)/Math.max(1,xmax-xmin,ymax-ymin),ox=size/2-(xmax+xmin)/2*scale,oy=size/2-(ymax+ymin)/2*scale;
  faces.sort((a,b)=>a.depth-b.depth);
- for(const f of faces){ctx.beginPath();f.q.forEach((p,i)=>i?ctx.lineTo(ox+p[0]*scale,oy+p[1]*scale):ctx.moveTo(ox+p[0]*scale,oy+p[1]*scale));ctx.closePath();ctx.fillStyle=f.color;ctx.fill();ctx.strokeStyle="#28212a45";ctx.lineWidth=.7;ctx.stroke()}
+ for(const f of faces){ctx.beginPath();f.q.forEach((p,i)=>i?ctx.lineTo(ox+p[0]*scale,oy+p[1]*scale):ctx.moveTo(ox+p[0]*scale,oy+p[1]*scale));ctx.closePath();ctx.fillStyle=f.color;ctx.fill();ctx.strokeStyle="#28212a20";ctx.lineWidth=.35;ctx.stroke()}
  return c
 }
 function montage(parts){const c=document.createElement("canvas");c.width=512;c.height=256;const x=c.getContext("2d");x.drawImage(render(parts,.65),0,0);x.drawImage(render(parts,2.25),256,0);return c.toDataURL("image/png")}
@@ -221,4 +230,4 @@ $("start").onclick=async()=>{if(active)return;active=true;stop=false;$("start").
  if(stop)setStatus("Stopped · "+results.length+" retained");else if(results.length===N*G)setStatus("Complete · "+results.length+" rendered candidates · "+audit.filter(x=>x.diversity&&!x.diversity.pass).length+" diversity-failed iterations.");$("rules").value=JSON.stringify(RTE,null,2)
  }catch(e){setStatus("Run error: "+e.message);gallery()}finally{active=false;$("start").disabled=false;$("stop").disabled=true}
 };
-fetch("assets/candy/catalog.json").then(r=>{if(!r.ok)throw Error("Catalog HTTP "+r.status);return r.json()}).then(x=>{inventory=x.items;selected=new Set(inventory.map(x=>x.id));showInventory();$("start").disabled=false;setStatus(inventory.length+" modeled candy assets ready. Choose a judge and run.")}).catch(e=>setStatus(e.message));
+fetch("assets/candy/catalog.json?v="+encodeURIComponent(ASSET_VERSION),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Catalog HTTP "+r.status);return r.json()}).then(x=>{if(x.version!==ASSET_VERSION||!x.items.every(i=>i.geometry_version===2&&i.morphology?.kind&&i.morphology?.mesh))throw Error("Outdated candy catalog. Reload the latest deployment.");inventory=x.items;selected=new Set(inventory.map(x=>x.id));showMorphologies();showInventory();$("start").disabled=false;setStatus(inventory.length+" modeled candy assets ready · "+new Set(inventory.map(i=>i.morphology.kind)).size+" forms · renderer v4.")}).catch(e=>setStatus(e.message));
