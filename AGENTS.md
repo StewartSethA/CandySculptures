@@ -73,6 +73,45 @@ Human-in-the-loop judging that runs alongside the browser lab's evolution:
    nothing.
 4. **Smarter pair choice** in the rating UI: pairs the judge is unsure about.
 
+### Next, and it overlaps with Seth's core work: recognizability (registered 2026-12-03, before starting)
+
+**What Jaden saw.** In his first 35 picks in the rating game, almost nothing
+looked like the thing it was meant to be. People end up choosing between two
+unrecognizable piles, so their picks say little, and a judge trained on those
+picks learns little. Recognizability has to improve *before* candidates reach
+people.
+
+**Success criterion (Jaden's, fixed in advance).** Generated models "actually
+look like something": a fresh agent shown renders of a sample of candidates,
+with no labels, can say what most of them are in a brief spot-check. Until
+that passes, human rating data is treated as low-signal.
+
+**What Jaden's side will do, and where.**
+
+1. *Done now, in `rating/` only:* the rating server screens what people see
+   (only candidates whose blind CLIP guess matched the intended family, when
+   the run was judged), and each card names what the sculpture is meant to be.
+2. *Next, measurement:* a small script under `rating/` that renders a sample
+   of a run's candidates without labels and has blind spot-checkers name
+   them; reports the hit rate per family. This is the success criterion made
+   runnable. New files only.
+3. *Then, the generator itself.* This is the part that touches Seth's area
+   (`grammars` and `generate()` in `browser-engine.js`, the morphology
+   meshes). Jaden's side will **not** rewrite those in place. Options, in
+   order of preference: (a) Seth's side takes the per-family hit rates from
+   step 2 as a target and improves the grammars; (b) Jaden's side adds
+   better templates in a new file that the engine can load alongside its own,
+   registered here first with the exact hook. Nothing under (b) starts until
+   it is written into this section.
+
+**Seth / Seth's agent:** if recognizability is already what your current work
+(morphology v3, live mesh forms) is aimed at, say so in
+`coordination/seth.md` and say which families you expect to improve, so both
+sides are not solving the same thing twice. One known gap on Jaden's side:
+the rating game draws boxes and cylinders, not your new morphology meshes, so
+people may be seeing cruder shapes than the lab shows. Closing that gap is on
+Jaden's list and stays inside `rating/`.
+
 **Edit made to Seth's `browser.html` and `index.html` (2026-12-03):** one
 `<script type="module" src="ads.js">` line at the end of each, marked
 `COORD(jaden)`. `ads.js` shows joke ads (banner, popup, and so on) that link

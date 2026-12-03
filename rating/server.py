@@ -79,7 +79,8 @@ def from_browser(x, source):
     pieces = _browser_pieces(x)
     visual = x.get("visual") or {}
     alias = dict(id=x["id"], source=source, family=x["family"], generation=x.get("generation"),
-                 selected=bool(x.get("winner")), machine_score=x.get("score"), machine_guess=visual.get("guess"))
+                 selected=bool(x.get("winner")), machine_score=x.get("score"), machine_guess=visual.get("guess"),
+                 fidelity=visual.get("fidelity"), recognizability=visual.get("recognizability"))
     s = dict(id=geometry_id(pieces), family=x["family"], cost=round(x["cost"], 2), minutes=x["minutes"],
              difficulty=None, pieces=pieces, aliases=[alias])
     emb = visual.get("embedding")
@@ -125,6 +126,8 @@ class State:
         self.votes = []       # votes still in force (undone ones removed), for every sculpture ever rated
         self.judge = judge_mod.Judge() if judge_mod else None
         self.fitted_at = -1
+        self.fitting = False
+        self.meta = {}        # id -> what the lab's blind judge made of it (used to screen what people are shown)
         self.lock = threading.RLock()
         self.dir = votes_path.parent
         self.path = votes_path
@@ -167,6 +170,8 @@ class State:
                 f.write(json.dumps(dict(id=sid, embedding=[round(v, 5) for v in emb])) + "\n")
         if alias.get("machine_score") is not None:
             self.machine[sid] = alias["machine_score"]
+        if alias.get("machine_guess") is not None:
+            self.meta[sid] = dict(match=bool(alias.get("fidelity")), recog=alias.get("recognizability") or 0)
         return sid
 
     def _apply(self, rec):
@@ -190,15 +195,46 @@ class State:
             self.phi[sid] = judge_mod.features(self.by_id[sid], self.emb.get(sid))
         return self.phi[sid]
 
-    def refit(self, force=False):
+    def refit(self, force=False, wait=False):
         """Refit the judge when enough new picks have arrived. Cheap (milliseconds)."""
         if not self.judge:
             return
         decisive = [v for v in self.votes if v["winner"] is not None and v["left"] in self.by_id and v["right"] in self.by_id]
         if not force and abs(len(decisive) - self.fitted_at) < 5:
             return
-        self.fitted_at = len(decisive)
-        self.judge.fit(decisive, {i: self.features(i) for i in self.by_id}, self.machine)
+        if self.fitting:
+            return
+        self.fitted_at, self.fitting = len(decisive), True
+        phi, machine = {i: self.features(i) for i in self.by_id}, dict(self.machine)
+
+        def work():  # fit a fresh judge off to the side, then swap it in: picks never wait on this
+            fresh = judge_mod.Judge()
+            try:
+                fresh.fit(decisive, phi, machine)
+            finally:
+                with self.lock:
+                    if fresh.w is not None or self.judge.w is None:
+                        self.judge = fresh
+                    self.fitting = False
+
+        if wait:
+            work()
+        else:
+            threading.Thread(target=work, daemon=True).start()
+
+    def eligible(self):
+        """Screening: which sculptures people are shown. If the lab's blind CLIP
+        judge has looked at any, show only those whose blind guess matched what
+        the generator meant to build; if fewer than 12 did, the most
+        recognizable quarter instead. Unjudged runs are shown whole."""
+        judged = [i for i in self.by_id if i in self.meta]
+        if not judged:
+            return list(self.by_id)
+        match = [i for i in judged if self.meta[i]["match"]]
+        if len(match) >= 12:
+            return match
+        judged.sort(key=lambda i: -self.meta[i]["recog"])
+        return judged[:max(12, len(judged) // 4)]
 
     def judge_status(self):
         if not self.judge:
@@ -233,7 +269,8 @@ class State:
             mine=sum(v["rater"] == rater and v["winner"] is not None for v in self.votes),
             total=sum(v["winner"] is not None for v in self.votes),
             raters=len({v["rater"] for v in self.votes}),
-            sculptures=len(self.by_id),
+            sculptures=len(self.eligible()),
+            held_back=len(self.by_id) - len(self.eligible()),
             judge=self.judge_status()["reason"],
         )
 
@@ -242,7 +279,7 @@ class State:
         run come first) against one this rater has not compared it with. Half
         the time the opponent is the kind of close call that teaches the judge
         most: nearest in the learned judge's score, or in Elo before it exists."""
-        ids = list(self.by_id)
+        ids = self.eligible()
         if len(ids) < 2:
             return None
         shown = dict.fromkeys(ids, 0)
@@ -415,7 +452,7 @@ def main():
     state = State(args.votes)
     for s, alias, emb in load_sculptures(paths):
         state.add(s, alias, emb)
-    state.refit(force=True)
+    state.refit(force=True, wait=True)
     print(f"{len(state.by_id)} distinct sculptures from {', '.join(p.name for p in paths) or 'no files (waiting for the lab to send some)'}; "
           f"{len(state.votes)} votes on file in {args.votes}")
     print(f"Learned judge: {state.judge_status()['reason']}")
