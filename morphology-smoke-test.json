@@ -1,0 +1,164 @@
+{
+  "mode": "seeded geometry and sampling smoke test, no browser inference",
+  "admitted": 200,
+  "attempts": 200,
+  "uniqueCandyIDs": 322,
+  "uniqueGeometryBins": 73,
+  "morphologyCounts": {
+    "rounded-bar": 147,
+    "tube": 77,
+    "carton": 86,
+    "ribbed-bar": 50,
+    "pillow": 85,
+    "square": 53,
+    "gem": 24,
+    "disc": 69,
+    "slab": 44,
+    "cup": 46,
+    "long-pouch": 35,
+    "ribbon": 57,
+    "twin-bar": 42,
+    "flat-roll": 32,
+    "lollipop": 43,
+    "oval": 61,
+    "brick": 54,
+    "cone": 18,
+    "rounded-block": 30,
+    "twist-roll": 38,
+    "sphere": 24
+  },
+  "roles": {
+    "wheel": [
+      [
+        "disc",
+        53
+      ],
+      [
+        "cup",
+        32
+      ],
+      [
+        "rounded-bar",
+        30
+      ],
+      [
+        "pillow",
+        29
+      ],
+      [
+        "ribbed-bar",
+        22
+      ]
+    ],
+    "small": [
+      [
+        "square",
+        36
+      ],
+      [
+        "disc",
+        31
+      ],
+      [
+        "oval",
+        30
+      ],
+      [
+        "pillow",
+        28
+      ],
+      [
+        "rounded-bar",
+        21
+      ]
+    ],
+    "flat": [
+      [
+        "carton",
+        48
+      ],
+      [
+        "pillow",
+        45
+      ],
+      [
+        "ribbon",
+        38
+      ],
+      [
+        "rounded-bar",
+        29
+      ],
+      [
+        "ribbed-bar",
+        25
+      ]
+    ],
+    "tall": [
+      [
+        "rounded-bar",
+        73
+      ],
+      [
+        "lollipop",
+        27
+      ],
+      [
+        "carton",
+        27
+      ],
+      [
+        "tube",
+        25
+      ],
+      [
+        "pillow",
+        22
+      ]
+    ],
+    "longY": [
+      [
+        "rounded-bar",
+        55
+      ],
+      [
+        "carton",
+        33
+      ],
+      [
+        "slab",
+        26
+      ],
+      [
+        "ribbon",
+        26
+      ],
+      [
+        "ribbed-bar",
+        21
+      ]
+    ],
+    "long": [
+      [
+        "rounded-bar",
+        76
+      ],
+      [
+        "carton",
+        39
+      ],
+      [
+        "pillow",
+        26
+      ],
+      [
+        "twin-bar",
+        23
+      ],
+      [
+        "ribbon",
+        21
+      ]
+    ]
+  }
+}

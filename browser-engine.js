@@ -1,6 +1,6 @@
 
 const $=id=>document.getElementById(id);
-const defaults={R:{minParts:3,maxParts:12,minContactMM:3,glueCost:.025},T:{inherit:.65,detail:.35,mutation:.25},E:{fidelity:.30,recognizability:.25,completeness:.25,aesthetics:.20,diversity:.65,maxSemanticShare:.25,maxConceptShare:.50,maxPopulationShare:.35,minShapeDistance:.10,minEmbeddingDistance:.025,minQuality:.35,minPopulationDiversity:.30,minSurvivorDiversity:.40,minAcrossNovelty:.20,weights:{semantic:.22,visual:.25,structural:.18,material:.10,construction:.10,conceptual:.15}},MR:{enabled:true,maxPartsLimit:18},MT:{adaptRate:.08,explorationFloor:.35},ME:{diversityPenalty:1,regressionTolerance:.03,fixedAudit:{fidelity:.30,recognizability:.25,completeness:.25,aesthetics:.20}}};
+const defaults={R:{minParts:3,maxParts:12,minContactMM:3,glueCost:.025},T:{inherit:.65,detail:.35,mutation:.25,materialSelection:{sizeWeight:.35,shapeWeight:.35,morphologyWeight:.30,rarityWeight:.70,repeatPenalty:.70,explore:.12,inheritCandy:.35,attempts:8}},E:{fidelity:.30,recognizability:.25,completeness:.25,aesthetics:.20,diversity:.65,maxSemanticShare:.25,maxConceptShare:.50,maxPopulationShare:.35,minShapeDistance:.10,minEmbeddingDistance:.025,minQuality:.35,minPopulationDiversity:.30,minSurvivorDiversity:.40,minAcrossNovelty:.20,weights:{semantic:.22,visual:.25,structural:.18,material:.10,construction:.10,conceptual:.15}},MR:{enabled:true,maxPartsLimit:18},MT:{adaptRate:.08,explorationFloor:.35},ME:{diversityPenalty:1,regressionTolerance:.03,fixedAudit:{fidelity:.30,recognizability:.25,completeness:.25,aesthetics:.20}}};
 const clone=x=>JSON.parse(JSON.stringify(x)), cap=(x,l=0,h=1)=>Math.max(l,Math.min(h,x)), esc=x=>String(x).replace(/[&<>"']/g,s=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[s]));
 const grammars={
  "sailboat":[[-1,0,0,0,"long"],[0,2,1,0,"tall"],[1,0,1,0,"flat"],[0,2,1,-.7,"small"]],
@@ -26,7 +26,7 @@ const pick=a=>a[Math.floor(rand()*a.length)];
 function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return ((t^t>>>14)>>>0)/4294967296}}
 function setStatus(s){$("status").textContent=s}
 function filtered(){let q=$("search").value.toLowerCase();return inventory.filter(x=>(x.name+" "+x.type).toLowerCase().includes(q))}
-function showInventory(){ $("selected").textContent=selected.size+" / "+inventory.length; $("inventory").innerHTML=filtered().map(x=>'<label class="item"><img loading="lazy" src="'+esc(x.image)+'" alt=""><input type="checkbox" data-id="'+x.id+'" '+(selected.has(x.id)?"checked":"")+'><span>'+esc(x.name)+'</span><small>'+esc(x.type)+' · $'+x.unit_cost_usd.toFixed(2)+'</small></label>').join("")}
+function showInventory(){ $("selected").textContent=selected.size+" / "+inventory.length; $("inventory").innerHTML=filtered().map(x=>'<label class="item"><img loading="lazy" src="'+esc(x.image)+'" alt=""><input type="checkbox" data-id="'+x.id+'" '+(selected.has(x.id)?"checked":"")+'><span>'+esc(x.name)+'</span><small>'+esc(x.morphology?.kind||x.type)+' · '+esc(x.dimensions_mm.join('×'))+' mm · $'+x.unit_cost_usd.toFixed(2)+'</small></label>').join("")}
 $("inventory").onchange=e=>{if(e.target.dataset.id){e.target.checked?selected.add(e.target.dataset.id):selected.delete(e.target.dataset.id);$("selected").textContent=selected.size+" / "+inventory.length}};
 $("search").oninput=showInventory;$("all").onclick=()=>{selected=new Set(inventory.map(x=>x.id));showInventory()};$("none").onclick=()=>{selected.clear();showInventory()};$("filtered").onclick=()=>{filtered().forEach(x=>selected.add(x.id));showInventory()};
 $("rules").value=JSON.stringify(defaults,null,2);$("resetRules").onclick=()=>{$("rules").value=JSON.stringify(defaults,null,2)};
@@ -35,38 +35,73 @@ function rules(){let o=JSON.parse($("rules").value);for(let k of Object.keys(def
  if(!o.E.maxSemanticShare||!o.E.maxConceptShare||!o.E.maxPopulationShare)throw Error("Share limits must be positive");
  for(const k of ["semantic","visual","structural","material","construction","conceptual"])if(!Number.isFinite(o.E.weights?.[k])||o.E.weights[k]<0)throw Error("Invalid E.weights."+k);
  if(!Object.values(o.E.weights).some(x=>x>0))throw Error("Positive diversity weight required");
- for(const [k,v] of [["MT.explorationFloor",o.MT.explorationFloor],["ME.regressionTolerance",o.ME.regressionTolerance],["ME.diversityPenalty",o.ME.diversityPenalty]])if(!Number.isFinite(v)||v<0||v>1)throw Error("Invalid "+k);return o}
+ for(const [k,v] of [["MT.explorationFloor",o.MT.explorationFloor],["ME.regressionTolerance",o.ME.regressionTolerance],["ME.diversityPenalty",o.ME.diversityPenalty]])if(!Number.isFinite(v)||v<0||v>1)throw Error("Invalid "+k);const ms=o.T.materialSelection;if(!ms)throw Error("Missing T.materialSelection");for(const k of ["sizeWeight","shapeWeight","morphologyWeight","rarityWeight","repeatPenalty","explore","inheritCandy"])if(!Number.isFinite(ms[k])||ms[k]<0||ms[k]>1)throw Error("Invalid T.materialSelection."+k);if(ms.sizeWeight+ms.shapeWeight+ms.morphologyWeight<=0||!Number.isInteger(ms.attempts)||ms.attempts<1||ms.attempts>30)throw Error("Invalid material selection");return o}
 function oriented(item,role){const d=[...item.dimensions_mm].sort((a,b)=>b-a);switch(role){case"tall":return[d[1],d[2],d[0]];case"longY":return[d[1],d[0],d[2]];case"wheel":return[d[0],d[2],d[1]];default:return d}}
-function choose(pool,role){let group=pool.filter(x=>role==="wheel"?["cup","hard","roll"].includes(x.type):role==="small"?Math.max(...x.dimensions_mm)<50:role==="flat"?["bar","box","pouch"].includes(x.type):role==="tall"?["bar","roll","box"].includes(x.type):Math.max(...x.dimensions_mm)>40);return pick(group.length?group:pool)}
+
+const targets={wheel:[35,[1,.95,.38],[.9,.55,.4],["disc","cup","tube","rounded-block"]],small:[24,[1,.8,.65],[.55,.55,.55],["oval","sphere","cone","rounded-block","square","disc","brick","gem"]],flat:[85,[1,.65,.12],[.15,.9,.8],["slab","ribbon","carton","pillow","flat-roll","ribbed-bar"]],tall:[75,[1,.3,.28],[.45,.55,.8],["tube","twist-roll","rounded-bar","ribbed-bar","brick","carton","ribbon"]],longY:[85,[1,.35,.16],[.3,.75,.75],["ribbon","slab","ribbed-bar","carton","long-pouch"]],long:[85,[1,.38,.24],[.4,.65,.75],["rounded-bar","twin-bar","tube","twist-roll","carton","long-pouch","ribbon"]]};
+function morphology(item){return item.morphology||{kind:item.type,mesh:item.shape==="cylinder"?"cylinder":"box",roundness:.3,flatness:.6,rigidity:.7}}
+function materialKey(item){return morphology(item).kind+":"+[...item.dimensions_mm].sort((a,b)=>b-a).map(v=>Math.round(Math.log2(Math.max(1,v))*3)).join(",")}
+function materialContext(pool){let counts={};for(const i of pool){const k=materialKey(i);counts[k]=(counts[k]||0)+1}return {counts,usage:{},morphUsage:{},ids:{}}}
+function materialScore(item,role,parts,ctx,ms,anchor){
+ const [target,ratio,morph,kinds]=targets[role]||targets.long,d=[...item.dimensions_mm].sort((a,b)=>b-a),m=morphology(item),k=materialKey(item);
+ const relative=anchor?Math.max(...anchor.d)*(role==="small"?.32:role==="wheel"?.45:role==="flat"?.9:.85):target;
+ const desired=Math.max(9,Math.sqrt(target*Math.max(9,relative)));
+ const size=Math.exp(-Math.abs(Math.log(d[0]/desired))*1.7),shape=Math.exp(-3*d.reduce((s,x,i)=>s+Math.abs(x/d[0]-ratio[i]),0));
+ const v=[m.roundness,m.flatness,m.rigidity];const mf=.65*Math.exp(-1.7*v.reduce((s,x,i)=>s+Math.abs(x-morph[i]),0))+.35*(kinds.includes(m.kind)?1:.12);
+ const fit=(ms.sizeWeight*size+ms.shapeWeight*shape+ms.morphologyWeight*mf)/(ms.sizeWeight+ms.shapeWeight+ms.morphologyWeight);
+ const rarity=Math.pow(ctx.counts[k]||1,-ms.rarityWeight)*Math.pow(1+(ctx.usage[k]||0),-ms.rarityWeight*.45)*Math.pow(1+(ctx.morphUsage[m.kind]||0),-ms.rarityWeight*.35);
+ const repeats=parts.filter(p=>p.item.id===item.id).length,same=parts.filter(p=>morphology(p.item).kind===m.kind).length;
+ return ((1-ms.explore)*Math.max(.015,fit)**2+ms.explore*.18)*rarity*Math.pow(1-ms.repeatPenalty*.85,repeats)*Math.pow(1-ms.repeatPenalty*.35,Math.max(0,same-1))
+}
+function choose(pool,role,parts,ctx,ms,anchor){let w=pool.map(i=>materialScore(i,role,parts,ctx,ms,anchor)),x=rand()*w.reduce((a,b)=>a+b,0);for(let i=0;i<pool.length;i++){x-=w[i];if(x<=0)return pool[i]}return pool.at(-1)}
+function recordMaterials(parts,ctx){for(const p of parts){const k=materialKey(p.item),m=morphology(p.item).kind;ctx.usage[k]=(ctx.usage[k]||0)+1;ctx.morphUsage[m]=(ctx.morphUsage[m]||0)+1;ctx.ids[p.item.id]=(ctx.ids[p.item.id]||0)+1}}
 function collision(a,b){return a.p.every((x,i)=>Math.abs(x-b.p[i])<(a.d[i]+b.d[i])/2-1e-6)}
 function cost(parts,R){return parts.reduce((s,p)=>s+p.item.unit_cost_usd,0)+Math.max(0,parts.length-1)*R.glueCost}
-function generate(family,pool,R,T,budget,parent){
+function generate(family,pool,R,T,budget,parent,ctx=materialContext(pool)){
  const parts=[], map=new Map(), template=grammars[family].map(x=>[...x]);let failed=0;
  if(rand()<T.detail)template.push([0,2,1,rand()*1.6-.8,"small"]);
  if(rand()<T.detail)template.push([0,0,-1,0,"small"]);
  if(parent&&rand()<T.mutation)template.push([0,pick([0,1,2]),pick([-1,1]),rand()*1.8-.9,"small"]);
  for(let i=0;i<Math.min(template.length,R.maxParts);i++){
   let [orig,axis,sign,offset,role]=template[i];if(i>0&&!map.has(orig)){failed++;continue}if(i>0)orig=map.get(orig);
-  let prior=parent?.parts[i]?.item;let item=prior&&rand()>T.mutation&&pool.some(x=>x.id===prior.id)?prior:choose(pool,role);let d=oriented(item,role),p=[0,0,0],contact=null;
+  const ms=T.materialSelection||defaults.T.materialSelection,prior=parent?.parts[i]?.item,remaining=budget-cost(parts,R)-(parts.length?R.glueCost:0),affordable=pool.filter(x=>x.unit_cost_usd<=remaining+1e-8),tried=new Set();let accepted=false;
+ for(let attempt=0;attempt<ms.attempts;attempt++){let choices=affordable.filter(x=>!tried.has(x.id));if(!choices.length)break;let item=attempt===0&&prior&&rand()<ms.inheritCandy*(1-T.mutation)&&choices.some(x=>x.id===prior.id)?choices.find(x=>x.id===prior.id):choose(choices,role,parts,ctx,ms,i>0?parts[orig]:null);tried.add(item.id);let d=oriented(item,role),p=[0,0,0],contact=null;
   if(i>0){let a=parts[orig];p=[...a.p];p[axis]+=sign*(a.d[axis]+d[axis])/2;let transverse=axis===0?1:0;p[transverse]+=offset*(a.d[transverse]+d[transverse])/2*.75;
    contact=[0,1,2].filter(k=>k!==axis).map(k=>Math.min(a.p[k]+a.d[k]/2,p[k]+d[k]/2)-Math.max(a.p[k]-a.d[k]/2,p[k]-d[k]/2));
-   if(contact.some(x=>x<R.minContactMM)){failed++;continue}
+   if(contact.some(x=>x<R.minContactMM))continue
   }
   let part={item,d,p,parent:i===0?-1:orig,axis,sign,contact};
-  if(parts.some(a=>collision(a,part))||cost([...parts,part],R)>budget+1e-8){failed++;continue}
-  map.set(i,parts.length);parts.push(part)
+  if(parts.some(a=>collision(a,part))||cost([...parts,part],R)>budget+1e-8)continue;
+  map.set(i,parts.length);parts.push(part);accepted=true;break;
+ }if(!accepted)failed++;
  }
  if(parts.length<R.minParts)return null;
  return {family,parts,failed,cost:cost(parts,R),minutes:2+1.25*(parts.length-1)+.35*parts.filter(p=>p.axis===2&&p.sign<0).length}
 }
-// Orthographic 3D cuboid mesh renderer, no metadata or captions in judge images.
+
+function partMesh(part){
+ const m=morphology(part.item).mesh,d=part.d,result=[],emit=(pts,light)=>result.push({vertices:pts.map(v=>v.map((x,k)=>x+part.p[k])),light});
+ const order=[0,1,2].sort((a,b)=>d[b]-d[a]);
+ function lathe(axis,rings,offset=[0,0,0],steps=12,rounded=false){let o=[0,1,2].filter(k=>k!==axis),vs=rings.map(([z,r])=>Array.from({length:steps},(_,i)=>{let t=i*2*Math.PI/steps,v=[...offset],c=Math.cos(t),s=Math.sin(t);v[axis]+=z;v[o[0]]+=(rounded?Math.sign(c)*Math.sqrt(Math.abs(c)):c)*r*d[o[0]]/2;v[o[1]]+=(rounded?Math.sign(s)*Math.sqrt(Math.abs(s)):s)*r*d[o[1]]/2;return v}));for(let j=0;j<vs.length-1;j++)for(let i=0;i<steps;i++){let n=(i+1)%steps;emit([vs[j][i],vs[j][n],vs[j+1][n],vs[j+1][i]],.76+.25*Math.cos(i*2*Math.PI/steps-.8))}emit(vs[0],.68);emit(vs.at(-1),1.08)}
+ if(m==="box"){const v=Array.from({length:8},(_,i)=>d.map((x,k)=>((i>>k&1)?1:-1)*x/2));[[0,2,6,4],[1,5,7,3],[0,4,5,1],[2,3,7,6],[0,1,3,2],[4,6,7,5]].forEach((a,i)=>emit(a.map(k=>v[k]),[.76,.93,.66,.88,.58,1.12][i]));return result}
+ const a=m==="cylinder"&&morphology(part.item).kind!=="disc"?order[0]:order[2],h=d[a]/2;
+ if(m==="cylinder")lathe(a,[[-h,1],[h,1]]);
+ else if(m==="frustum")lathe(a,[[-h,.72],[h,1]]);
+ else if(m==="cone")lathe(a,[[-h,1],[h,.06]]);
+ else if(m==="ellipsoid"){let ax=order[0],q=d[ax]/2;lathe(ax,Array.from({length:9},(_,i)=>{let t=-Math.PI/2+i*Math.PI/8;return [Math.sin(t)*q,Math.cos(t)]}))}
+ else if(m==="lollipop"){let ax=order[0],q=d[ax]/2,r=Math.min(d[order[1]],d[order[2]])/2,off=[0,0,0];off[ax]=q-r;lathe(ax,Array.from({length:7},(_,i)=>{let t=-Math.PI/2+i*Math.PI/6;return [Math.sin(t)*r,Math.cos(t)]}),off);lathe(ax,[[-q,.16],[q-r,.16]])}
+ else if(m==="gem")lathe(a,[[-h,.45],[-h*.15,.85],[h*.4,1],[h,.32]],undefined,8);
+ else lathe(a,[[-h,.82],[-h*.68,1],[h*.68,1],[h,.82]],undefined,12,true);return result
+}
+
+// Procedural 3D mesh renderer; no intent metadata.
 function shade(hex,k){const v=parseInt(hex.slice(1),16);return "#"+[v>>16&255,v>>8&255,v&255].map(x=>Math.round(cap(x*k,0,255)).toString(16).padStart(2,"0")).join("")}
 function render(parts,azimuth,elevation=.43,size=256){
  const c=document.createElement("canvas");c.width=c.height=size;const ctx=c.getContext("2d");ctx.fillStyle="#f5f2ec";ctx.fillRect(0,0,size,size);
  const ca=Math.cos(azimuth),sa=Math.sin(azimuth),ce=Math.cos(elevation),se=Math.sin(elevation);const project=([x,y,z])=>[ca*x-sa*y,-se*(sa*x+ca*y)-ce*z,ce*(sa*x+ca*y)-se*z];
  const faceIds=[[0,2,6,4],[1,5,7,3],[0,4,5,1],[2,3,7,6],[0,1,3,2],[4,6,7,5]];
  const lights=[.76,.93,.66,.88,.58,1.12],faces=[],points=[];
- for(const part of parts){const v=Array.from({length:8},(_,i)=>project(part.p.map((x,k)=>x+((i>>k&1)?1:-1)*part.d[k]/2)));points.push(...v);faceIds.forEach((idx,i)=>{const q=idx.map(k=>v[k]);faces.push({q,depth:q.reduce((s,p)=>s+p[2],0)/4,color:shade(part.item.color,lights[i]),part,face:i})})}
+ for(const part of parts){for(const f of partMesh(part)){const q=f.vertices.map(project);points.push(...q);faces.push({q,depth:q.reduce((s,p)=>s+p[2],0)/q.length,color:shade(part.item.color,f.light),part})}}
  const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);const scale=(size-34)/Math.max(1,xmax-xmin,ymax-ymin),ox=size/2-(xmax+xmin)/2*scale,oy=size/2-(ymax+ymin)/2*scale;
  faces.sort((a,b)=>a.depth-b.depth);
  for(const f of faces){ctx.beginPath();f.q.forEach((p,i)=>i?ctx.lineTo(ox+p[0]*scale,oy+p[1]*scale):ctx.moveTo(ox+p[0]*scale,oy+p[1]*scale));ctx.closePath();ctx.fillStyle=f.color;ctx.fill();ctx.strokeStyle="#28212a45";ctx.lineWidth=.7;ctx.stroke()}
@@ -172,10 +207,10 @@ $("start").onclick=async()=>{if(active)return;active=true;stop=false;$("start").
  if(!Number.isInteger(N)||N<1||N>1000||!Number.isInteger(S)||S<1||S>N||!Number.isInteger(G)||G<1||G>30||!Number.isFinite(B)||B<=0||!pool.length)throw Error("Check population, survivors, iterations, budget and inventory.");
  if(mode!=="preview")await setupJudge(mode,$("device").value);
  results=[];audit=[];page=60;$("generation").innerHTML='<option value="all">All iterations</option>';$("filter").value="all";$("audit").textContent="";$("export").disabled=false;rand=rng(+$("seed").value);let parents=[],archive=[];gallery(true);displayDiversity();$("progress").max=N*G;$("progress").value=0;
- for(let g=1;g<=G&&!stop;g++){const batch=[],seen=new Set(),familyCounts={};let attempts=0;$("generation").insertAdjacentHTML("beforeend",'<option value="'+g+'">Iteration '+g+'</option>');
- while(batch.length<N&&!stop&&attempts++<N*250){const {parent,family}=chooseFamily(families,parents,familyCounts,N,RTE.T,RTE.E,RTE.MT);const x=generate(family,pool,RTE.R,RTE.T,B,parent);if(!x)continue;const sig=signature(x);if(seen.has(sig))continue;seen.add(sig);familyCounts[family]=(familyCounts[family]||0)+1;x.id="G"+g+"-"+String(batch.length+1).padStart(3,"0");x.generation=g;x.image=montage(x.parts);x.silhouette=silhouette(x.parts);setStatus("Iteration "+g+"/"+G+" · evaluating "+(batch.length+1)+"/"+N+" ("+mode+")");
+ for(let g=1;g<=G&&!stop;g++){const batch=[],seen=new Set(),familyCounts={},materialUse=materialContext(pool);let attempts=0;$("generation").insertAdjacentHTML("beforeend",'<option value="'+g+'">Iteration '+g+'</option>');
+ while(batch.length<N&&!stop&&attempts++<N*250){const {parent,family}=chooseFamily(families,parents,familyCounts,N,RTE.T,RTE.E,RTE.MT);const x=generate(family,pool,RTE.R,RTE.T,B,parent,materialUse);if(!x)continue;const sig=signature(x);if(seen.has(sig))continue;seen.add(sig);recordMaterials(x.parts,materialUse);familyCounts[family]=(familyCounts[family]||0)+1;x.id="G"+g+"-"+String(batch.length+1).padStart(3,"0");x.generation=g;x.image=montage(x.parts);x.silhouette=silhouette(x.parts);setStatus("Iteration "+g+"/"+G+" · evaluating "+(batch.length+1)+"/"+N+" ("+mode+")");
  x.visual=await blindJudge(x.image,mode);if(x.visual)x.visual.fidelity=fidelity(x.visual.guess,x.family);x.score=x.visual?quality(x.visual,RTE.E):null;x.winner=false;x.selectionStatus=mode==="preview"?"unjudged":"pending";batch.push(x);results.push(x);$("progress").value=results.length;if(batch.length%10===0)gallery();await new Promise(resolve=>setTimeout(resolve,0))}
- if(mode==="preview"){audit.push({generation:g,changes:["Preview only; no scores, survivors, or evolution."],admitted:batch.length,attempts})}else{parents=selectSurvivors(batch,S,RTE.E,archive);audit.push({...adapt(RTE,batch,parents,g,S,archive,audit.at(-1)),admitted:batch.length,attempts,selected:parents.map(x=>x.id)});archive.push(...parents);}
+ if(mode==="preview"){audit.push({generation:g,changes:["Preview only; no scores, survivors, or evolution."],admitted:batch.length,attempts})}else{parents=selectSurvivors(batch,S,RTE.E,archive);audit.push({...adapt(RTE,batch,parents,g,S,archive,audit.at(-1)),admitted:batch.length,attempts,materials:{uniqueCandyIDs:Object.keys(materialUse.ids).length,uniqueGeometryBins:Object.keys(materialUse.usage).length,morphologyCounts:materialUse.morphUsage},selected:parents.map(x=>x.id)});archive.push(...parents);}
  $("audit").textContent=JSON.stringify(audit,null,2);displayDiversity();gallery();if(batch.length<N&&!stop){setStatus("Insufficient distinct feasible candidates: "+batch.length+"/"+N);break}
  }
  if(stop)setStatus("Stopped · "+results.length+" retained");else if(results.length===N*G)setStatus("Complete · "+results.length+" rendered candidates · "+audit.filter(x=>x.diversity&&!x.diversity.pass).length+" diversity-failed iterations.");$("rules").value=JSON.stringify(RTE,null,2)
