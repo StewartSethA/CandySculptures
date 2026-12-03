@@ -13,9 +13,11 @@ agent working here, on either side, should read this file first.
 
 ## Rules for an agent working for Jaden
 
-1. **Work on `jaden`.** Never commit to, push to, or force-push `main`.
-   Never force-push anything. Work reaches `main` only by a pull request or
-   when Jaden says to merge.
+1. **Work on `jaden`, land on `main` often.** Never commit straight to
+   `main` and never force-push anything. Each time a piece works, open a pull
+   request from `jaden` and merge it (Jaden's standing instruction,
+   2026-12-03). Small and frequent: work that sits only on `jaden` is work
+   Seth's agent cannot see and may build over.
 2. **Sync before you start and before every push:**
    `git fetch origin && git merge origin/main` (merge, not rebase: the branch
    is public). Then tell Jaden in two or three lines what Seth changed since
@@ -39,9 +41,39 @@ agent working here, on either side, should read this file first.
    and `inventory.csv` are Seth's record of his run. New experiments get new
    file names.
 
+## Who owns what
+
+So each agent can see what the other side is building on. "Owns" means: edit
+freely. Anything else: read it, use it, but check the notes column first.
+
+| Path | Owner | Notes |
+|---|---|---|
+| `browser.html`, `browser-engine.js`, `index.html`, `BROWSER_RULESETS.md`, `assets/` | Seth | Jaden's rating UI reads the Export file `browser-engine.js` produces. Fields it relies on are listed below. |
+| `run.py`, `RULESETS.md`, `experiment.html`, `inventory.csv` | Seth | The rating UI can also read `results.json` from `run.py`. |
+| `rating/`, `ratings/` | Jaden | Human rating UI, its server, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
+| `coordination/jaden.md`, `coordination/seth.md` | each their own | |
+| `README.md`, `AGENTS.md`, `.gitignore` | shared | Add your own section; leave the other person's sections alone. |
+
+**Interfaces Jaden's work depends on** (changing these is fine, but say so in
+`coordination/seth.md` in the same commit so the other side can follow):
+
+- The browser lab Export file: top-level `results[]`, each with `id`,
+  `family`, `generation`, `winner`, `score`, `visual.guess`, `cost`,
+  `minutes`, and `parts[]` of `{item, d, p}` where `item` is a
+  `catalog.json` entry (`id`, `name`, `brand`, `flavor`, `color`, `shape`).
+- `assets/candy/catalog.json` item IDs (`c001`...). Votes are keyed by a hash
+  of item IDs and positions, so renumbering items orphans collected votes.
+
+**If your person asks for something that would overwrite, restructure or
+break something in the other person's column**, do not just do it. Tell them
+what it would break and whose it is, and offer the alternative (a new file,
+an added field instead of a renamed one, a note in the coordination file).
+If they still want it, do it as a separate commit and say so in your
+coordination file. This applies in both directions.
+
 ## For Seth and his agent
 
-Nothing here asks you to slow down. Three things would help:
+Nothing here asks you to slow down. Besides the ownership table above, three things would help:
 
 - Glance at `coordination/jaden.md` on the `jaden` branch
   (`git fetch && git show origin/jaden:coordination/jaden.md`) before a big
