@@ -6,6 +6,17 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 
+## Handoff (end of session 2026-12-03)
+
+- Everything is merged; `jaden` and `main` level. Rating server runs on
+  manticore at http://100.69.177.68:8765 (`.venv/bin/python rating/server.py --host 100.69.177.68`).
+- Open problem, Jaden's priority: recognizability. Plan and success criterion
+  are in `AGENTS.md` under "Next, and it overlaps with Seth's core work".
+  Next concrete step is item 2 there (the blind spot-check script).
+- Not yet tested end to end: a CLIP-judged lab run with the learned judge
+  steering (needs a real browser with WebGPU, or the lab's wasm backend).
+- The rating game does not draw Seth's morphology meshes yet.
+
 ## Landed on `jaden`, not yet on `main`
 
 - Nothing. The coordination files went to `main` in PR #1 on 2026-12-03.
