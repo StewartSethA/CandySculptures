@@ -27,3 +27,17 @@ Running `run.py` recreates the separate PNGs, `results.json`, the linked HTML ga
 - [Expanded modeled asset library](assets/candy/catalog.json)
 
 For local use: `python -m http.server 8000`, then open `http://localhost:8000/browser.html`. The original `run.py` regenerates `index.html`; `browser.html` is the stable browser-lab entry point. GitHub Pages source: main, root. The browser lab does not require ChatGPT; model weights download on first use. Visual inference has not been tested in a real browser in this session.
+
+## Human rating UI
+
+`rating/` is a pairwise rating game for people: two sculptures side by side, press ← or → for the one you prefer. It works on browser-lab exports and on `run.py` output, hides the family label and machine score until after each pick, and appends every pick to `ratings/votes.jsonl` so the automatic judges can be checked against (and later trained on) real preferences.
+
+![Candy Sculpture Showdown](rating/screenshot.jpg)
+
+```sh
+# in the browser lab, press Export and save the file into ratings/runs/  (or: python run.py)
+python rating/server.py        # standard library only
+# open http://localhost:8765
+```
+
+Keys: ← / → pick, ↓ can't decide, U undo, L leaderboard, drag to spin. It needs the small Python server (to save votes), so it does not run from GitHub Pages. Details, data format and how pairs are chosen: [rating/README.md](rating/README.md).
