@@ -6,6 +6,16 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 
+## Handoff (recognizability, 2026-12-03 evening)
+
+- Spot-check: `python rating/spotcheck.py make EXPORT.json ratings/spotcheck/NAME --per-family 2`, give two
+  fresh subagents half the PNGs each plus families.txt (never key.json); they write answers-*.json; then
+  `spotcheck.py score`. Baseline v4: 7% named / 13% forced choice. With `?blueprints`: 7% / 23%.
+- Blocker: one absolute size per role (see the AGENTS.md recognizability section). Proposed a per-entry
+  size factor in Seth's generate(); waiting on Seth, or Jaden's OK, before touching it.
+- A tighter-size rules run (sizeWeight .7, rarityWeight .15, explore .03) was generated but not
+  spot-checked; one look showed legs still as big as the body.
+
 ## Handoff (end of session 2026-12-03)
 
 - Everything is merged; `jaden` and `main` level. Rating server runs on

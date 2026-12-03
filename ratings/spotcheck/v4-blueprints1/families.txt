@@ -1,0 +1,15 @@
+house
+bridge
+sailboat
+airplane
+chair
+satellite
+dog
+race car
+butterfly
+flower
+tower
+locomotive
+robot
+truck
+abstract sculpture

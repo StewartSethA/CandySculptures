@@ -20,6 +20,7 @@ const grammars={
  "chair":[[-1,0,0,0,"flat"],[0,2,-1,-.6,"tall"],[0,2,-1,.6,"tall"],[0,2,1,-.8,"tall"],[0,1,1,0,"small"],[0,1,-1,0,"small"]],
  "abstract sculpture":[[-1,0,0,0,"flat"],[0,2,1,0,"tall"],[1,0,1,.4,"long"],[1,0,-1,-.4,"long"],[2,2,1,0,"small"]]
 };
+if(new URLSearchParams(location.search).has("blueprints"))Object.assign(grammars,(await import("./blueprints.js")).blueprints); // COORD(jaden): opt-in richer templates (?blueprints), see AGENTS.md
 const categories=Object.keys(grammars);
 const vocabulary=[...categories,"boat","car","train","bird","fish","cat","horse","helicopter","rocket","ship","tree","person","animal","building","pile of candy","unrecognizable object"];
 let inventory=[], selected=new Set(), results=[], audit=[], active=false, stop=false, page=60, rand=Math.random, clip=null, vlm=null, backend="";
