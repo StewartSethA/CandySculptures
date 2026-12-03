@@ -7,3 +7,5 @@ Morphology v3: catalog IDs and export schema preserved; estimated geometry chang
 Morphology v4: versioned catalog fetch, actual mesh thumbnails, morphology filter and visible showcase; preserved Jaden's human-link integration.
 
 Morph5: recursive defaults for legacy/partial rules; preserve extra settings, human-link, blueprints and ads. No edits to Jaden's modules.
+
+Quality6: visible scoring controls, optional recognition/fidelity, fixed audit alignment; human-link, blueprints and ads preserved. No changes to rating data or API.

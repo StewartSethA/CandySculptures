@@ -1,0 +1,13 @@
+{
+  "mode": "synthetic regression fixtures, not live browser inference",
+  "tests": 8,
+  "disabledRecognitionScore": 0.4888888888888889,
+  "openScore": 0.8200000000000001,
+  "auditRecognition": 0,
+  "defaultWeights": {
+    "fidelity": 0.3,
+    "recognizability": 0.1,
+    "completeness": 0.25,
+    "aesthetics": 0.35
+  }
+}
