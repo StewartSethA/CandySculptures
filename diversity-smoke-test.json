@@ -1,0 +1,35 @@
+{
+  "mode": "synthetic fixtures; no browser/model inference",
+  "identicalTowers": {
+    "population": 200,
+    "survivors": 1,
+    "pass": false,
+    "failures": [
+      "Population semantic concentration",
+      "Population diversity below threshold",
+      "Survivor shortfall: 1/12",
+      "Survivor diversity below threshold"
+    ],
+    "nearDuplicateRate": 1
+  },
+  "mixed": {
+    "survivors": 12,
+    "towers": 1
+  },
+  "diverse": {
+    "survivors": 12,
+    "pass": true
+  },
+  "crossIterationDuplicate": {
+    "novelFraction": 0
+  },
+  "semanticCap": {
+    "survivors": 3
+  },
+  "meta": {
+    "inheritBefore": 0.65,
+    "inheritAfter": 0.49,
+    "mutationBefore": 0.25,
+    "mutationAfter": 0.33
+  }
+}
