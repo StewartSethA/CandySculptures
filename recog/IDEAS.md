@@ -48,7 +48,7 @@ tick leaves off, write the result on the leaf, add leaves you discover, never de
   scores all three renders per name, (4) framing.
 
 ## Order of play
-M1, D1, C1, M2+M3, A2, B2+B3, D2, A1, B1, B4, C3, E1, A4, M4. Reorder only with a reason.
+M1, C2, D1, C1, M2+M3, A2, B2+B3, D2, A1, B1, B4, C3, E1, A4, M4. Reorder only with a reason.
 
 ## M. Measurement first (trust the numbers before chasing them)
 - [ ] **M1 clean re-measure of the critic.** Hypothesis: the critic helps dev by fixing
@@ -129,11 +129,13 @@ M1, D1, C1, M2+M3, A2, B2+B3, D2, A1, B1, B4, C3, E1, A4, M4. Reorder only with 
 - [ ] **C4 two-glance acceptance.** Accept a plan only if two independent blind guesses
   both name it. Costs one more call per name per round; try only if M1 shows the critic
   accepting plans Sol then misses.
-- [ ] **C2 Sol as the inner guesser. ON HOLD: needs Jaden's yes.** One batched opencode
-  call per critique round instead of a Sonnet call per name: aligned with the judge of
-  record and no Claude quota. But the validator would then measure Sol agreeing with
-  itself, and render.py would need opencode to run. Do not do this unless a line from
-  Jaden appears here.
+- [ ] **C2 Sol as the inner guesser. Approved by Jaden 2026-12-03 21:45.** One batched
+  opencode call per critique round (all names' PNGs in one temp folder, as `solcheck.sh`
+  stage 1 does) instead of a Sonnet guess per name: aligned with the judge of record and
+  no Claude quota. Keep the Sonnet guess as fallback when opencode fails, behind a flag
+  (`--guesser sol|claude`). Say plainly in PROGRESS.md that from then on the held-out
+  check partly measures Sol agreeing with itself, and watch the validator's 1 hour
+  render timeout. Do it right after M1 (it makes every later leaf cheaper).
 
 ## D. Views and drawing (re-render cached plans: zero Claude calls, Sol judges)
 - [ ] **D1 framing.** The coffee mug is cut off by the frame. Fit every sculpture to the
