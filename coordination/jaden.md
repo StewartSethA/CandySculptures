@@ -4,6 +4,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## In progress
 
+- `recog/hitl_e2e.py` (iteration 6): headless closed-loop proof of the rating setup with a simulated rater and temp data; all steps PASS (see recog/PROGRESS.md). No shared files touched.
 - Recognizability loop (`recog/`, see `recog/PROGRAM.md`, log in `recog/PROGRESS.md`).
   `recog/render.py OUTDIR NAME...` turns any noun into candy renders: a Sonnet planner writes a part
   plan (sizes in mm, faces, colours), `recog/assemble.js` picks the closest catalog candies and places
