@@ -1,0 +1,1466 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9742520620007532,
+  "cost": 21.455000000000005,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c073",
+    "name": "M&M's pretzel \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -201,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c073",
+    "name": "M&M's pretzel \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -183,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c073",
+    "name": "M&M's pretzel \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -165,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c073",
+    "name": "M&M's pretzel \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -147,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c073",
+    "name": "M&M's pretzel \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -129,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     -45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     -45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     45,
+     37.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     -29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     -29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     -29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     -29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     29,
+     -54.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     62
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     70
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     78
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     86
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     72,
+     0,
+     94
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c375",
+    "name": "Ferrero Rocher dark Rondnoir \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     -12,
+     0,
+     65.5
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c522",
+    "name": "Candy melts molded dome brown small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     139,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     79.75,
+     63,
+     -61.7
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     79.75,
+     -63,
+     -61.7
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -58,
+     63,
+     -61.7
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -58,
+     -63,
+     -61.7
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     54,
+     79,
+     20
+    ],
+    "p": [
+     172,
+     0,
+     -59
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0735126983161005,
+  "cost": 27.22499999999999,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     28,
+     160,
+     76
+    ],
+    "p": [
+     -218,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     28,
+     160,
+     76
+    ],
+    "p": [
+     -190,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     28,
+     160,
+     76
+    ],
+    "p": [
+     -162,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     28,
+     160,
+     76
+    ],
+    "p": [
+     -134,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     -176,
+     0,
+     44
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     -142.5,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     -142.5,
+     27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     -47.5,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     -47.5,
+     27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     47.5,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     47.5,
+     27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     142.5,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     142.5,
+     27.5,
+     -60
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     65
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     85
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     95
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     105
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -12,
+     0,
+     71.5
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     139,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     104.50000000000001,
+     61,
+     -63
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     104.50000000000001,
+     -61,
+     -63
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -76,
+     61,
+     -63
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -76,
+     -61,
+     -63
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     54,
+     79,
+     20
+    ],
+    "p": [
+     217,
+     0,
+     -60
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1126897556448248,
+  "cost": 22.915,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c511",
+    "name": "Candy tub black canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -201,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -183,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -165,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -147,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     18,
+     105,
+     65
+    ],
+    "p": [
+     -129,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     -45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -187.5,
+     45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     -45,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -142.5,
+     45,
+     37.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     -29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     -29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     -29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     -29,
+     -54.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     29,
+     -63.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     29,
+     -54.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     65
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     85
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     95
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     72,
+     0,
+     105
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c374",
+    "name": "Ferrero Rocher Raffaello \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     -12,
+     0,
+     65.5
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     139,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     79.75,
+     64,
+     -61.7
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     79.75,
+     -64,
+     -61.7
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -58,
+     64,
+     -61.7
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -58,
+     -64,
+     -61.7
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c265",
+    "name": "Dots sour \u2014 mini box",
+    "d": [
+     54,
+     79,
+     20
+    ],
+    "p": [
+     172,
+     0,
+     -59
+    ]
+   }
+  ]
+ }
+]

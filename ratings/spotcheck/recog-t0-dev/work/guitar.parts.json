@@ -1,0 +1,776 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7078817804865304,
+  "cost": 8.335,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     65,
+     140,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -47.5,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -28.5,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -9.5,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     9.5,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     28.5,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     47.5,
+     124.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     37.5,
+     0,
+     10.5
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     35,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     40,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     225.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     318.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     411.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     469
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     491
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     513
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     42.5,
+     500.9
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -42.5,
+     500.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7622129887563145,
+  "cost": 5.554999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     -52.5,
+     0
+    ]
+   },
+   {
+    "what": "lower bout",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     52.5,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c030",
+    "name": "Reese's Big Cup \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     17.5,
+     0,
+     11.25
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     16.5,
+     0,
+     -45
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     230.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     323.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     416.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     474
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     496
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     518
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     43,
+     505.9
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -43,
+     505.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8168922299666241,
+  "cost": 11.195000000000002,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     65,
+     140,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     65,
+     140,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     37.5,
+     0,
+     10.5
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     35,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     40,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     256.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     349.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     442.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     500
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     522
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     544
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     566
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     50.5,
+     546.2
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     -50.5,
+     546.2
+    ]
+   }
+  ]
+ }
+]

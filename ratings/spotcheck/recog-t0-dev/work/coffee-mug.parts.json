@@ -1,0 +1,296 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9726074516251308,
+  "cost": 6.234999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     62
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     66
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     21
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     -21
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     69.5,
+     14.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9769210871995775,
+  "cost": 6.234999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     62
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     66
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     21
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     -21
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     14,
+     59
+    ],
+    "p": [
+     0,
+     70,
+     14.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9769210871995775,
+  "cost": 6.234999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     62
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     66
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     21
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     56.5,
+     -21
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     15,
+     14,
+     59
+    ],
+    "p": [
+     0,
+     70,
+     14.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,566 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9546270733070357,
+  "cost": 6.4350000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c480",
+    "name": "Hollow chocolate egg blue foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     44,
+     35,
+     31
+    ],
+    "p": [
+     92,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     118,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     126,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     134,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -120.5,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     -1.3000000000000007
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0178992492984558,
+  "cost": 6.4350000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c497",
+    "name": "Candy melts molded dome blue \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -38.5
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     38.5
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     57
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     44,
+     35,
+     31
+    ],
+    "p": [
+     92,
+     0,
+     -6.5
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     118,
+     0,
+     2.799999999999999
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     126,
+     0,
+     2.799999999999999
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     134,
+     0,
+     2.799999999999999
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     2.799999999999999
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     16.25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -120.5,
+     0,
+     9.75
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     -10.05
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0613477003659504,
+  "cost": 6.335000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c480",
+    "name": "Hollow chocolate egg blue foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c357",
+    "name": "Ring Pop blue raspberry \u2014 single wrapped",
+    "d": [
+     44,
+     35,
+     31
+    ],
+    "p": [
+     92,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     118,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     126,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     134,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     -0.7000000000000011
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     15,
+     59
+    ],
+    "p": [
+     -121,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     -92,
+     0,
+     -8.05
+    ]
+   }
+  ]
+ }
+]

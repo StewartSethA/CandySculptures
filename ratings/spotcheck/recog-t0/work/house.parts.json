@@ -1,0 +1,1166 @@
+[
+ {
+  "dropped": 2,
+  "err": 1.095462418979463,
+  "cost": 20.02499999999999,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     -76,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     -76,
+     0,
+     -14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     -76,
+     0,
+     14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     -76,
+     0,
+     42
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     -14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     42
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     76,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     76,
+     0,
+     -14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     76,
+     0,
+     14
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     160,
+     28
+    ],
+    "p": [
+     76,
+     0,
+     42
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     -90,
+     9,
+     62
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     -90,
+     71,
+     62
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     0,
+     9,
+     62
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     0,
+     71,
+     62
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     90,
+     9,
+     62
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     90,
+     71,
+     62
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     118,
+     0,
+     -28
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     127.5,
+     12.6,
+     -28
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     120,
+     48,
+     28
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     120,
+     -48,
+     28
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     12,
+     55
+    ],
+    "p": [
+     0,
+     86,
+     11.200000000000003
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -68.39999999999999,
+     -72,
+     97.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -68.39999999999999,
+     -64,
+     97.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -68.39999999999999,
+     -56,
+     97.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -68.39999999999999,
+     -48,
+     97.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -68.39999999999999,
+     -40,
+     97.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.2567371488610368,
+  "cost": 6.060000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     30
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     15,
+     41.5
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     15,
+     44.5
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     40,
+     41.5
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     40,
+     44.5
+    ]
+   },
+   {
+    "what": "roof right slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     -40,
+     41.5
+    ]
+   },
+   {
+    "what": "roof right slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     -40,
+     44.5
+    ]
+   },
+   {
+    "what": "roof right slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     -15,
+     41.5
+    ]
+   },
+   {
+    "what": "roof right slope",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     0,
+     -15,
+     44.5
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -5
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     6,
+     62
+    ],
+    "p": [
+     58.5,
+     9,
+     -20
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     33,
+     20
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     33,
+     20
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     -33,
+     20
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     -33,
+     20
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     56.5,
+     8
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     59.5,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.2853367922602337,
+  "cost": 6.400000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -30
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     10
+    ]
+   },
+   {
+    "what": "main walls",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     30
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c420",
+    "name": "Stretch Island fruit leather cherry \u2014 single strip",
+    "d": [
+     190,
+     75,
+     2
+    ],
+    "p": [
+     0,
+     27.5,
+     41
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c420",
+    "name": "Stretch Island fruit leather cherry \u2014 single strip",
+    "d": [
+     190,
+     75,
+     2
+    ],
+    "p": [
+     0,
+     27.5,
+     43
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c420",
+    "name": "Stretch Island fruit leather cherry \u2014 single strip",
+    "d": [
+     190,
+     75,
+     2
+    ],
+    "p": [
+     0,
+     27.5,
+     45
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     0,
+     -5
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     0,
+     -5
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     6,
+     62
+    ],
+    "p": [
+     56.5,
+     9,
+     -20
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     33,
+     20
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     33,
+     20
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49,
+     -33,
+     20
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52,
+     -33,
+     20
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     56.5,
+     8
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     59.5,
+     8
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     -28.5,
+     -38.5,
+     67
+    ]
+   }
+  ]
+ }
+]

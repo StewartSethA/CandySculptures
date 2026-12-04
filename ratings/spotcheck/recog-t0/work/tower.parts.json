@@ -1,0 +1,866 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9020370979838608,
+  "cost": 29.369999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -30,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -18,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -6,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     18,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -48,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     48,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     186.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     294
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     0,
+     8.5,
+     330
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     0,
+     12.5,
+     330
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -95.5
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -65.5
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     40.25
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     40,
+     40.25
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -40,
+     40.25
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     -37.5,
+     -124.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     37.5,
+     -124.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3027278145150227,
+  "cost": 4.694999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     -20,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     53.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     57.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     61.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     82.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     165
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     6.5,
+     203.1
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     9.5,
+     203.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     33,
+     0,
+     -33.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     31.5,
+     0,
+     16.625
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     34,
+     16.625
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -34,
+     16.625
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     -57.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     -53.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     -49.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3884615826713087,
+  "cost": 5.13,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     -20,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     51,
+     20
+    ],
+    "p": [
+     -23,
+     0,
+     57.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     51,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     57.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     51,
+     20
+    ],
+    "p": [
+     23,
+     0,
+     57.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     86.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     6,
+     62
+    ],
+    "p": [
+     0,
+     0,
+     136.5
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c281",
+    "name": "Laffy Taffy banana \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     0,
+     6.5,
+     155.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c342",
+    "name": "Werther's Original soft caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     33,
+     0,
+     -33.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     31.5,
+     0,
+     16.625
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     34,
+     16.625
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -34,
+     16.625
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     0,
+     -21,
+     -59.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     0,
+     -21,
+     -51.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     0,
+     21,
+     -59.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     0,
+     21,
+     -51.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,5 +1,14 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 1 (new loop): leaf T0, baseline from static templates, zero Claude calls
+- Sync: nothing new on `main` from Seth. Working tree had no unfinished recog/lab changes.
+- Change: none to code. `spot.py` on the 15 families and the 15 dev names (30 templates, no model call), Sol two-stage.
+- Numbers (Sol; `ratings/spotcheck/recog-t0`, `recog-t0-dev`, 30 renders each): families **80%** open / 100% forced;
+  dev **80%** open / 100% forced. Iteration 6 was 83% / 73%, so within Sol's noise.
+  Open misses: families: abstract sculpture 0/2, butterfly 0/2, bridge 1/2, dog 1/2; dev: pine tree 0/2, bicycle 0/2, fish 0/2.
+  (Some are scoring misses, see M3.) This is the line later changes compare to: 80% / 80% (60 renders, 48 named).
+- Next: T1, the template engine module the lab can load (template-engine.js + assets/templates/index.json).
+
 ## 2026-12-03 late evening: DIRECTION CHANGE (Jaden), pipeline split, no iteration ran
 Written by Jaden's supervising agent. Read `recog/PROGRAM.md` again: its goal section changed.
 - Jaden: the loop is meant to improve how the PROJECT makes sculptures, not to make

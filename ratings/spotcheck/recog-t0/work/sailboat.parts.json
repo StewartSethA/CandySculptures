@@ -1,0 +1,971 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8104764483925979,
+  "cost": 20.54499999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c507",
+    "name": "Candy melts molded dome white small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     52
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     52
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     12.5,
+     0,
+     158
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     9,
+     180
+    ],
+    "p": [
+     -36,
+     0,
+     148
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     71,
+     -3,
+     138
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     71,
+     3,
+     138
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     -32,
+     0,
+     253
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     -8,
+     0,
+     253
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     51.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -51.5,
+     15
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -142.5,
+     0,
+     -15
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8212958217458107,
+  "cost": 22.30999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c507",
+    "name": "Candy melts molded dome white small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     52
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     52
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     12.5,
+     0,
+     104.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     12.5,
+     0,
+     197.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     12.5,
+     0,
+     290.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     -45,
+     0,
+     183.55
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     72.5,
+     -3,
+     169.6
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     72.5,
+     3,
+     169.6
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -23,
+     0,
+     330.025
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     51.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -51.5,
+     15
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -142.5,
+     0,
+     -15
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9290384144357328,
+  "cost": 24.534999999999993,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c487",
+    "name": "Hershey's Kisses giant silver foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     165,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     -84,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     -42,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     42,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     84,
+     0,
+     54
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     10.5,
+     0,
+     104.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     10.5,
+     0,
+     197.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     10.5,
+     0,
+     290.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     -47,
+     0,
+     183.55
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     70.5,
+     -3,
+     169.6
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     70.5,
+     3,
+     169.6
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -25,
+     0,
+     330.025
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     51.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -57.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -54.5,
+     15
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -51.5,
+     15
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -142.5,
+     0,
+     -15
+    ]
+   }
+  ]
+ }
+]

@@ -44,11 +44,13 @@ discover, never delete one.
 - Human votes: 66 so far, mostly between two unrecognizable piles, so they say little yet.
 
 ## Order of play
-T0, T1, T2, M2+M3, D1, H2, T3, H1, T4, A2, C2, B2+B3, H3, A1, D2, C1, B1, B4, A3, A4, E1, L1, M1, M4.
+T0, T1, T2, T4, HE, H3, H4, H1, H2, T3, then M2+M3, D1, A2, C2, B2+B3, A1, D2, C1, B1, B4, A3, A4, E1, L1, M1, M4.
+**Jaden, 2026-12-03 22:00: build the full working human-in-the-loop setup first.** That is the T and H
+leaves in the order above; everything after "then" waits until HE passes.
 Reorder only with a reason.
 
 ## T. Get it into the lab (the point of the whole loop)
-- [ ] **T0 baseline under the new rule.** `spot.py` on the 15 families and the 15 dev
+- [x] **T0 baseline under the new rule.** (iteration 1 kept: 80% / 80% open, 100% forced; dirs `ratings/spotcheck/recog-t0*`) `spot.py` on the 15 families and the 15 dev
   names from `assets/templates`, Sol on both. Should match iteration 6 (83% / 73%) within
   Sol's noise. Zero Claude calls. Record it as the line every later change is compared to.
 - [ ] **T1 a template engine module the lab can load** (may take 2 iterations). Move the
@@ -78,6 +80,26 @@ Reorder only with a reason.
   pairs two candidates of the SAME object, so a pick means "the better teapot".
 
 ## H. Human picks as ground truth (Jaden: ground truth, not one more criterion)
+"Full working" means all of this, in the lab opened through the rating server
+(`http://100.69.177.68:8765/browser.html`): Jaden picks an object that has a template, the
+lab generates recognizable candidates with no LLM (T1, T2); they stream to the rating game
+while the run evolves, and the game pairs candidates of the same object (T4); each pick is
+saved; the learned judge refits as picks arrive; among candidates that pass the
+recognizability floor the judge's score steers which ones the lab keeps and breeds (H3);
+the game asks about the pairs the judge is least sure of (H4). Parts of this exist
+(`rating/server.py`, `human-link.js`, `rating/judge.py`); read them and `rating/README.md`
+first, reuse them, and find out by running them what really works.
+- [ ] **HE closed-loop proof with a simulated rater** (may take 2 iterations). A headless
+  script `recog/hitl_e2e.py`: start the rating server on a spare port with TEMPORARY
+  votes and pool files (never the real `ratings/` data); open the lab through it; generate
+  template candidates for one object and see them arrive in the pool; a simulated rater
+  with a hidden rule (say: prefers the larger overall scale, or one candy colour) casts
+  150 picks through the server's own HTTP API; the judge refits and predicts held-out
+  simulated picks above 70%; the lab evolves 5 more generations with the judge steering,
+  and the hidden quantity moves the rater's way compared with a control run without the
+  judge. Print PASS or FAIL per step. This proves the loop closes without waiting for
+  Jaden. Then tell him in PROGRESS.md and `coordination/jaden.md` exactly what to open
+  and click, and restart the real server if its code changed (`bash /tmp/serve.sh`).
 - [ ] **H2 check the proxies against the votes.** For the votes that exist, how often
   does each proxy agree with the human pick: the lab's score, its CLIP recognizability,
   the learned judge (held-out folds)? Print a table with vote counts and intervals
