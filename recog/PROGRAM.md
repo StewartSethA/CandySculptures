@@ -44,11 +44,11 @@ answer first, then pick. Use >= 30 renders. Record numbers in PROGRESS.md.
 - **More candies** in the catalog, e.g. candy canes, licorice ropes, gumdrops,
   marshmallows, wafer sticks, pretzel rods: APPEND new items with new IDs to
   `assets/candy/catalog.json`; never renumber or edit existing items (votes key on IDs).
-- Seth owns `browser-engine.js`, `browser.html`, `index.html`, `assets/`. Jaden
-  has OK'd changes needed for this goal, under the AGENTS.md rules: prefer new
-  files and opt-in hooks (`?blueprints` style) over rewriting his code; mark every
-  edit in his files `// COORD(jaden)`; list it in `coordination/jaden.md`; never
-  change his default behaviour without a flag unless it is clearly a fix.
+- **Anything in the repo is open** (Jaden, 2026-12-03; see "Who owns what" in
+  AGENTS.md): you may change Seth's engine, grammars, renderer, catalog and UI
+  directly, not just through opt-in hooks. Hard rules: votes/pool data and
+  existing catalog IDs are append-only; keep the GitHub Pages demo working;
+  log edits to Seth's files in `coordination/jaden.md`.
 
 ## Every iteration, in order
 1. `git fetch && git merge origin/main` on branch `jaden` (on conflict keep Seth's
