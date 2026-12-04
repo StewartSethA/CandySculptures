@@ -1,5 +1,16 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 5 (new loop): leaf T4, the rating game pairs the same object, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change (`rating/server.py`, Jaden's file, `State.pair`): the opponent is drawn from candidates of the SAME intended
+  family as the little-seen one (unseen-by-this-rater first, then any of that family; falls back to any only when the
+  family has a single candidate). Template candidates already flow through `human-link.js` -> `/api/candidates`
+  (same candidate format, `parts[].item/d/p`); they carry no CLIP `visual.guess` in headless runs, so screening shows them whole.
+- Test: synthetic pool of 30 sculptures in 3 families, 300 pairs: 300/300 same family. No Sol run (no change to shapes).
+- Not done: a live browser run through the server with a real GPU/CLIP lab (cannot run headless here); the real server
+  needs a restart to pick this up (`bash /tmp/serve.sh`).
+- Next: HE (closed-loop proof with a simulated rater, `recog/hitl_e2e.py`; may take 2 iterations), then H3, H4, H1, H2.
+
 ## 2026-12-03 iteration 4 (new loop): leaf T3, evolution keeps the object, zero Claude calls
 - Sync: nothing new on `main` from Seth. Working tree had only untracked data.
 - Change: `template-engine.js`: `assemble(plan, seed, budget, genome)` now returns the `genome` it used

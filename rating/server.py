@@ -294,6 +294,11 @@ class State:
         a = random.choice(order[:8])
         fresh = [i for i in ids if i != a and frozenset((a, i)) not in seen]
         pool = fresh or [i for i in ids if i != a]
+        # T4: a pick should mean "the better teapot", so prefer an opponent of the same intended object.
+        same = [i for i in pool if self.by_id[i]["family"] == self.by_id[a]["family"]]
+        if not same:  # no unseen rival of a's family for this rater: any rival of that family
+            same = [i for i in ids if i != a and self.by_id[i]["family"] == self.by_id[a]["family"]]
+        pool = same or pool
         if random.random() < 0.5:
             if self.judge and self.judge.w is not None:
                 ra = self.judge.raw(self.features(a))
