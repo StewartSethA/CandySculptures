@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 1,
+  "err": 0.7827083060057078,
+  "cost": 4.245,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     64,
+     30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     64,
+     -30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -64,
+     30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -64,
+     -30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -68,
+     30.400000000000002,
+     114
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -68,
+     -30.400000000000002,
+     114
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -68,
+     30.400000000000002,
+     220
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.7827083060057078,
+  "cost": 4.245,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c367",
+    "name": "Pocky cookies and cream \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     64,
+     30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     64,
+     -30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -64,
+     30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -64,
+     -30.400000000000002,
+     -60.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -68,
+     30.400000000000002,
+     114
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -68,
+     -30.400000000000002,
+     114
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -68,
+     30.400000000000002,
+     220
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.7833931787081247,
+  "cost": 4.245,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     58,
+     30,
+     -62.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     58,
+     -30,
+     -62.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -58,
+     30,
+     -62.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -58,
+     -30,
+     -62.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -61.625,
+     30,
+     116
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -61.625,
+     -30,
+     116
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c161",
+    "name": "Tootsie Roll lime \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -61.625,
+     30,
+     222
+    ]
+   }
+  ]
+ }
+]

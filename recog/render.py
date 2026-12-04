@@ -49,9 +49,20 @@ v along y); -1 and 1 are the face's edges, 0 its centre. dims = the part's size 
 x, y, z. Parts must not overlap each other (other than touching their parent), so space out
 siblings on the same face with at.
 
-Candies are 20 to 240 mm long (most 40-150); nothing smaller than 15 mm exists. Make the
-main body 80-200 mm and keep small details at least 20 mm. shape is one of: box, rounded,
-cylinder, disc, ball, cone, lollipop (a ball on a stick), stick (long and thin), any.
+Candies are 20 to 240 mm long (most 40-150). Besides chunky bars, boxes and pouches there
+are thin pieces in many colours, and thin things should use them:
+- rods 5-17 mm thick, 60-240 mm long (licorice laces, Pocky, candy sticks, straws, pretzel
+  rods): masts, poles, posts, thin legs, antennae, stems, rails, handles, cables;
+- flat sheets 2-6 mm thick (fruit leather 125x125 and 190x75, Airheads 114x29, sour belts
+  200x25, chocolate and graham sheets up to 230x95): sails, wings, walls, roofs, panels,
+  fins, petals, leaves, screens, blades;
+- discs 30-48 mm across, 3-10 mm thick (licorice wheels, cookies, coins): wheels, eyes, dials;
+- balls 25-60 mm, gumdrops 22 mm, cones 24-120 mm.
+Give thin parts their real thinness in dims (a wing or sail 2-5 mm thick, a mast 8-12 mm
+across) so they become sheets and rods, not blocks. Make the main body 80-200 mm and every
+part at least 20 mm in its longest dimension. shape is one of: box, rounded, cylinder,
+disc, ball, cone, sheet (flat and thin), stick (long and thin), lollipop (a ball on a
+stick), any.
 Use 4 to 14 parts. Give symmetric parts (legs, wheels, wings) identical dims, shape and
 color so they get the same candy. Prefer a few large, clear parts over many tiny ones.
 
@@ -60,8 +71,8 @@ Example, "dog": {"name":"dog","parts":[
 {"what":"neck","parent":0,"face":"+x","at":[0,0.6],"dims":[30,30,45],"shape":"rounded","color":"#a0683a"},
 {"what":"head","parent":1,"face":"+z","at":[0.3,0],"dims":[60,40,40],"shape":"rounded","color":"#a0683a"},
 {"what":"snout","parent":2,"face":"+x","at":[0,-0.4],"dims":[30,25,22],"shape":"rounded","color":"#3a2418"},
-{"what":"left ear","parent":2,"face":"+y","at":[-0.3,0.5],"dims":[20,8,35],"shape":"box","color":"#5a3a20"},
-{"what":"right ear","parent":2,"face":"-y","at":[-0.3,0.5],"dims":[20,8,35],"shape":"box","color":"#5a3a20"},
+{"what":"left ear","parent":2,"face":"+y","at":[-0.3,0.5],"dims":[20,4,35],"shape":"sheet","color":"#5a3a20"},
+{"what":"right ear","parent":2,"face":"-y","at":[-0.3,0.5],"dims":[20,4,35],"shape":"sheet","color":"#5a3a20"},
 {"what":"front left leg","parent":0,"face":"-z","at":[0.75,0.7],"dims":[18,18,70],"shape":"cylinder","color":"#a0683a"},
 {"what":"front right leg","parent":0,"face":"-z","at":[0.75,-0.7],"dims":[18,18,70],"shape":"cylinder","color":"#a0683a"},
 {"what":"back left leg","parent":0,"face":"-z","at":[-0.75,0.7],"dims":[18,18,70],"shape":"cylinder","color":"#a0683a"},

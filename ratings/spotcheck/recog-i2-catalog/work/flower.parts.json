@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9654925979837072,
+  "cost": 6.214999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c230",
+    "name": "Sour Patch Kids strawberry \u2014 theater box",
+    "d": [
+     75,
+     24,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     68.5,
+     83
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -68.5,
+     83
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c219",
+    "name": "Sour Patch Kids watermelon \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     42.5,
+     -36.25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c219",
+    "name": "Sour Patch Kids watermelon \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     -42.5,
+     -7.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9654925979837072,
+  "cost": 6.214999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c220",
+    "name": "Sour Patch Kids watermelon \u2014 theater box",
+    "d": [
+     75,
+     24,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     68.5,
+     83
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -68.5,
+     83
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     42.5,
+     -36.25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     -42.5,
+     -7.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9654925979837072,
+  "cost": 6.214999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c220",
+    "name": "Sour Patch Kids watermelon \u2014 theater box",
+    "d": [
+     75,
+     24,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -72.5,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     68.5,
+     83
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -68.5,
+     83
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     42.5,
+     -36.25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     -42.5,
+     -7.25
+    ]
+   }
+  ]
+ }
+]

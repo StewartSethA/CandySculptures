@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.4728844125123313,
+  "cost": 3.7049999999999996,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     0,
+     0,
+     55.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     0,
+     93.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     187
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     0,
+     11,
+     225.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     33,
+     0,
+     -33.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     31.5,
+     0,
+     16.625
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     14,
+     16.625
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -14,
+     16.625
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     0,
+     0,
+     -55.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.495888311040805,
+  "cost": 3.5749999999999997,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c259",
+    "name": "Junior Mints peppermint crunch \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     0,
+     0,
+     55.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     0,
+     93.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     6,
+     62
+    ],
+    "p": [
+     0,
+     0,
+     154.5
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c285",
+    "name": "Laffy Taffy grape \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     0,
+     6.5,
+     173.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c342",
+    "name": "Werther's Original soft caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     33,
+     0,
+     -33.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     31.5,
+     0,
+     16.625
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     14,
+     16.625
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -14,
+     16.625
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c259",
+    "name": "Junior Mints peppermint crunch \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     0,
+     0,
+     -55.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.774403678286377,
+  "cost": 3.6850000000000005,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c241",
+    "name": "Mike and Ike berry blast \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     0,
+     94.5
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     188
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     0,
+     11,
+     226.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c342",
+    "name": "Werther's Original soft caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     33,
+     0,
+     -33.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     33.5,
+     0,
+     16.625
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c153",
+    "name": "Tootsie Roll vanilla \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     16,
+     16.625
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c153",
+    "name": "Tootsie Roll vanilla \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     -16,
+     16.625
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -53.5
+    ]
+   }
+  ]
+ }
+]

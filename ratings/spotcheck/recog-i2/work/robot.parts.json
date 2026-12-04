@@ -1,0 +1,566 @@
+[
+ {
+  "dropped": 1,
+  "err": 1.1198340521705148,
+  "cost": 4.445000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     21,
+     0,
+     14.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     82.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     4,
+     38,
+     38
+    ],
+    "p": [
+     29.5,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     23.75,
+     156
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     -23.75,
+     156
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     50,
+     21.75
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -50,
+     21.75
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     18.75,
+     -117.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     -18.75,
+     -117.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.4,
+     18.75,
+     -167.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     6.4,
+     -18.75,
+     -171
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.1603795173736837,
+  "cost": 4.465000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c368",
+    "name": "Pocky matcha \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     19,
+     0,
+     16
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     92
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     4,
+     38,
+     38
+    ],
+    "p": [
+     18,
+     0,
+     98
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     22.5,
+     126
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -22.5,
+     126
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     50.5,
+     24
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -50.5,
+     24
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     19,
+     -125
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     -19,
+     -125
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.4,
+     19,
+     -175
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     6.4,
+     -19,
+     -178.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.1641968852899673,
+  "cost": 4.295000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     21,
+     0,
+     14.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     83.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     18,
+     0,
+     89
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     23.75,
+     116.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -23.75,
+     116.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     50,
+     21.75
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -50,
+     21.75
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     18.75,
+     -117.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     -18.75,
+     -117.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.4,
+     18.75,
+     -167.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     6.4,
+     -18.75,
+     -171
+    ]
+   }
+  ]
+ }
+]

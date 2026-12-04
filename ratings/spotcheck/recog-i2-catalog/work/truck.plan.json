@@ -1,0 +1,160 @@
+{
+ "name": "truck",
+ "parts": [
+  {
+   "what": "cargo box",
+   "parent": -1,
+   "dims": [
+    120.0,
+    60.0,
+    70.0
+   ],
+   "shape": "box",
+   "color": "#d9262c"
+  },
+  {
+   "what": "cab",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.3
+   ],
+   "dims": [
+    50.0,
+    60.0,
+    60.0
+   ],
+   "shape": "rounded",
+   "color": "#2457c5"
+  },
+  {
+   "what": "windshield",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    0.4
+   ],
+   "dims": [
+    8.0,
+    46.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#bfe6f5"
+  },
+  {
+   "what": "hood bumper",
+   "parent": 1,
+   "face": "-z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    30.0,
+    60.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#333333"
+  },
+  {
+   "what": "front left wheel",
+   "parent": 1,
+   "face": "+y",
+   "at": [
+    0.5,
+    -1
+   ],
+   "dims": [
+    36.0,
+    16.0,
+    36.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "front right wheel",
+   "parent": 1,
+   "face": "-y",
+   "at": [
+    0.5,
+    -1
+   ],
+   "dims": [
+    36.0,
+    16.0,
+    36.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    36.0,
+    16.0,
+    36.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    36.0,
+    16.0,
+    36.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "left headlight",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0.6,
+    -0.6
+   ],
+   "dims": [
+    8.0,
+    15.0,
+    15.0
+   ],
+   "shape": "ball",
+   "color": "#ffe14a"
+  },
+  {
+   "what": "right headlight",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    -0.6,
+    -0.6
+   ],
+   "dims": [
+    8.0,
+    15.0,
+    15.0
+   ],
+   "shape": "ball",
+   "color": "#ffe14a"
+  }
+ ]
+}

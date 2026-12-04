@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 2,
+  "err": 1.7690075398332872,
+  "cost": 2.2749999999999995,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     26.25,
+     17
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     79,
+     0,
+     -6.25
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     95.5,
+     12.6,
+     -6.25
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     -31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     56.5,
+     2.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     -45,
+     -36.75,
+     39.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.7690075398332872,
+  "cost": 2.2749999999999995,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     26.25,
+     17
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     79,
+     0,
+     -6.25
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     95.5,
+     12.6,
+     -6.25
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     -31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     56.5,
+     2.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     -45,
+     -36.75,
+     39.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.7786809186244827,
+  "cost": 1.9349999999999998,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main walls",
+    "item": "c214",
+    "name": "Haribo Watermelon \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof left slope",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     0,
+     26.25,
+     14.5
+    ]
+   },
+   {
+    "what": "front door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     79,
+     0,
+     -6.25
+    ]
+   },
+   {
+    "what": "door knob",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     22,
+     12
+    ],
+    "p": [
+     94,
+     9,
+     -6.25
+    ]
+   },
+   {
+    "what": "front left window",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "front right window",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     -31.5,
+     6.25
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     56.5,
+     2.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     -45,
+     -36.75,
+     39.5
+    ]
+   }
+  ]
+ }
+]

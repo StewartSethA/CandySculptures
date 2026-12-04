@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.1795319009462262,
+  "cost": 3.4950000000000006,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     32,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     102.5,
+     0,
+     -11.25
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     8,
+     66,
+     31
+    ],
+    "p": [
+     136.5,
+     0,
+     0.75
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     120.5,
+     0,
+     -51.25
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     117.5,
+     35,
+     -41.25
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     117.5,
+     -35,
+     -41.25
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     21,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     -21,
+     -37.5
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     145,
+     18,
+     -29.25
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     145,
+     -18,
+     -29.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2106001144995024,
+  "cost": 3.325,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     160,
+     28,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     110,
+     0,
+     -11.4
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     145,
+     0,
+     0.5999999999999996
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     128,
+     0,
+     -51.4
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125,
+     35,
+     -41.4
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125,
+     -35,
+     -41.4
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     19,
+     -38
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     -19,
+     -38
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     152.5,
+     18,
+     -29.4
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     152.5,
+     -18,
+     -29.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2230883766932499,
+  "cost": 3.4950000000000006,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     32,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     102.5,
+     0,
+     -11.25
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c281",
+    "name": "Laffy Taffy banana \u2014 mini",
+    "d": [
+     7,
+     54,
+     20
+    ],
+    "p": [
+     136,
+     0,
+     0.75
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     120.5,
+     0,
+     -51.25
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     117.5,
+     35,
+     -41.25
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     117.5,
+     -35,
+     -41.25
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     21,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     -21,
+     -37.5
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     145,
+     18,
+     -29.25
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     145,
+     -18,
+     -29.25
+    ]
+   }
+  ]
+ }
+]

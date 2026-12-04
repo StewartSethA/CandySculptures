@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.118504518036648,
+  "cost": 12.695,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     175,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     80,
+     36,
+     22
+    ],
+    "p": [
+     74.75,
+     0,
+     17
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     5.75,
+     162.5,
+     -3.5999999999999996
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     5.75,
+     -162.5,
+     -3.5999999999999996
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -97.75,
+     0,
+     51
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -97.75,
+     92.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -97.75,
+     -92.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     20,
+     185.5,
+     -29.6
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     20,
+     -139.5,
+     -29.6
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.120137894172206,
+  "cost": 2.375,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     62,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     26,
+     19
+    ],
+    "p": [
+     22.75,
+     0,
+     34.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c267",
+    "name": "Twizzlers strawberry \u2014 snack pouch",
+    "d": [
+     55,
+     137,
+     15
+    ],
+    "p": [
+     1.75,
+     93.5,
+     -15
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c267",
+    "name": "Twizzlers strawberry \u2014 snack pouch",
+    "d": [
+     55,
+     137,
+     15
+    ],
+    "p": [
+     1.75,
+     -93.5,
+     -15
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -29.75,
+     0,
+     50.5
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -29.75,
+     50.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -29.75,
+     -50.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     10,
+     107.2,
+     -36.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     10,
+     -79.8,
+     -36.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.144366183091267,
+  "cost": 4.205,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c408",
+    "name": "Snyder's white fudge dipped pretzel rod \u2014 single rod",
+    "d": [
+     200,
+     17,
+     17
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c031",
+    "name": "Reese's Big Cup pretzels \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     127,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     26,
+     19
+    ],
+    "p": [
+     65,
+     0,
+     18
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c107",
+    "name": "Skittles flavor mashups \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     5,
+     88.5,
+     -5.1
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c107",
+    "name": "Skittles flavor mashups \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     5,
+     -88.5,
+     -5.1
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -85,
+     0,
+     53.5
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -85,
+     34,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -85,
+     -34,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     18.049999999999997,
+     104.5,
+     -30.1
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     18.049999999999997,
+     -72.5,
+     -30.1
+    ]
+   }
+  ]
+ }
+]

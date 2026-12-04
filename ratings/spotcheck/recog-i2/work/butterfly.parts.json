@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0631728099890714,
+  "cost": 2.375,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     30,
+     23,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     6.25,
+     135
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     -6.25,
+     135
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     13.5,
+     25.575000000000003
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     -13.5,
+     25.575000000000003
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     15.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     -15.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     20.5,
+     31.775000000000002
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     -20.5,
+     31.775000000000002
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0723935171573398,
+  "cost": 2.375,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c040",
+    "name": "Snickers peanut butter \u2014 standard",
+    "d": [
+     30,
+     22,
+     94
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     6.25,
+     135.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     -6.25,
+     135.5
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     13,
+     25.85
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     -13,
+     25.85
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     15,
+     -28.2
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     -15,
+     -28.2
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     20,
+     32.050000000000004
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     -20,
+     32.050000000000004
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.074571547885232,
+  "cost": 2.4949999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     30,
+     23,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     6.25,
+     135
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     -6.25,
+     135
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     11,
+     38
+    ],
+    "p": [
+     0,
+     17,
+     25.575000000000003
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     11,
+     38
+    ],
+    "p": [
+     0,
+     -17,
+     25.575000000000003
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     15.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     -15.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     27.5,
+     29.375000000000004
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     -27.5,
+     29.375000000000004
+    ]
+   }
+  ]
+ }
+]

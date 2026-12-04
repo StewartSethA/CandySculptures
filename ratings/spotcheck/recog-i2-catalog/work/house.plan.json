@@ -1,0 +1,160 @@
+{
+ "name": "house",
+ "parts": [
+  {
+   "what": "house walls",
+   "parent": -1,
+   "dims": [
+    150.0,
+    130.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#e8d9b0"
+  },
+  {
+   "what": "roof",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    170.0,
+    150.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#b83a2e"
+  },
+  {
+   "what": "roof upper",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    130.0,
+    110.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#b83a2e"
+  },
+  {
+   "what": "roof peak",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    80.0,
+    70.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#b83a2e"
+  },
+  {
+   "what": "door",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.45
+   ],
+   "dims": [
+    10.0,
+    36.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#6b3f1f"
+  },
+  {
+   "what": "front window left",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0.55,
+    0.5
+   ],
+   "dims": [
+    10.0,
+    30.0,
+    30.0
+   ],
+   "shape": "box",
+   "color": "#8fd3f4"
+  },
+  {
+   "what": "front window right",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    -0.55,
+    0.5
+   ],
+   "dims": [
+    10.0,
+    30.0,
+    30.0
+   ],
+   "shape": "box",
+   "color": "#8fd3f4"
+  },
+  {
+   "what": "chimney",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    -0.6,
+    0.6
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    40.0
+   ],
+   "shape": "box",
+   "color": "#8a3b2a"
+  },
+  {
+   "what": "side window",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    10.0,
+    30.0
+   ],
+   "shape": "box",
+   "color": "#8fd3f4"
+  },
+  {
+   "what": "doorstep",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.95
+   ],
+   "dims": [
+    20.0,
+    45.0,
+    15.0
+   ],
+   "shape": "box",
+   "color": "#9a9a9a"
+  }
+ ]
+}

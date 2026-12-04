@@ -1,0 +1,521 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.268290783028921,
+  "cost": 6.129999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     -69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     69,
+     38,
+     69.5
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     69,
+     -38,
+     69.5
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -69,
+     38,
+     69.5
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -69,
+     -38,
+     69.5
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0.5,
+     38,
+     123.475
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0.5,
+     -38,
+     123.475
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     22,
+     15
+    ],
+    "p": [
+     69,
+     22,
+     123.475
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     22,
+     15
+    ],
+    "p": [
+     -69,
+     22,
+     123.475
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3111151355898354,
+  "cost": 6.130000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     -69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     69,
+     38,
+     81
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     69,
+     -38,
+     81
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     -69,
+     38,
+     81
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     -69,
+     -38,
+     81
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -0.5,
+     38,
+     144.75
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -0.5,
+     -38,
+     144.75
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     69,
+     14,
+     144.75
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -69,
+     14,
+     144.75
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3111151355898354,
+  "cost": 6.130000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     24,
+     32,
+     90
+    ],
+    "p": [
+     -69,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     69,
+     38,
+     81
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     69,
+     -38,
+     81
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     -69,
+     38,
+     81
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     -69,
+     -38,
+     81
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -0.5,
+     38,
+     144.75
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -0.5,
+     -38,
+     144.75
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     69,
+     14,
+     144.75
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -69,
+     14,
+     144.75
+    ]
+   }
+  ]
+ }
+]

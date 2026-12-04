@@ -1,0 +1,128 @@
+{
+ "name": "abstract sculpture",
+ "parts": [
+  {
+   "what": "pedestal base",
+   "parent": -1,
+   "dims": [
+    160.0,
+    120.0,
+    25.0
+   ],
+   "shape": "box",
+   "color": "#2b2b2b"
+  },
+  {
+   "what": "tall red block",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.3,
+    0
+   ],
+   "dims": [
+    50.0,
+    50.0,
+    110.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "yellow ball on top",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    60.0,
+    60.0,
+    60.0
+   ],
+   "shape": "ball",
+   "color": "#f7b500"
+  },
+  {
+   "what": "blue column",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.5,
+    0.4
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    70.0
+   ],
+   "shape": "cylinder",
+   "color": "#1d6fd1"
+  },
+  {
+   "what": "green cone",
+   "parent": 3,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    45.0
+   ],
+   "shape": "cone",
+   "color": "#2ca02c"
+  },
+  {
+   "what": "purple disc",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.5,
+    -0.5
+   ],
+   "dims": [
+    45.0,
+    45.0,
+    20.0
+   ],
+   "shape": "disc",
+   "color": "#8e44ad"
+  },
+  {
+   "what": "pink side arm",
+   "parent": 1,
+   "face": "+y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    20.0,
+    70.0,
+    20.0
+   ],
+   "shape": "stick",
+   "color": "#ff6f91"
+  },
+  {
+   "what": "cyan arm ball",
+   "parent": 6,
+   "face": "+y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    35.0
+   ],
+   "shape": "ball",
+   "color": "#00b4d8"
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0038146373410068,
+  "cost": 6.7700000000000005,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     175,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     111
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     9,
+     180
+    ],
+    "p": [
+     -48.5,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "front sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     58.5,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     0,
+     233.5
+    ]
+   },
+   {
+    "what": "keel stripe",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     39,
+     3.3
+    ]
+   },
+   {
+    "what": "keel stripe other side",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -39,
+     3.3
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -137.5,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0754942341712719,
+  "cost": 6.76,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     150,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     111
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     9,
+     180
+    ],
+    "p": [
+     -48.5,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "front sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     58.5,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     0,
+     233.5
+    ]
+   },
+   {
+    "what": "keel stripe",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     140,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     42.5,
+     3.3
+    ]
+   },
+   {
+    "what": "keel stripe other side",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     140,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -42.5,
+     3.3
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -137.5,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.118152786190261,
+  "cost": 6.1,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     175,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     111
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     -58.5,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "front sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     58.5,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     223
+    ]
+   },
+   {
+    "what": "keel stripe",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     140,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     42.5,
+     3.3
+    ]
+   },
+   {
+    "what": "keel stripe other side",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     140,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -42.5,
+     3.3
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -130,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+]

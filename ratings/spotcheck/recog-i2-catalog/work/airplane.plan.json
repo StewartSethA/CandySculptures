@@ -1,0 +1,128 @@
+{
+ "name": "airplane",
+ "parts": [
+  {
+   "what": "fuselage",
+   "parent": -1,
+   "dims": [
+    180.0,
+    36.0,
+    36.0
+   ],
+   "shape": "rounded",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "nose cone",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "shape": "cone",
+   "color": "#d62828"
+  },
+  {
+   "what": "cockpit",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    28.0,
+    24.0,
+    20.0
+   ],
+   "shape": "rounded",
+   "color": "#2a6fdb"
+  },
+  {
+   "what": "left wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.1,
+    -0.3
+   ],
+   "dims": [
+    50.0,
+    100.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "right wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.1,
+    -0.3
+   ],
+   "dims": [
+    50.0,
+    100.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "tail fin",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    30.0,
+    10.0,
+    45.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "left stabilizer",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    25.0,
+    45.0,
+    8.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "right stabilizer",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    25.0,
+    45.0,
+    8.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  }
+ ]
+}

@@ -1,5 +1,33 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 2: thin building candies + planner told to use them
+- Sync: nothing new on `main` from Seth. VALIDATION.log still empty (validator first runs after iteration 3).
+- Judge: iteration 1 was scored by Sonnet checkers; Sol is the judge of record, so re-scored iteration 1's
+  set with Sol first (`ratings/spotcheck/recog-i1-sol`): **53% open / 53% forced** (Sonnet said 40 / 70).
+- Change: (1) APPENDED 85 unwrapped pieces c383-c467 to the catalog via `recog/add_candies.py` (candy
+  sticks, Pocky, licorice laces, pretzel rods: 5-17 mm rods in ~15 colours; unrolled fruit leather,
+  Airheads, sour belts, giant bars, graham sheets: 2-12 mm sheets; licorice wheels, Oreos, coins,
+  marshmallows: discs; gumballs, gumdrops, cones). Existing catalog colours are per-brand wrappers, so
+  these carry flavour colours. (2) Planner prompt lists the rods/sheets/discs, says to give thin parts
+  their real thinness; new `sheet` shape word in assemble.js; example dog's ears are sheets.
+- Numbers (Sol, 30 renders, 15 names):
+  - catalog only, iteration 1's cached plans (`recog-i2-catalog`): 47% open / 73% forced. Mean candy
+    mismatch fell ~1.4 -> ~1.0, but plans still asked for 12-15 mm "discs" for wings, so sheets went unused.
+  - catalog + prompt, fresh plans (`recog-i2`): **60% open / 73% forced**. 9 of 15 named: airplane,
+    satellite, robot, sailboat, race car, chair, dog, flower, truck. Worst: house ("nothing
+    recognizable"), butterfly ("basketball hoop"), tower ("hanging birdhouse"); bridge and locomotive
+    forced-only ("flatbed cart", "toy car"). Abstract sculpture is unnameable (cap 93%).
+- Learned: Sol gives both renders of a name the same answer (they come from one plan and differ only in
+  scale/candy), so a 30-render check is really 15 samples: +-1 name = +-7 points. Treat a 47 vs 53 vs 60
+  spread as mostly noise; only the prompt+catalog run beats the bar with room. Thin sheets/rods visibly
+  fix sails, masts, wings. Remaining failures are structural: house drops 2-4 parts to collisions and an
+  axis-aligned box cannot be a pitched roof; the butterfly's wings came out stacked brown/yellow slabs.
+- Next: (a) make the two renders per name independent (2 plans per name, best renders from each) so
+  the held-out validator gets two shots and our own check has 30 real samples; (b) a collision repair
+  pass in assemble.js (slide a colliding part along its face instead of dropping it: house, robot,
+  chair drop parts); (c) a vision critique pass (Sonnet looks at render 1, revises the plan once).
+  Watch VALIDATION.log after iteration 3 for the held-out gap.
+
 ## 2026-12-03 iteration 1: recog/render.py exists (planner + assembler + lab renderer)
 - Sync: `main` had nothing new since PR #11.
 - Change: built the validator interface. `recog/render.py OUTDIR NAME...`: Sonnet (`claude -p`, no tools,
