@@ -1,0 +1,341 @@
+[
+ {
+  "dropped": 1,
+  "err": 1.3676954632361773,
+  "cost": 2.02,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c277",
+    "name": "Red Vines original red \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     22,
+     95
+    ],
+    "p": [
+     -20.95,
+     0,
+     60.65
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     31,
+     8,
+     66
+    ],
+    "p": [
+     33.05,
+     0,
+     46.7
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     15,
+     22
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     113.5
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     25,
+     24
+    ],
+    "p": [
+     77.5,
+     0,
+     2.85
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     98,
+     9,
+     35
+    ],
+    "p": [
+     0,
+     32,
+     5.7
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.3697228954167486,
+  "cost": 2.02,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c277",
+    "name": "Red Vines original red \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     22,
+     95
+    ],
+    "p": [
+     -20.95,
+     0,
+     60.65
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     31,
+     8,
+     66
+    ],
+    "p": [
+     33.05,
+     0,
+     46.7
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c303",
+    "name": "Now and Later watermelon \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     114.5
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     25,
+     24
+    ],
+    "p": [
+     77.5,
+     0,
+     2.85
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c306",
+    "name": "Fruit Roll-Ups tropical tie-dye \u2014 single wrapped",
+    "d": [
+     98,
+     9,
+     35
+    ],
+    "p": [
+     0,
+     32,
+     5.7
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.3923385231625587,
+  "cost": 2.88,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c065",
+    "name": "M&M's milk chocolate \u2014 sharing pouch",
+    "d": [
+     152,
+     85,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     7.6000000000000005,
+     0,
+     60.5
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     16,
+     81
+    ],
+    "p": [
+     45.1,
+     0,
+     50.5
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c299",
+    "name": "Now and Later banana \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     7.6000000000000005,
+     0,
+     122.5
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     -45.6,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c374",
+    "name": "Ferrero Rocher Raffaello \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     91.5,
+     0,
+     3.15
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c306",
+    "name": "Fruit Roll-Ups tropical tie-dye \u2014 single wrapped",
+    "d": [
+     98,
+     9,
+     35
+    ],
+    "p": [
+     0,
+     47,
+     6.3
+    ]
+   }
+  ]
+ }
+]

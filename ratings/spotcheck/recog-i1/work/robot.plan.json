@@ -1,0 +1,192 @@
+{
+ "name": "robot",
+ "parts": [
+  {
+   "what": "torso",
+   "parent": -1,
+   "dims": [
+    80.0,
+    110.0,
+    130.0
+   ],
+   "shape": "box",
+   "color": "#9aa3ad"
+  },
+  {
+   "what": "chest panel",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    15.0,
+    60.0,
+    50.0
+   ],
+   "shape": "box",
+   "color": "#2f6fd0"
+  },
+  {
+   "what": "head",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    60.0,
+    80.0,
+    55.0
+   ],
+   "shape": "box",
+   "color": "#c5ccd4"
+  },
+  {
+   "what": "left eye",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    15.0,
+    22.0,
+    22.0
+   ],
+   "shape": "ball",
+   "color": "#ffd400"
+  },
+  {
+   "what": "right eye",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    15.0,
+    22.0,
+    22.0
+   ],
+   "shape": "ball",
+   "color": "#ffd400"
+  },
+  {
+   "what": "antenna",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    50.0
+   ],
+   "shape": "lollipop",
+   "color": "#e03030"
+  },
+  {
+   "what": "left arm",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    110.0
+   ],
+   "shape": "cylinder",
+   "color": "#e03030"
+  },
+  {
+   "what": "right arm",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    110.0
+   ],
+   "shape": "cylinder",
+   "color": "#e03030"
+  },
+  {
+   "what": "left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#2f6fd0"
+  },
+  {
+   "what": "right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#2f6fd0"
+  },
+  {
+   "what": "left foot",
+   "parent": 8,
+   "face": "+x",
+   "at": [
+    0,
+    -1
+   ],
+   "dims": [
+    30.0,
+    45.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#444b55"
+  },
+  {
+   "what": "right foot",
+   "parent": 9,
+   "face": "+x",
+   "at": [
+    0,
+    -1
+   ],
+   "dims": [
+    30.0,
+    45.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#444b55"
+  }
+ ]
+}

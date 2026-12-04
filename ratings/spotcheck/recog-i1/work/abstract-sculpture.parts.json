@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2134363595602893,
+  "cost": 3.5949999999999998,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     27,
+     83
+    ],
+    "p": [
+     -21.75,
+     0,
+     51
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -21.75,
+     0,
+     114
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     36.25,
+     15,
+     54
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     36.25,
+     15,
+     111
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     36.25,
+     -18.75,
+     14.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     -21.75,
+     43,
+     63.45
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     -21.75,
+     87,
+     63.45
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2268825172085938,
+  "cost": 3.5949999999999998,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -21.75,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -21.75,
+     0,
+     115
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     36.25,
+     15,
+     54
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c377",
+    "name": "Lindt Lindor dark \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     36.25,
+     15,
+     113
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     36.25,
+     -18.75,
+     14.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c352",
+    "name": "PEZ grape \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     -21.75,
+     38,
+     64.1
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c378",
+    "name": "Lindt Lindor white \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     -21.75,
+     82,
+     64.1
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.325290679726066,
+  "cost": 3.445,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -21.75,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c374",
+    "name": "Ferrero Rocher Raffaello \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     -21.75,
+     0,
+     109
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     36.25,
+     15,
+     54
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     36.25,
+     15,
+     111
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     36.25,
+     -18.75,
+     14.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     -21.75,
+     38,
+     64.1
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     -21.75,
+     82,
+     64.1
+    ]
+   }
+  ]
+ }
+]

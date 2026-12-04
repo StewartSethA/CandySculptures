@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9800091845857571,
+  "cost": 6.125000000000001,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     80,
+     36,
+     22
+    ],
+    "p": [
+     69,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     75,
+     145,
+     20
+    ],
+    "p": [
+     11.5,
+     110,
+     -3.3
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     75,
+     145,
+     20
+    ],
+    "p": [
+     11.5,
+     -110,
+     -3.3
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -97.75,
+     0,
+     53
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     -97.75,
+     79.5,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     -97.75,
+     -79.5,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9803182657053526,
+  "cost": 4.944999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     26,
+     19
+    ],
+    "p": [
+     69,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     75,
+     145,
+     20
+    ],
+    "p": [
+     11.5,
+     110,
+     -3.3
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     75,
+     145,
+     20
+    ],
+    "p": [
+     11.5,
+     -110,
+     -3.3
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -97.75,
+     0,
+     53
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -97.75,
+     63,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -97.75,
+     -63,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9844586656603591,
+  "cost": 2.005,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     95,
+     33,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     70.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     26,
+     19
+    ],
+    "p": [
+     28.5,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     4.75,
+     61.5,
+     -3.3
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     4.75,
+     -61.5,
+     -3.3
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -40.375,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -40.375,
+     48.5,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -40.375,
+     -48.5,
+     0
+    ]
+   }
+  ]
+ }
+]

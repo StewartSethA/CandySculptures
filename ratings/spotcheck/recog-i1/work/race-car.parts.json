@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2639739343303344,
+  "cost": 3.1649999999999996,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -8,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     103,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     142.5,
+     0,
+     -2.4
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     -68,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -68,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     48,
+     51.5,
+     -11
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     48,
+     -51.5,
+     -11
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     55,
+     -11
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     -55,
+     -11
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3095362166588669,
+  "cost": 2.505,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c279",
+    "name": "Red Vines black licorice \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -6.550000000000001,
+     0,
+     19.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c027",
+    "name": "Reese's white creme \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     88.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     128,
+     0,
+     -2.4
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     -55.675,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -55.675,
+     0,
+     75.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     39.3,
+     35.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     39.3,
+     -35.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c031",
+    "name": "Reese's Big Cup pretzels \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -39.3,
+     39,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c031",
+    "name": "Reese's Big Cup pretzels \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -39.3,
+     -39,
+     -9.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.349308153328962,
+  "cost": 4.0249999999999995,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -11.5,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     185.5,
+     0,
+     -3.4499999999999997
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     -97.75,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -97.75,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     69,
+     49,
+     -11
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     69,
+     -49,
+     -11
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     83,
+     27,
+     53
+    ],
+    "p": [
+     -69,
+     51,
+     -11
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     83,
+     27,
+     53
+    ],
+    "p": [
+     -69,
+     -51,
+     -11
+    ]
+   }
+  ]
+ }
+]

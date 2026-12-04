@@ -1,0 +1,566 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7991619774799562,
+  "cost": 4.335000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     101.5,
+     0,
+     7
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     156.5,
+     0,
+     17.049999999999997
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     205.5,
+     0,
+     10.599999999999998
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     235.5,
+     0,
+     16.799999999999997
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     139.75,
+     32,
+     29.949999999999996
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     139.75,
+     -32,
+     29.949999999999996
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     60,
+     24.7,
+     -64
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     60,
+     -24.7,
+     -64
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -60,
+     24.7,
+     -64
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -60,
+     -24.7,
+     -64
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     100,
+     21,
+     21
+    ],
+    "p": [
+     -130,
+     0,
+     8.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8189094949607192,
+  "cost": 4.335000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     94,
+     0,
+     8
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     149,
+     0,
+     18.049999999999997
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c378",
+    "name": "Lindt Lindor white \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     197,
+     0,
+     11.599999999999998
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c382",
+    "name": "Lindt Lindor strawberries and cream \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     226,
+     0,
+     17.4
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     132.25,
+     32,
+     30.949999999999996
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     132.25,
+     -32,
+     30.949999999999996
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     54.375,
+     24.375,
+     -66
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     54.375,
+     -24.375,
+     -66
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -54.375,
+     24.375,
+     -66
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -54.375,
+     -24.375,
+     -66
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     100,
+     21,
+     21
+    ],
+    "p": [
+     -122.5,
+     0,
+     9.6
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8231537460736179,
+  "cost": 4.175000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c065",
+    "name": "M&M's milk chocolate \u2014 sharing pouch",
+    "d": [
+     152,
+     85,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     97.5,
+     0,
+     5.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     152.5,
+     0,
+     15.299999999999999
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     201.5,
+     0,
+     8.849999999999998
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     232.5,
+     0,
+     15.049999999999997
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     135.75,
+     32,
+     28.2
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     135.75,
+     -32,
+     28.2
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     57,
+     27.625,
+     -60.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     57,
+     -27.625,
+     -60.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -57,
+     27.625,
+     -60.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -57,
+     -27.625,
+     -60.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     100,
+     21,
+     21
+    ],
+    "p": [
+     -126,
+     0,
+     6.3
+    ]
+   }
+  ]
+ }
+]
