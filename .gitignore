@@ -9,3 +9,4 @@ ratings/runs/
 # CLIP embeddings sent by the lab (4 KB per sculpture; can be regenerated)
 ratings/embeddings.jsonl
 ratings/spotcheck/*/*.png
+recog/logs/
