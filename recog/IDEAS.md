@@ -50,7 +50,7 @@ leaves in the order above; everything after "then" waits until HE passes.
 Reorder only with a reason.
 
 ## T. Get it into the lab (the point of the whole loop)
-- [ ] **T0 baseline under the new rule.** `spot.py` on the 15 families and the 15 dev
+- [x] **T0 baseline under the new rule.** (iteration 1 kept: 80% / 80% open, 100% forced; dirs `ratings/spotcheck/recog-t0*`) `spot.py` on the 15 families and the 15 dev
   names from `assets/templates`, Sol on both. Should match iteration 6 (83% / 73%) within
   Sol's noise. Zero Claude calls. Record it as the line every later change is compared to.
 - [ ] **T1 a template engine module the lab can load** (may take 2 iterations). Move the

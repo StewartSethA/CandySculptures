@@ -1,0 +1,746 @@
+[
+ {
+  "dropped": 4,
+  "err": 0.7772290625422092,
+  "cost": 4.41,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c468",
+    "name": "Jawbreaker 3-inch red \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     39.5,
+     -15,
+     13.299999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     39.5,
+     15,
+     13.299999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     42.5,
+     -15,
+     13.299999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     42.5,
+     15,
+     13.299999999999999
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -150.5,
+     0,
+     15.200000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -125.5,
+     0,
+     15.200000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -100.5,
+     0,
+     15.200000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -75.5,
+     0,
+     15.200000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -50.5,
+     0,
+     15.200000000000001
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -57,
+     0,
+     76.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     57,
+     0,
+     76.5
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     26.599999999999998,
+     -43
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -26.599999999999998,
+     -43
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 0.7874589267630403,
+  "cost": 5.115,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     -40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     -24,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     -8,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     8,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     24,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c096",
+    "name": "Skittles tropical \u2014 fun size",
+    "d": [
+     16,
+     49,
+     63
+    ],
+    "p": [
+     40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49.5,
+     -15,
+     11.024999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     49.5,
+     15,
+     11.024999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52.5,
+     -15,
+     11.024999999999999
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     52.5,
+     15,
+     11.024999999999999
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -160.5,
+     0,
+     12.600000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -135.5,
+     0,
+     12.600000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -110.5,
+     0,
+     12.600000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -85.5,
+     0,
+     12.600000000000001
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -60.5,
+     0,
+     12.600000000000001
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     0,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -57,
+     0,
+     70
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     57,
+     0,
+     70
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     17.15,
+     -36.5
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -17.15,
+     -36.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 0.828380567161875,
+  "cost": 8.11,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c478",
+    "name": "Hollow chocolate egg red foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     76,
+     0,
+     17.5
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c328",
+    "name": "100 Grand caramel crisp \u2014 standard",
+    "d": [
+     94,
+     32,
+     20
+    ],
+    "p": [
+     -211,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c328",
+    "name": "100 Grand caramel crisp \u2014 standard",
+    "d": [
+     94,
+     32,
+     20
+    ],
+    "p": [
+     -117,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     0,
+     0,
+     76.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -114,
+     0,
+     105.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -114,
+     0,
+     110.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     0,
+     0,
+     105.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     0,
+     0,
+     110.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     114,
+     0,
+     105.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     114,
+     0,
+     110.5
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     200,
+     17,
+     17
+    ],
+    "p": [
+     0,
+     35,
+     -58.5
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     200,
+     17,
+     17
+    ],
+    "p": [
+     0,
+     -35,
+     -58.5
+    ]
+   }
+  ]
+ }
+]

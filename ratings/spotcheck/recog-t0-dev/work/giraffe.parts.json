@@ -1,0 +1,1046 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7796509623472596,
+  "cost": 11.115000000000006,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c484",
+    "name": "Hollow chocolate egg gold foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c369",
+    "name": "Kinder Bueno \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     49,
+     0,
+     102.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c369",
+    "name": "Kinder Bueno \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     49,
+     0,
+     207.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     56.6,
+     0,
+     281.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     111.6,
+     0,
+     277.2
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     49.9,
+     11.25,
+     330
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     49.9,
+     -11.25,
+     330
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     24.5,
+     287.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     28.5,
+     287.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     32.5,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     -32.5,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     -28.5,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     33.150000000000006,
+     -24.5,
+     287.95
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     52.5,
+     35,
+     -197
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     52.5,
+     35,
+     -99
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     52.5,
+     -35,
+     -197
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     52.5,
+     -35,
+     -99
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -52.5,
+     35,
+     -197
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -52.5,
+     35,
+     -99
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -52.5,
+     -35,
+     -197
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c318",
+    "name": "PayDay peanut caramel \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -52.5,
+     -35,
+     -99
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -80,
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.809819896317554,
+  "cost": 8.580000000000005,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c484",
+    "name": "Hollow chocolate egg gold foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c369",
+    "name": "Kinder Bueno \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     49,
+     0,
+     102.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c369",
+    "name": "Kinder Bueno \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     49,
+     0,
+     207.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     56.6,
+     0,
+     281.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     105.6,
+     0,
+     277.2
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     49.9,
+     11.25,
+     321
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     49.9,
+     -11.25,
+     321
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     24,
+     287.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     27,
+     287.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     30,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     -30,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     -27,
+     287.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     33.150000000000006,
+     -24,
+     287.95
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     35,
+     -200
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     35,
+     -100
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     -35,
+     -200
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     -35,
+     -100
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     35,
+     -200
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     35,
+     -100
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     -35,
+     -200
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     -35,
+     -100
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     -76,
+     0,
+     7
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     -76,
+     0,
+     43
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8541196690499185,
+  "cost": 17.020000000000014,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c502",
+    "name": "Candy tub yellow canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     -50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c502",
+    "name": "Candy tub yellow canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c371",
+    "name": "Kinder Chocolate \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     70,
+     0,
+     112.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c371",
+    "name": "Kinder Chocolate \u2014 standard pack",
+    "d": [
+     38,
+     20,
+     105
+    ],
+    "p": [
+     70,
+     0,
+     217.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     77.6,
+     0,
+     291.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     15,
+     28
+    ],
+    "p": [
+     139.6,
+     -15,
+     287.2
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     15,
+     28
+    ],
+    "p": [
+     139.6,
+     0,
+     287.2
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     15,
+     28
+    ],
+    "p": [
+     139.6,
+     15,
+     287.2
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c043",
+    "name": "Snickers dark chocolate \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     70.89999999999999,
+     11.25,
+     340
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c043",
+    "name": "Snickers dark chocolate \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     70.89999999999999,
+     -11.25,
+     340
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     43.14999999999999,
+     28.5,
+     297.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     65.14999999999999,
+     28.5,
+     297.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     43.14999999999999,
+     -28.5,
+     297.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     65.14999999999999,
+     -28.5,
+     297.95
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     75,
+     35,
+     -207
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     75,
+     35,
+     -109
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     75,
+     -35,
+     -207
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     75,
+     -35,
+     -109
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -75,
+     35,
+     -207
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -75,
+     35,
+     -109
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -75,
+     -35,
+     -207
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c320",
+    "name": "PayDay chocolatey \u2014 standard",
+    "d": [
+     28,
+     23,
+     98
+    ],
+    "p": [
+     -75,
+     -35,
+     -109
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -108.5,
+     0,
+     30
+    ]
+   }
+  ]
+ }
+]

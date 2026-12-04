@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "02": {
+  "open": "desk lamp",
+  "pick": "desk lamp"
+ },
+ "03": {
+  "open": "guitar",
+  "pick": "guitar"
+ },
+ "04": {
+  "open": "Christmas tree",
+  "pick": "pine tree"
+ },
+ "05": {
+  "open": "grand piano",
+  "pick": "piano"
+ },
+ "06": {
+  "open": "pedal go-kart",
+  "pick": "bicycle"
+ },
+ "07": {
+  "open": "teapot",
+  "pick": "teapot"
+ },
+ "08": {
+  "open": "rocket",
+  "pick": "rocket"
+ },
+ "09": {
+  "open": "snowman",
+  "pick": "snowman"
+ },
+ "10": {
+  "open": "camera",
+  "pick": "fish"
+ },
+ "11": {
+  "open": "coffee mug",
+  "pick": "coffee mug"
+ },
+ "12": {
+  "open": "helicopter",
+  "pick": "helicopter"
+ },
+ "13": {
+  "open": "coffee mug",
+  "pick": "coffee mug"
+ },
+ "14": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "15": {
+  "open": "guitar",
+  "pick": "guitar"
+ },
+ "16": {
+  "open": "grand piano",
+  "pick": "piano"
+ },
+ "17": {
+  "open": "mushroom",
+  "pick": "mushroom"
+ },
+ "18": {
+  "open": "teapot",
+  "pick": "teapot"
+ },
+ "19": {
+  "open": "desk lamp",
+  "pick": "desk lamp"
+ },
+ "20": {
+  "open": "mushroom",
+  "pick": "mushroom"
+ },
+ "21": {
+  "open": "umbrella",
+  "pick": "umbrella"
+ },
+ "22": {
+  "open": "snowman",
+  "pick": "snowman"
+ },
+ "23": {
+  "open": "camera",
+  "pick": "fish"
+ },
+ "24": {
+  "open": "Christmas tree",
+  "pick": "pine tree"
+ },
+ "25": {
+  "open": "umbrella",
+  "pick": "umbrella"
+ },
+ "26": {
+  "open": "pedal go-kart",
+  "pick": "bicycle"
+ },
+ "27": {
+  "open": "bed",
+  "pick": "bed"
+ },
+ "28": {
+  "open": "helicopter",
+  "pick": "helicopter"
+ },
+ "29": {
+  "open": "bed",
+  "pick": "bed"
+ },
+ "30": {
+  "open": "rocket",
+  "pick": "rocket"
+ }
+}

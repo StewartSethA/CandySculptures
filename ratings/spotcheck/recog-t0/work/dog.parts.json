@@ -1,0 +1,686 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7791069431131302,
+  "cost": 6.609999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c477",
+    "name": "Jawbreaker 3-inch brown \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     59.5,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c477",
+    "name": "Jawbreaker 3-inch brown \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     65.95,
+     0,
+     90.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     115.95,
+     0,
+     79.1
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     139.95,
+     0,
+     79.1
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     164.45,
+     0,
+     83.85
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     54.550000000000004,
+     42,
+     83.1
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     54.550000000000004,
+     42,
+     113.1
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     54.550000000000004,
+     -42,
+     83.1
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     54.550000000000004,
+     -42,
+     113.1
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     28.5,
+     26.599999999999998,
+     -88
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     28.5,
+     -26.599999999999994,
+     -88
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -28.5,
+     26.599999999999998,
+     -88
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -28.5,
+     -26.599999999999994,
+     -88
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     -67.5,
+     0,
+     11.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8074366195746601,
+  "cost": 14.700000000000006,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c523",
+    "name": "Candy tub brown canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     -50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c523",
+    "name": "Candy tub brown canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     121.5,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c477",
+    "name": "Jawbreaker 3-inch brown \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     127.95,
+     0,
+     101.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     199.45,
+     0,
+     90.1
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     245.45,
+     0,
+     100.85
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     116.55,
+     42,
+     109.1
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     116.55,
+     -42,
+     109.1
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     75,
+     35,
+     -110
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     75,
+     -35,
+     -110
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -75,
+     35,
+     -110
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -75,
+     -35,
+     -110
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     100,
+     21,
+     21
+    ],
+    "p": [
+     -150,
+     0,
+     18
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8220567925953913,
+  "cost": 9.485000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c521",
+    "name": "Candy melts molded dome brown \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     91.5,
+     0,
+     16.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c477",
+    "name": "Jawbreaker 3-inch brown \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     97.95,
+     0,
+     87.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     151.45,
+     0,
+     76.35
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     179.45,
+     0,
+     84.1
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     86.55,
+     42,
+     80.35
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     86.55,
+     42,
+     110.35
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     86.55,
+     -42,
+     80.35
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     86.55,
+     -42,
+     110.35
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     52.5,
+     49,
+     -79
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     52.5,
+     -49,
+     -79
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -52.5,
+     49,
+     -79
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -52.5,
+     -49,
+     -79
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -120,
+     0,
+     9.75
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -100,
+     0,
+     9.75
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -80,
+     0,
+     9.75
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,881 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9529106689745981,
+  "cost": 7.760000000000002,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     140,
+     65,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     -92.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c399",
+    "name": "Sour Punch straws lemonade \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -120,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c429",
+    "name": "Airheads orange \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -7,
+     -2.5,
+     84.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c429",
+    "name": "Airheads orange \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -7,
+     -2.5,
+     113.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c429",
+    "name": "Airheads orange \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -7,
+     2.5,
+     84.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c429",
+    "name": "Airheads orange \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -7,
+     2.5,
+     113.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -33,
+     -2,
+     -89
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -33,
+     2,
+     -89
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     5,
+     -2,
+     -89
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     5,
+     2,
+     -89
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     38.5,
+     37.5,
+     21
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     38.5,
+     -37.5,
+     21
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -7,
+     34.5,
+     -21
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -7,
+     38.5,
+     -21
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -7,
+     -38.5,
+     -21
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -7,
+     -34.5,
+     -21
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9679579336440054,
+  "cost": 4.985,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     -15
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -119,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     96.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     -2,
+     -73.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     2,
+     -73.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     -31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     28,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -28,
+     -16.349999999999994
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9893652105226001,
+  "cost": 5.025,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     -15
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -119,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c292",
+    "name": "Laffy Taffy blue raspberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c292",
+    "name": "Laffy Taffy blue raspberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     96.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c291",
+    "name": "Laffy Taffy blue raspberry \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     -11.399999999999999,
+     0,
+     -84.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c291",
+    "name": "Laffy Taffy blue raspberry \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     -11.399999999999999,
+     0,
+     -64.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     -31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     28,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -28,
+     -16.349999999999994
+    ]
+   }
+  ]
+ }
+]

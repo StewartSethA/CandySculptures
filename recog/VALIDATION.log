@@ -1,2 +1,3 @@
 2026-12-03 17:22 held-out: 17/36 renders named (47%) over 12 secret names; FAIL (bar 50%)
 2026-12-03 21:59 held-out: 27/36 renders named (75%) over 12 secret names; PASS (bar 50%)
+2026-12-03 22:05 held-out set changed: 7 of 12 secret names overlapped the dev set or families and were replaced; lines above are not comparable with lines below
