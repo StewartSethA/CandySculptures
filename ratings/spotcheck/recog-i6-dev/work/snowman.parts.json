@@ -1,0 +1,656 @@
+[
+ {
+  "dropped": 1,
+  "err": 0.6760416167642023,
+  "cost": 11.864999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c486",
+    "name": "Hollow chocolate egg silver foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c486",
+    "name": "Hollow chocolate egg silver foil large \u2014 single egg",
+    "d": [
+     100,
+     100,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     228
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     271
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     281
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     291
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     301
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     311
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     321
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     15,
+     28
+    ],
+    "p": [
+     66.5,
+     0,
+     228
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     243.2
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     212.8
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     113.5,
+     141
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     -113.5,
+     141
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.7185754285124002,
+  "cost": 12.025,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c486",
+    "name": "Hollow chocolate egg silver foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c486",
+    "name": "Hollow chocolate egg silver foil large \u2014 single egg",
+    "d": [
+     100,
+     100,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     228
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     271
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     281
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     291
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     301
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     311
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     321
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     57,
+     15,
+     28
+    ],
+    "p": [
+     66.5,
+     0,
+     228
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     243.2
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     212.8
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     20,
+     93,
+     22
+    ],
+    "p": [
+     0,
+     96.5,
+     141
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     20,
+     93,
+     22
+    ],
+    "p": [
+     0,
+     -96.5,
+     141
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.720082791033384,
+  "cost": 11.664999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c506",
+    "name": "Candy melts molded dome white \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c486",
+    "name": "Hollow chocolate egg silver foil large \u2014 single egg",
+    "d": [
+     100,
+     100,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     102.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     210.5
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     253.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     263.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     273.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     283.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     293.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     303.5
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c321",
+    "name": "Butterfinger original \u2014 fun size",
+    "d": [
+     57,
+     14,
+     23
+    ],
+    "p": [
+     66.5,
+     0,
+     210.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     225.7
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     50.5,
+     -19,
+     195.3
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     120,
+     13
+    ],
+    "p": [
+     0,
+     110,
+     123.5
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     120,
+     13
+    ],
+    "p": [
+     0,
+     -110,
+     123.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,716 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9533097825699777,
+  "cost": 3.0000000000000004,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     -50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     -30,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     -10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     82.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -82.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -27,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -27,
+     0,
+     77
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -27,
+     0,
+     109
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     54,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     54,
+     0,
+     77
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     175,
+     14
+    ],
+    "p": [
+     54,
+     0,
+     106
+    ]
+   },
+   {
+    "what": "top tube",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     9,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     12,
+     55
+    ],
+    "p": [
+     -18,
+     17,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -18,
+     34,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0243150963720598,
+  "cost": 2.5050000000000003,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -37.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -12.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     12.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     37.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     14,
+     15,
+     59
+    ],
+    "p": [
+     -22.5,
+     0,
+     38
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -22.5,
+     0,
+     77.5
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     45,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     45,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     45,
+     0,
+     101.5
+    ]
+   },
+   {
+    "what": "top tube",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -3,
+     0,
+     38
+    ]
+   },
+   {
+    "what": "top tube",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     22,
+     0,
+     38
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     -15,
+     13.5,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     12,
+     15
+    ],
+    "p": [
+     -27.5,
+     24.5,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     12,
+     15
+    ],
+    "p": [
+     -2.5,
+     24.5,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.061834552516902,
+  "cost": 2.7700000000000005,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     17,
+     23
+    ],
+    "p": [
+     -27,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "frame bar",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     17,
+     23
+    ],
+    "p": [
+     27,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c351",
+    "name": "PEZ cherry \u2014 refill roll",
+    "d": [
+     14,
+     15,
+     59
+    ],
+    "p": [
+     -24.3,
+     0,
+     41
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     54,
+     22,
+     19
+    ],
+    "p": [
+     -24.299999999999997,
+     0,
+     80
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     48.6,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     48.6,
+     0,
+     77.5
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     48.6,
+     0,
+     104.5
+    ]
+   },
+   {
+    "what": "top tube",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     14,
+     15
+    ],
+    "p": [
+     12.2,
+     0,
+     41
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -16.200000000000003,
+     13.5,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     12,
+     15
+    ],
+    "p": [
+     -28.700000000000003,
+     24.5,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     12,
+     15
+    ],
+    "p": [
+     -3.700000000000003,
+     24.5,
+     0
+    ]
+   }
+  ]
+ }
+]

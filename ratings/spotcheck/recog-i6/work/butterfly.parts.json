@@ -1,0 +1,1271 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7820379734593542,
+  "cost": 12.365000000000004,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     -93,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     93,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c473",
+    "name": "Jawbreaker 3-inch black \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     177.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     279,
+     22.8,
+     19
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     279,
+     -22.8,
+     19
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     -5
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     -3
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     -1
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     1
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     3
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     77.5,
+     5
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     -5
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     -3
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     -1
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     1
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     3
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     55.800000000000004,
+     -77.5,
+     5
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     -5
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     -3
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     -1
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     1
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     3
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     77.5,
+     5
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     -5
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     -3
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     -1
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     1
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     3
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c414",
+    "name": "Fruit Roll-Ups lemon \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     -83.69999999999999,
+     -77.5,
+     5
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     55.800000000000004,
+     96.25,
+     12
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     55.800000000000004,
+     -96.25,
+     12
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -83.7,
+     90,
+     11
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -83.7,
+     -90,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9405651315941125,
+  "cost": 5.170000000000001,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     -46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     112,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     194.5,
+     22.5,
+     18.75
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     194.5,
+     -22.5,
+     18.75
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     34,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     72,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -72,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -34,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     37.2,
+     89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     37.2,
+     -89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     -55.8,
+     78.6,
+     9.5
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     -55.8,
+     -78.6,
+     9.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9623410968349025,
+  "cost": 10.965000000000002,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c044",
+    "name": "Snickers dark chocolate \u2014 standard",
+    "d": [
+     94,
+     30,
+     22
+    ],
+    "p": [
+     -94,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c044",
+    "name": "Snickers dark chocolate \u2014 standard",
+    "d": [
+     94,
+     30,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c044",
+    "name": "Snickers dark chocolate \u2014 standard",
+    "d": [
+     94,
+     30,
+     22
+    ],
+    "p": [
+     94,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     178.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     279.5,
+     22.5,
+     9.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     279.5,
+     -22.5,
+     9.5
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     -5
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     -3
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     -1
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     1
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     3
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     77.5,
+     5
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     -5
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     -3
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     -1
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     1
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     3
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c417",
+    "name": "Fruit Roll-Ups tropical orange \u2014 unrolled sheet",
+    "d": [
+     125,
+     125,
+     2
+    ],
+    "p": [
+     56.400000000000006,
+     -77.5,
+     5
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     29,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     57,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     85,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     113,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     -113,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     -85,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     -57,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     28,
+     8
+    ],
+    "p": [
+     -84.6,
+     -29,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     56.400000000000006,
+     96.25,
+     11
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     56.400000000000006,
+     -96.25,
+     11
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -84.6,
+     82.2,
+     9
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -84.6,
+     -82.2,
+     9
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,309 @@
+[
+ {
+  "round": 0,
+  "guess": "A red torii gate on a brown wooden cart with gray wheels (a small wagon or cart carrying a gate).",
+  "verdict": "not named",
+  "problems": [
+   "seen: A brown flat deck with four tall red square posts, two long red top beams and two short red cross pieces. This forms a red torii gate on top. Under the deck are two pairs of rounded gray blocks that look like wheels. The whole thing reads as a gate on a cart.",
+   "The four tall red posts and red top beams form a torii gate, which is the strongest cue and has nothing to do with a bridge.",
+   "The two narrow gray piers sit at the edges and are split into side-by-side pairs, so from the front they look like four wheels. That makes it a cart.",
+   "The deck is short and thick, and it has no railings. Nothing marks it as a walkway or road over a gap.",
+   "The brown deck plus gray wheels reinforces the wagon reading. A bridge needs a long, low road surface supported by full-width piers, with an open gap between the piers.",
+   "The vertical red towers dominate the silhouette and hide the horizontal span."
+  ],
+  "plan": {
+   "name": "bridge",
+   "parts": [
+    {
+     "what": "deck",
+     "parent": -1,
+     "dims": [
+      220.0,
+      60.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#555555"
+    },
+    {
+     "what": "front pier",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.6,
+      0
+     ],
+     "dims": [
+      30.0,
+      40.0,
+      60.0
+     ],
+     "shape": "box",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "back pier",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.6,
+      0
+     ],
+     "dims": [
+      30.0,
+      40.0,
+      60.0
+     ],
+     "shape": "box",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "front left tower post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.6,
+      0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      100.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "front right tower post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.6,
+      -0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      100.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "back left tower post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.6,
+      0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      100.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "back right tower post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.6,
+      -0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      100.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "left top beam",
+     "parent": 3,
+     "face": "-x",
+     "at": [
+      0,
+      0.85
+     ],
+     "dims": [
+      120.0,
+      12.0,
+      12.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "right top beam",
+     "parent": 4,
+     "face": "-x",
+     "at": [
+      0,
+      0.85
+     ],
+     "dims": [
+      120.0,
+      12.0,
+      12.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "front cross beam",
+     "parent": 3,
+     "face": "-y",
+     "at": [
+      0,
+      0.85
+     ],
+     "dims": [
+      12.0,
+      36.0,
+      12.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    },
+    {
+     "what": "back cross beam",
+     "parent": 5,
+     "face": "-y",
+     "at": [
+      0,
+      0.85
+     ],
+     "dims": [
+      12.0,
+      36.0,
+      12.0
+     ],
+     "shape": "box",
+     "color": "#d6322a"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "Flatbed truck trailer with grey tires",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "bridge",
+   "parts": [
+    {
+     "what": "road deck",
+     "parent": -1,
+     "dims": [
+      220.0,
+      60.0,
+      12.0
+     ],
+     "shape": "box",
+     "color": "#4a4a4a"
+    },
+    {
+     "what": "front pier",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.65,
+      0
+     ],
+     "dims": [
+      36.0,
+      60.0,
+      55.0
+     ],
+     "shape": "box",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "back pier",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.65,
+      0
+     ],
+     "dims": [
+      36.0,
+      60.0,
+      55.0
+     ],
+     "shape": "box",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "left railing",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0.92
+     ],
+     "dims": [
+      220.0,
+      6.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#c9b48a"
+    },
+    {
+     "what": "right railing",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      -0.92
+     ],
+     "dims": [
+      220.0,
+      6.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#c9b48a"
+    },
+    {
+     "what": "front end post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      1.0,
+      0
+     ],
+     "dims": [
+      14.0,
+      60.0,
+      34.0
+     ],
+     "shape": "box",
+     "color": "#8a8a8a"
+    },
+    {
+     "what": "back end post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -1.0,
+      0
+     ],
+     "dims": [
+      14.0,
+      60.0,
+      34.0
+     ],
+     "shape": "box",
+     "color": "#8a8a8a"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "round": 0,
+  "guess": "Red umbrella (parasol) with a yellow tip, on two black legs",
+  "verdict": "named",
+  "problems": [
+   "seen: A red dome canopy with a yellow tip on top, held up by two black vertical legs joined by a black bar at the bottom."
+  ],
+  "plan": {
+   "name": "umbrella",
+   "parts": [
+    {
+     "what": "canopy",
+     "parent": -1,
+     "dims": [
+      170.0,
+      170.0,
+      70.0
+     ],
+     "shape": "cone",
+     "color": "#d62828"
+    },
+    {
+     "what": "tip ferrule",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      25.0
+     ],
+     "shape": "stick",
+     "color": "#f2c14e"
+    },
+    {
+     "what": "shaft",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      150.0
+     ],
+     "shape": "stick",
+     "color": "#2b2b2b"
+    },
+    {
+     "what": "hook base",
+     "parent": 2,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      40.0,
+      10.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#2b2b2b"
+    },
+    {
+     "what": "hook curl",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0.8,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      30.0
+     ],
+     "shape": "stick",
+     "color": "#2b2b2b"
+    }
+   ]
+  }
+ }
+]

@@ -13,6 +13,12 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   Since iteration 5 round parts never become grids (balls, cones, domes: one candy; cylinders, rounded
   bodies, sticks: one column), cones/cylinders/discs/domes stand on their odd axis, and the catalog has
   big round pieces in many colours (see below).
+  Since iteration 6 render.py runs a vision self-critique: Sonnet names the best render blind, a critic
+  that knows the name revises the plan when the blind answer misses (up to 2 revisions, `--rounds`).
+  Only files under `recog/` changed; about 2-3 extra Sonnet calls per name.
+  From 2026-12-03 evening the loop agent is Sonnet (was Opus) and works from the idea tree in
+  `recog/IDEAS.md`; it may add part meshes (prism, ring, hook) and tilted parts to the engine,
+  each behind a COORD(jaden) line as before.
 
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 

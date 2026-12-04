@@ -1,0 +1,866 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.643393889631294,
+  "cost": 4.455000000000002,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     31,
+     66,
+     8
+    ],
+    "p": [
+     -59.875,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     31,
+     66,
+     8
+    ],
+    "p": [
+     -28.875,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     31,
+     66,
+     8
+    ],
+    "p": [
+     2.125,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "pillow",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     66,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     -21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "footboard",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     -86.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     -40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     -40.375,
+     -29
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6794594152873132,
+  "cost": 5.370000000000001,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -57.875,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -57.875,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -28.875,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -28.875,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     0.125,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c426",
+    "name": "Airheads blue raspberry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     0.125,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "pillow",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     66,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     -21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "footboard",
+    "item": "c011",
+    "name": "Hershey's Symphony almond toffee \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     -86.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     -40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     -40.375,
+     -29
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6819796320754146,
+  "cost": 5.6800000000000015,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     33,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mattress",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     66,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -60.375,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -60.375,
+     0,
+     17
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -39.375,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -39.375,
+     0,
+     17
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -18.375,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     -18.375,
+     0,
+     17
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     2.625,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "blanket",
+    "item": "c122",
+    "name": "Airheads watermelon \u2014 mini",
+    "d": [
+     21,
+     65,
+     4
+    ],
+    "p": [
+     2.625,
+     0,
+     17
+    ]
+   },
+   {
+    "what": "pillow",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     66,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     -21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "headboard",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     86.5,
+     21,
+     8.799999999999997
+    ]
+   },
+   {
+    "what": "footboard",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     -86.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     74.25,
+     -40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     40.375,
+     -29
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     -74.25,
+     -40.375,
+     -29
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+{
+ "name": "house",
+ "parts": [
+  {
+   "what": "main walls",
+   "parent": -1,
+   "dims": [
+    140.0,
+    110.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#f2e2c4"
+  },
+  {
+   "what": "roof left slope",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    150.0,
+    60.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#b5342a"
+  },
+  {
+   "what": "roof right slope",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    150.0,
+    60.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#b5342a"
+  },
+  {
+   "what": "front door",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    6.0,
+    28.0,
+    50.0
+   ],
+   "shape": "sheet",
+   "color": "#6b3e1f"
+  },
+  {
+   "what": "door knob",
+   "parent": 3,
+   "face": "+x",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "shape": "ball",
+   "color": "#f2c200"
+  },
+  {
+   "what": "front left window",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "dims": [
+    6.0,
+    28.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#7ec8e8"
+  },
+  {
+   "what": "front right window",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "dims": [
+    6.0,
+    28.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#7ec8e8"
+  },
+  {
+   "what": "side window",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#7ec8e8"
+  },
+  {
+   "what": "chimney",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    -0.7
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    45.0
+   ],
+   "shape": "box",
+   "color": "#8a4b3a"
+  },
+  {
+   "what": "front step",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.9
+   ],
+   "dims": [
+    20.0,
+    40.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#b0b0b0"
+  }
+ ]
+}

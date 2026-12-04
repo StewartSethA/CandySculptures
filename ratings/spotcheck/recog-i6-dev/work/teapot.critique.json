@@ -1,0 +1,293 @@
+[
+ {
+  "round": 0,
+  "guess": "A small spaceship or satellite",
+  "verdict": "not named",
+  "problems": [
+   "seen: A blue ball with grey discs above and below, a small yellow ball on top, a cyan cone with a purple tube on the +x side, and a thin yellow vertical rod and an orange flat bar floating loose at the -x side. There is one spout and no handle attached to the body. The rod and bar read as a solar panel or antenna.",
+   "The handle floats detached from the ball body. The thin yellow upright and orange bar read as a solar panel or antenna mast, which makes the sculpture look like a satellite.",
+   "The handle is a single vertical rod. It has no loop back to the body, so it does not look like a C-shaped teapot handle.",
+   "The ball body leaves a gap at the -x face, so parts glued there do not touch it. Together with the grey discs above and below, this looks like a space capsule with a docking port.",
+   "The spout is a horizontal cone and tube with a purple tip. It looks like a thruster or nozzle, and a teapot spout should curve upward.",
+   "The yellow handle and yellow knob against the grey and purple parts do not use the colours people associate with a teapot."
+  ],
+  "plan": {
+   "name": "teapot",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      130.0,
+      130.0,
+      90.0
+     ],
+     "shape": "ball",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "base ring",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      80.0,
+      80.0,
+      12.0
+     ],
+     "shape": "cylinder",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "lid",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      60.0,
+      60.0,
+      10.0
+     ],
+     "shape": "disc",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "lid knob",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      24.0,
+      24.0,
+      24.0
+     ],
+     "shape": "ball",
+     "color": "#f2d34a"
+    },
+    {
+     "what": "spout base",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      45.0,
+      28.0,
+      35.0
+     ],
+     "shape": "cone",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "spout tip",
+     "parent": 4,
+     "face": "+x",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      40.0,
+      18.0,
+      18.0
+     ],
+     "shape": "cylinder",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "handle top bar",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      40.0,
+      12.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#f2d34a"
+    },
+    {
+     "what": "handle upright",
+     "parent": 6,
+     "face": "-x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      70.0
+     ],
+     "shape": "stick",
+     "color": "#f2d34a"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "Blue teapot",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "teapot",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      140.0,
+      120.0,
+      100.0
+     ],
+     "shape": "rounded",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "base ring",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      90.0,
+      80.0,
+      12.0
+     ],
+     "shape": "cylinder",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "lid",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      70.0,
+      70.0,
+      12.0
+     ],
+     "shape": "disc",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "lid knob",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      24.0,
+      24.0,
+      24.0
+     ],
+     "shape": "ball",
+     "color": "#f2d34a"
+    },
+    {
+     "what": "spout base",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      45.0,
+      40.0,
+      40.0
+     ],
+     "shape": "cone",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "spout tip",
+     "parent": 4,
+     "face": "+x",
+     "at": [
+      0,
+      0.6
+     ],
+     "dims": [
+      35.0,
+      20.0,
+      20.0
+     ],
+     "shape": "cylinder",
+     "color": "#3f7fbf"
+    },
+    {
+     "what": "handle top bar",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      35.0,
+      12.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "handle upright",
+     "parent": 6,
+     "face": "-x",
+     "at": [
+      0,
+      -1
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      60.0
+     ],
+     "shape": "stick",
+     "color": "#2f5f93"
+    },
+    {
+     "what": "handle bottom bar",
+     "parent": 7,
+     "face": "+x",
+     "at": [
+      0,
+      -0.9
+     ],
+     "dims": [
+      35.0,
+      12.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#2f5f93"
+    }
+   ]
+  }
+ }
+]

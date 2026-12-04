@@ -1,0 +1,374 @@
+[
+ {
+  "round": 0,
+  "guess": "Hanging key chain with a tag.",
+  "verdict": "not named",
+  "problems": [
+   "seen: Two tall flat orange rectangles standing upright like tags, two small yellow plates below them, and a dark vertical post with two thin black rods rising straight up from the top. It also has a small grey-blue disc on the front. There are no spread wings and no body shape. It looks like a hanging tag on a cord.",
+   "The body is vertical (long in z), so the wing sheets on its \u00b1y faces are upright rectangles parallel to the body. They look like hanging tags or plates, not wings spread out to the sides.",
+   "Wings are thick in y and flat in the xz plane, so they never extend outward from the body. A butterfly silhouette needs wings spreading sideways, seen from above.",
+   "The two antennae are parallel rods rising straight up from the top. They read as a key-chain cord or strap, not antennae.",
+   "The head is a small ball at the top of the vertical stack. It is hidden behind the wings and reads as a ring or clasp.",
+   "The wing spots sit on the inner faces, hidden or edge-on, so they show as a stray grey disc. The spots should be on the upward faces of the wings.",
+   "The upper and lower wings are stacked vertically, not swept forward and back, so the four-wing butterfly shape is lost."
+  ],
+  "plan": {
+   "name": "butterfly",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      25.0,
+      18.0,
+      120.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "head",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      28.0,
+      28.0,
+      28.0
+     ],
+     "shape": "ball",
+     "color": "#3a2418"
+    },
+    {
+     "what": "left antenna",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      8.0,
+      8.0,
+      60.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "right antenna",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      -0.5
+     ],
+     "dims": [
+      8.0,
+      8.0,
+      60.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "left upper wing",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0.55
+     ],
+     "dims": [
+      90.0,
+      6.0,
+      70.0
+     ],
+     "shape": "sheet",
+     "color": "#ff7a00"
+    },
+    {
+     "what": "right upper wing",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      0.55
+     ],
+     "dims": [
+      90.0,
+      6.0,
+      70.0
+     ],
+     "shape": "sheet",
+     "color": "#ff7a00"
+    },
+    {
+     "what": "left lower wing",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      -0.6
+     ],
+     "dims": [
+      70.0,
+      6.0,
+      55.0
+     ],
+     "shape": "sheet",
+     "color": "#ffc21a"
+    },
+    {
+     "what": "right lower wing",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      -0.6
+     ],
+     "dims": [
+      70.0,
+      6.0,
+      55.0
+     ],
+     "shape": "sheet",
+     "color": "#ffc21a"
+    },
+    {
+     "what": "left wing spot",
+     "parent": 4,
+     "face": "+y",
+     "at": [
+      0,
+      0.2
+     ],
+     "dims": [
+      30.0,
+      6.0,
+      30.0
+     ],
+     "shape": "disc",
+     "color": "#ffffff"
+    },
+    {
+     "what": "right wing spot",
+     "parent": 5,
+     "face": "-y",
+     "at": [
+      0,
+      0.2
+     ],
+     "dims": [
+      30.0,
+      6.0,
+      30.0
+     ],
+     "shape": "disc",
+     "color": "#ffffff"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "You've hit your 5-hour limit \u00b7 resets 9:50pm (America/Denver) \u00b7 out of usage credits",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "butterfly",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      130.0,
+      20.0,
+      20.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "head",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      30.0,
+      30.0
+     ],
+     "shape": "ball",
+     "color": "#3a2418"
+    },
+    {
+     "what": "left antenna",
+     "parent": 1,
+     "face": "+x",
+     "at": [
+      0.6,
+      0.5
+     ],
+     "dims": [
+      45.0,
+      6.0,
+      6.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "right antenna",
+     "parent": 1,
+     "face": "+x",
+     "at": [
+      -0.6,
+      0.5
+     ],
+     "dims": [
+      45.0,
+      6.0,
+      6.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "left upper wing",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0.4,
+      0
+     ],
+     "dims": [
+      70.0,
+      80.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#ff7a00"
+    },
+    {
+     "what": "right upper wing",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0.4,
+      0
+     ],
+     "dims": [
+      70.0,
+      80.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#ff7a00"
+    },
+    {
+     "what": "left lower wing",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.6,
+      0
+     ],
+     "dims": [
+      50.0,
+      60.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#ffc21a"
+    },
+    {
+     "what": "right lower wing",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.6,
+      0
+     ],
+     "dims": [
+      50.0,
+      60.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#ffc21a"
+    },
+    {
+     "what": "left upper wing spot",
+     "parent": 4,
+     "face": "+z",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      28.0,
+      28.0,
+      6.0
+     ],
+     "shape": "disc",
+     "color": "#ffffff"
+    },
+    {
+     "what": "right upper wing spot",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      -0.3
+     ],
+     "dims": [
+      28.0,
+      28.0,
+      6.0
+     ],
+     "shape": "disc",
+     "color": "#ffffff"
+    },
+    {
+     "what": "left lower wing spot",
+     "parent": 6,
+     "face": "+z",
+     "at": [
+      0,
+      0.2
+     ],
+     "dims": [
+      22.0,
+      22.0,
+      6.0
+     ],
+     "shape": "disc",
+     "color": "#7a3b00"
+    },
+    {
+     "what": "right lower wing spot",
+     "parent": 7,
+     "face": "+z",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      22.0,
+      22.0,
+      6.0
+     ],
+     "shape": "disc",
+     "color": "#7a3b00"
+    }
+   ]
+  }
+ }
+]

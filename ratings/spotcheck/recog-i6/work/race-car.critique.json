@@ -1,0 +1,170 @@
+[
+ {
+  "round": 0,
+  "guess": "Formula 1 race car (open-wheel racing car)",
+  "verdict": "named",
+  "problems": [
+   "seen: A red low-slung open-wheel car with a pointed red nose cone, a wide white front wing, a white rear wing on a dark post, a dark cockpit, and four black wheels (two on each side)."
+  ],
+  "plan": {
+   "name": "race car",
+   "parts": [
+    {
+     "what": "chassis",
+     "parent": -1,
+     "dims": [
+      190.0,
+      70.0,
+      25.0
+     ],
+     "shape": "rounded",
+     "color": "#d11a1a"
+    },
+    {
+     "what": "cockpit",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.1,
+      0
+     ],
+     "dims": [
+      55.0,
+      40.0,
+      22.0
+     ],
+     "shape": "rounded",
+     "color": "#222222"
+    },
+    {
+     "what": "nose cone",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      50.0,
+      36.0,
+      20.0
+     ],
+     "shape": "cone",
+     "color": "#d11a1a"
+    },
+    {
+     "what": "front wing",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      -0.5
+     ],
+     "dims": [
+      22.0,
+      130.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "rear wing",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      1
+     ],
+     "dims": [
+      24.0,
+      100.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "rear wing post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.95,
+      0
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      40.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "front left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "dims": [
+      44.0,
+      20.0,
+      44.0
+     ],
+     "shape": "disc",
+     "color": "#1a1a1a"
+    },
+    {
+     "what": "front right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0.6,
+      -0.6
+     ],
+     "dims": [
+      44.0,
+      20.0,
+      44.0
+     ],
+     "shape": "disc",
+     "color": "#1a1a1a"
+    },
+    {
+     "what": "rear left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.65,
+      -0.6
+     ],
+     "dims": [
+      48.0,
+      24.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#1a1a1a"
+    },
+    {
+     "what": "rear right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.65,
+      -0.6
+     ],
+     "dims": [
+      48.0,
+      24.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#1a1a1a"
+    }
+   ]
+  }
+ }
+]

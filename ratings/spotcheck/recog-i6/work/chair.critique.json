@@ -1,0 +1,154 @@
+[
+ {
+  "round": 0,
+  "guess": "Wooden chair with a tall back and a square backrest panel.",
+  "verdict": "named",
+  "problems": [
+   "seen: A brown chair. It has a square seat slab on four short round legs, two tall dark back posts, and a square reddish-brown backrest panel between the posts. A small rail sits across the top of one post. The legs and posts are all dark brown."
+  ],
+  "plan": {
+   "name": "chair",
+   "parts": [
+    {
+     "what": "seat",
+     "parent": -1,
+     "dims": [
+      100.0,
+      100.0,
+      20.0
+     ],
+     "shape": "box",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "front left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.8,
+      0.8
+     ],
+     "dims": [
+      15.0,
+      15.0,
+      100.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "front right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.8,
+      -0.8
+     ],
+     "dims": [
+      15.0,
+      15.0,
+      100.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "back left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.8,
+      0.8
+     ],
+     "dims": [
+      15.0,
+      15.0,
+      100.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "back right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.8,
+      -0.8
+     ],
+     "dims": [
+      15.0,
+      15.0,
+      100.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "left back post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.85,
+      0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      130.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "right back post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.85,
+      -0.8
+     ],
+     "dims": [
+      12.0,
+      12.0,
+      130.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    },
+    {
+     "what": "backrest panel",
+     "parent": 5,
+     "face": "-y",
+     "at": [
+      0,
+      0.4
+     ],
+     "dims": [
+      6.0,
+      70.0,
+      70.0
+     ],
+     "shape": "sheet",
+     "color": "#a0683a"
+    },
+    {
+     "what": "top rail",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      30.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#6b4220"
+    }
+   ]
+  }
+ }
+]
