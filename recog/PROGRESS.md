@@ -1,5 +1,26 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 6 (new loop): leaf HE, closed-loop proof with a simulated rater, zero Claude calls
+- Sync: nothing new on `main` from Seth. Working tree had only untracked data.
+- Change: new `recog/hitl_e2e.py` (no edits to the lab or the server). Starts `rating/server.py` on a spare port with
+  votes and pool in a TEMP dir, opens `browser.html` through it headless, generates 'teapot' with the Generate button.
+  Simulated rater, hidden rule "larger bounding-box volume" with 8% noise, 150 picks through `/api/pair` + `/api/vote`.
+- Result, ALL PASS: (1) 48 lab candidates reached the pool through human-link.js; (2) 150 picks recorded; (3a) judge
+  held-out accuracy 0.78 (its own 5-fold), active; (3b) on 45 fresh candidates from a second run the judge's score
+  ordered 263/293 pairs (90%) like the hidden rule; (4) 5 generations of `templateEngine.mutate` evolution x 3 seeds,
+  selecting by the judge vs a control selecting by dropped parts then mismatch: mean volume of the 6 kept 10.3M vs 4.2M
+  (+147%). No console errors.
+- Honest limits: step 4 re-implements the lab's evolution loop in the page (same engine calls, same `/api/candidates`
+  round trip). The lab's own loop does nothing in preview mode (one generation, no scores, no survivors) and needs
+  CLIP/VLM (model download) otherwise, so it cannot run headless. In the judge arm gen0 is already judge-ranked, so the
+  volume falls a little over generations (12.1M -> 11.2M etc.: the mutation scale range, 0.7 to 2.1x, caps it); the claim
+  is only judge >> control. The real lab's blend (`E.human` 0.3 of score) is weaker than the full judge ranking tested here.
+  Real server code unchanged, so no restart is needed.
+- For Jaden to try for real: `bash /tmp/serve.sh`, open `http://100.69.177.68:8765/browser.html`, pick 'teapot' (any
+  template family), Run experiment with the CLIP judge, then play the game at `http://100.69.177.68:8765/`.
+  Picks of the same object are paired (T4). After ~40 decisive picks the status line says whether the judge steers.
+- Next: H3 (judge weight grows with evidence, floor-gated), H4, H1, H2.
+
 ## 2026-12-03 iteration 5 (new loop): leaf T4, the rating game pairs the same object, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change (`rating/server.py`, Jaden's file, `State.pair`): the opponent is drawn from candidates of the SAME intended

@@ -89,7 +89,7 @@ recognizability floor the judge's score steers which ones the lab keeps and bree
 the game asks about the pairs the judge is least sure of (H4). Parts of this exist
 (`rating/server.py`, `human-link.js`, `rating/judge.py`); read them and `rating/README.md`
 first, reuse them, and find out by running them what really works.
-- [ ] **HE closed-loop proof with a simulated rater** (may take 2 iterations). A headless
+- [x] **HE closed-loop proof with a simulated rater** (iteration 6 kept: `recog/hitl_e2e.py` ALL PASS, judge 78% held-out / 90% on fresh, judge-steered +147% vs control; step 4 re-implements the evolution loop in the page because the lab's loop needs CLIP) A headless
   script `recog/hitl_e2e.py`: start the rating server on a spare port with TEMPORARY
   votes and pool files (never the real `ratings/` data); open the lab through it; generate
   template candidates for one object and see them arrive in the pool; a simulated rater
