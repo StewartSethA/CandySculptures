@@ -43,6 +43,19 @@ agent working here, on either side, should read this file first.
 
 ## Who owns what
 
+**Open by default (Jaden, 2026-12-03).** Anyone, or any agent, may change any
+file in the repo, Seth's included, without asking first. The table below only
+says who to tell and what other work depends on. The few hard rules that remain:
+
+- **Data is append-only:** `ratings/votes.jsonl`, `ratings/pool.jsonl`, and
+  existing `assets/candy/catalog.json` item IDs (append new items; never
+  renumber or delete).
+- **Keep the live demo (GitHub Pages) working.** If you change a default
+  behaviour, say so in your coordination file in the same commit.
+- **Merge often** (rule 1 above), and log edits to the other person's files in
+  your coordination file so they can follow.
+
+
 So each agent can see what the other side is building on. "Owns" means: edit
 freely. Anything else: read it, use it, but check the notes column first.
 
