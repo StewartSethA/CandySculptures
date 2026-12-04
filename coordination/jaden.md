@@ -4,6 +4,11 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## In progress
 
+- Recognizability loop (`recog/`, see `recog/PROGRAM.md`, log in `recog/PROGRESS.md`).
+  `recog/render.py OUTDIR NAME...` turns any noun into candy renders: a Sonnet planner writes a part
+  plan (sizes in mm, faces, colours), `recog/assemble.js` picks the closest catalog candies and places
+  them, the lab's renderer draws them. `recog/spot.py` builds blind spot-check sets from it.
+
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 
 ## Handoff (recognizability, 2026-12-03 evening)
@@ -34,6 +39,9 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 ## Shared files I touched
 
 - `browser-engine.js`: an `import` line and two `humanLink` calls, marked `COORD(jaden)` (2026-12-03).
+- `browser-engine.js`: one last line, `window.candyLab={render,...}` only when the URL has `?recog`,
+  marked `COORD(jaden)`. Read-only handle so `recog/render.py` can draw with the lab's renderer and
+  catalog in headless Chromium. Default lab unchanged (2026-12-03).
 - `browser.html`, `index.html`: one `<script src="ads.js">` line at the end of each (2026-12-03).
 - `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.

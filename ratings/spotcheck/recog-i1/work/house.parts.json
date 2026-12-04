@@ -1,0 +1,326 @@
+[
+ {
+  "dropped": 2,
+  "err": 1.1103911115171599,
+  "cost": 3.8950000000000005,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "house walls",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof",
+    "item": "c071",
+    "name": "M&M's peanut butter \u2014 sharing pouch",
+    "d": [
+     152,
+     85,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     23
+    ]
+   },
+   {
+    "what": "roof upper",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     105,
+     65,
+     18
+    ],
+    "p": [
+     0,
+     0,
+     42.5
+    ]
+   },
+   {
+    "what": "roof peak",
+    "item": "c069",
+    "name": "M&M's peanut butter \u2014 fun size",
+    "d": [
+     60,
+     47,
+     15
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     84.5,
+     0,
+     -5.625
+    ]
+   },
+   {
+    "what": "front window left",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     28.875000000000004,
+     6.25
+    ]
+   },
+   {
+    "what": "front window right",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     79,
+     -28.875000000000004,
+     6.25
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     56.5,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 1.01362190212811,
+  "cost": 3.9850000000000003,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "house walls",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     22.5
+    ]
+   },
+   {
+    "what": "roof upper",
+    "item": "c064",
+    "name": "M&M's milk chocolate \u2014 standard",
+    "d": [
+     105,
+     65,
+     18
+    ],
+    "p": [
+     0,
+     0,
+     41.5
+    ]
+   },
+   {
+    "what": "roof peak",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     79,
+     0,
+     -5.625
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     56.5,
+     2.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 1.0304827664727563,
+  "cost": 4.455,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "house walls",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "roof",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     22.5
+    ]
+   },
+   {
+    "what": "roof upper",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     42.5
+    ]
+   },
+   {
+    "what": "roof peak",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     0,
+     61
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     79,
+     0,
+     -5.625
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     57.5,
+     2.5
+    ]
+   }
+  ]
+ }
+]

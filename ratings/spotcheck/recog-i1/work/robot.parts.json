@@ -1,0 +1,491 @@
+[
+ {
+  "dropped": 1,
+  "err": 1.3296217566830786,
+  "cost": 4.57,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c195",
+    "name": "Nerds Big Chewy \u2014 small box",
+    "d": [
+     15,
+     51,
+     47
+    ],
+    "p": [
+     21.5,
+     0,
+     16
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     0,
+     0,
+     101.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     28.5,
+     0,
+     112.25
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     28.5,
+     0,
+     90.75
+    ]
+   },
+   {
+    "what": "antenna",
+    "item": "c175",
+    "name": "Dum Dums cotton candy \u2014 single wrapped",
+    "d": [
+     19,
+     19,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     161
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     48,
+     24
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -48,
+     24
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     19,
+     46
+    ],
+    "p": [
+     0,
+     19,
+     -103
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     19,
+     46
+    ],
+    "p": [
+     0,
+     -19,
+     -103
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     24,
+     19,
+     -126
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.235488049736549,
+  "cost": 4.685,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c189",
+    "name": "Nerds grape strawberry \u2014 small box",
+    "d": [
+     15,
+     51,
+     47
+    ],
+    "p": [
+     23.5,
+     0,
+     14.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     22,
+     0,
+     90.5
+    ]
+   },
+   {
+    "what": "antenna",
+    "item": "c169",
+    "name": "Dum Dums cherry \u2014 single wrapped",
+    "d": [
+     19,
+     19,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     134.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c328",
+    "name": "100 Grand caramel crisp \u2014 standard",
+    "d": [
+     32,
+     20,
+     94
+    ],
+    "p": [
+     0,
+     47.5,
+     21.75
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c328",
+    "name": "100 Grand caramel crisp \u2014 standard",
+    "d": [
+     32,
+     20,
+     94
+    ],
+    "p": [
+     0,
+     -47.5,
+     21.75
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     22,
+     80
+    ],
+    "p": [
+     0,
+     18.75,
+     -112.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     22,
+     80
+    ],
+    "p": [
+     0,
+     -18.75,
+     -112.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     29,
+     18.75,
+     -152.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.2619098348046547,
+  "cost": 4.675,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c368",
+    "name": "Pocky matcha \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c189",
+    "name": "Nerds grape strawberry \u2014 small box",
+    "d": [
+     15,
+     51,
+     47
+    ],
+    "p": [
+     21.5,
+     0,
+     16
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     83,
+     27
+    ],
+    "p": [
+     0,
+     0,
+     93.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     32.5,
+     0,
+     100.25
+    ]
+   },
+   {
+    "what": "antenna",
+    "item": "c174",
+    "name": "Dum Dums cream soda \u2014 single wrapped",
+    "d": [
+     19,
+     19,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     145
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c184",
+    "name": "Blow Pop grape \u2014 single wrapped",
+    "d": [
+     28,
+     28,
+     100
+    ],
+    "p": [
+     0,
+     52,
+     24
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c184",
+    "name": "Blow Pop grape \u2014 single wrapped",
+    "d": [
+     28,
+     28,
+     100
+    ],
+    "p": [
+     0,
+     -52,
+     24
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     22,
+     80
+    ],
+    "p": [
+     0,
+     19,
+     -120
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     22,
+     80
+    ],
+    "p": [
+     0,
+     -19,
+     -120
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c057",
+    "name": "Milky Way Simply Caramel \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     29,
+     19,
+     -160
+    ]
+   }
+  ]
+ }
+]

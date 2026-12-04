@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.498795781519131,
+  "cost": 4.675,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     28,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     19,
+     145,
+     75
+    ],
+    "p": [
+     89.5,
+     0,
+     -11.4
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     107,
+     0,
+     3.5999999999999996
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     30,
+     93,
+     23
+    ],
+    "p": [
+     95.2,
+     0,
+     -60.4
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     94.25,
+     84,
+     -48.9
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     94.25,
+     -84,
+     -48.9
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     25.5,
+     -38
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     -25.5,
+     -38
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     105,
+     43.5,
+     -33.9
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     105,
+     -43.5,
+     -33.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.5064423583547264,
+  "cost": 5.0249999999999995,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     28,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c192",
+    "name": "Nerds watermelon cherry \u2014 theater box",
+    "d": [
+     19,
+     145,
+     75
+    ],
+    "p": [
+     89.5,
+     0,
+     -11.4
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     107,
+     0,
+     3.5999999999999996
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     83,
+     27
+    ],
+    "p": [
+     95.2,
+     0,
+     -62.4
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     94.25,
+     84,
+     -48.9
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     94.25,
+     -84,
+     -48.9
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     25.5,
+     -38
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -48,
+     -25.5,
+     -38
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     105,
+     43.5,
+     -33.9
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     105,
+     -43.5,
+     -33.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.5231470376033762,
+  "cost": 5.0249999999999995,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     32,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     19,
+     145,
+     75
+    ],
+    "p": [
+     82,
+     0,
+     -11.25
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c245",
+    "name": "Mike and Ike mega mix \u2014 small box",
+    "d": [
+     17,
+     84,
+     53
+    ],
+    "p": [
+     100,
+     0,
+     3.75
+    ]
+   },
+   {
+    "what": "hood bumper",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     83,
+     27
+    ],
+    "p": [
+     87.7,
+     0,
+     -62.25
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     86.75,
+     84,
+     -48.75
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     86.75,
+     -84,
+     -48.75
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -43.5,
+     27.5,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -43.5,
+     -27.5,
+     -37.5
+    ]
+   },
+   {
+    "what": "left headlight",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     97.5,
+     43.5,
+     -33.75
+    ]
+   },
+   {
+    "what": "right headlight",
+    "item": "c116",
+    "name": "Starburst duos \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     97.5,
+     -43.5,
+     -33.75
+    ]
+   }
+  ]
+ }
+]

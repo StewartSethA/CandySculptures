@@ -1,0 +1,611 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2446622316967528,
+  "cost": 4.799999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     28,
+     160
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top platform",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     92.5
+    ]
+   },
+   {
+    "what": "merlon front left",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     42,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon front right",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     -42,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon back left",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     42,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon back right",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     -42,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon front",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     0,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon back",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     0,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon left",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     42,
+     117.5
+    ]
+   },
+   {
+    "what": "merlon right",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     -42,
+     117.5
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     47.5,
+     0,
+     -72
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     48,
+     0,
+     40
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     7.6000000000000005,
+     24,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.266733712463264,
+  "cost": 4.3,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c208",
+    "name": "Haribo Sour Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top platform",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "merlon front left",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon front right",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back left",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back right",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon front",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     0,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     0,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon left",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon right",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     62,
+     0,
+     -67.5
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     62,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     10.5,
+     22,
+     37.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.266733712463264,
+  "cost": 4.3,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top platform",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "merlon front left",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon front right",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back left",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back right",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon front",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     60,
+     0,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon back",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -60,
+     0,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon left",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     42,
+     112.5
+    ]
+   },
+   {
+    "what": "merlon right",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     -42,
+     112.5
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     62,
+     0,
+     -67.5
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     19,
+     22,
+     54
+    ],
+    "p": [
+     62,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "side window",
+    "item": "c043",
+    "name": "Snickers dark chocolate \u2014 fun size",
+    "d": [
+     22,
+     19,
+     54
+    ],
+    "p": [
+     10.5,
+     22,
+     37.5
+    ]
+   }
+  ]
+ }
+]

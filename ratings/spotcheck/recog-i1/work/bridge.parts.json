@@ -1,0 +1,431 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.1880258129159498,
+  "cost": 2.89,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     20,
+     23,
+     51
+    ],
+    "p": [
+     43.5,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     20,
+     23,
+     51
+    ],
+    "p": [
+     -43.5,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "front left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "front right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c119",
+    "name": "Airheads cherry \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     35.625,
+     24
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c119",
+    "name": "Airheads cherry \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -35.625,
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2023525055364892,
+  "cost": 2.89,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     43.5,
+     0,
+     -36
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     -43.5,
+     0,
+     -36
+    ]
+   },
+   {
+    "what": "front left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "front right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c125",
+    "name": "Airheads white mystery \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     35.625,
+     24
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c125",
+    "name": "Airheads white mystery \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -35.625,
+     24
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2130519966107451,
+  "cost": 3.91,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     15,
+     47,
+     51
+    ],
+    "p": [
+     43.5,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     15,
+     47,
+     51
+    ],
+    "p": [
+     -43.5,
+     0,
+     -35
+    ]
+   },
+   {
+    "what": "front left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "front right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back left tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "back right tower",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -43.5,
+     -22.5,
+     41.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c121",
+    "name": "Airheads blue raspberry \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     35.625,
+     24
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c121",
+    "name": "Airheads blue raspberry \u2014 standard",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -35.625,
+     24
+    ]
+   }
+  ]
+ }
+]

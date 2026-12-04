@@ -1,0 +1,128 @@
+{
+ "name": "chair",
+ "parts": [
+  {
+   "what": "seat",
+   "parent": -1,
+   "dims": [
+    100.0,
+    100.0,
+    25.0
+   ],
+   "shape": "box",
+   "color": "#b5753a"
+  },
+  {
+   "what": "back left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    90.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "back right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.8,
+    -0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    90.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "front left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    90.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "front right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.8,
+    -0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    90.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "left back post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.9,
+    0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    100.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "right back post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.9,
+    -0.8
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    100.0
+   ],
+   "shape": "cylinder",
+   "color": "#8a5527"
+  },
+  {
+   "what": "backrest panel",
+   "parent": 5,
+   "face": "-y",
+   "at": [
+    0,
+    0.4
+   ],
+   "dims": [
+    20.0,
+    60.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#b5753a"
+  }
+ ]
+}

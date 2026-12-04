@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.1293459630039684,
+  "cost": 2.005,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     0,
+     0,
+     61
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     -7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "upper left wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     18,
+     23.25
+    ]
+   },
+   {
+    "what": "upper right wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     -18,
+     23.25
+    ]
+   },
+   {
+    "what": "lower left wing",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     0,
+     21.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "lower right wing",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     0,
+     -21.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     30,
+     25.55
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -30,
+     25.55
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1293459630039684,
+  "cost": 2.005,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c382",
+    "name": "Lindt Lindor strawberries and cream \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     0,
+     0,
+     61
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     -7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "upper left wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     18,
+     23.25
+    ]
+   },
+   {
+    "what": "upper right wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     -18,
+     23.25
+    ]
+   },
+   {
+    "what": "lower left wing",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     0,
+     21.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "lower right wing",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     0,
+     -21.5,
+     -27.9
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     30,
+     25.55
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -30,
+     25.55
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1342369194783797,
+  "cost": 2.005,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c380",
+    "name": "Lindt Lindor caramel \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     0,
+     0,
+     61
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     14,
+     12,
+     36
+    ],
+    "p": [
+     0,
+     -7.25,
+     93.5
+    ]
+   },
+   {
+    "what": "upper left wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     18,
+     23.25
+    ]
+   },
+   {
+    "what": "upper right wing",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     -18,
+     23.25
+    ]
+   },
+   {
+    "what": "lower left wing",
+    "item": "c025",
+    "name": "Reese's dark chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     18,
+     -27.9
+    ]
+   },
+   {
+    "what": "lower right wing",
+    "item": "c025",
+    "name": "Reese's dark chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     0,
+     -18,
+     -27.9
+    ]
+   },
+   {
+    "what": "left wing spot",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     30,
+     25.55
+    ]
+   },
+   {
+    "what": "right wing spot",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -30,
+     25.55
+    ]
+   }
+  ]
+ }
+]

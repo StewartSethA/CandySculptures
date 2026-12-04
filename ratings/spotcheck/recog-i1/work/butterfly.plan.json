@@ -1,0 +1,160 @@
+{
+ "name": "butterfly",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    30.0,
+    24.0,
+    130.0
+   ],
+   "shape": "cylinder",
+   "color": "#3b2a1e"
+  },
+  {
+   "what": "head",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "shape": "ball",
+   "color": "#2a1c14"
+  },
+  {
+   "what": "left antenna",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    15.0,
+    15.0,
+    45.0
+   ],
+   "shape": "stick",
+   "color": "#2a1c14"
+  },
+  {
+   "what": "right antenna",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    15.0,
+    15.0,
+    45.0
+   ],
+   "shape": "stick",
+   "color": "#2a1c14"
+  },
+  {
+   "what": "upper left wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    90.0,
+    12.0,
+    100.0
+   ],
+   "shape": "disc",
+   "color": "#f58220"
+  },
+  {
+   "what": "upper right wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    90.0,
+    12.0,
+    100.0
+   ],
+   "shape": "disc",
+   "color": "#f58220"
+  },
+  {
+   "what": "lower left wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    70.0,
+    12.0,
+    70.0
+   ],
+   "shape": "disc",
+   "color": "#e8590c"
+  },
+  {
+   "what": "lower right wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    70.0,
+    12.0,
+    70.0
+   ],
+   "shape": "disc",
+   "color": "#e8590c"
+  },
+  {
+   "what": "left wing spot",
+   "parent": 4,
+   "face": "+y",
+   "at": [
+    0,
+    0.1
+   ],
+   "dims": [
+    30.0,
+    10.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#fff3b0"
+  },
+  {
+   "what": "right wing spot",
+   "parent": 5,
+   "face": "-y",
+   "at": [
+    0,
+    0.1
+   ],
+   "dims": [
+    30.0,
+    10.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#fff3b0"
+  }
+ ]
+}

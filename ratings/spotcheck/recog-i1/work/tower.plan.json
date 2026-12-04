@@ -1,0 +1,208 @@
+{
+ "name": "tower",
+ "parts": [
+  {
+   "what": "tower shaft",
+   "parent": -1,
+   "dims": [
+    100.0,
+    100.0,
+    180.0
+   ],
+   "shape": "cylinder",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "top platform",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    130.0,
+    130.0,
+    25.0
+   ],
+   "shape": "cylinder",
+   "color": "#8e8a80"
+  },
+  {
+   "what": "merlon front left",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon front right",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0.8,
+    -0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon back left",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    -0.8,
+    0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon back right",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    -0.8,
+    -0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon front",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0.8,
+    0
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon back",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    -0.8,
+    0
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon left",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "merlon right",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    -0.8
+   ],
+   "dims": [
+    25.0,
+    25.0,
+    28.0
+   ],
+   "shape": "box",
+   "color": "#b8b2a6"
+  },
+  {
+   "what": "door",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.9
+   ],
+   "dims": [
+    15.0,
+    30.0,
+    50.0
+   ],
+   "shape": "rounded",
+   "color": "#6b4226"
+  },
+  {
+   "what": "front window",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    15.0,
+    22.0,
+    32.0
+   ],
+   "shape": "rounded",
+   "color": "#2a2a3a"
+  },
+  {
+   "what": "side window",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.2,
+    0.5
+   ],
+   "dims": [
+    22.0,
+    15.0,
+    32.0
+   ],
+   "shape": "rounded",
+   "color": "#2a2a3a"
+  }
+ ]
+}

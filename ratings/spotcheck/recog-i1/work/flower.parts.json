@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.4802827543943606,
+  "cost": 1.5750000000000002,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     0,
+     0,
+     58
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     38.5,
+     0,
+     58
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     -38.5,
+     0,
+     58
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     0,
+     38.5,
+     58
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     0,
+     -38.5,
+     58
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     15,
+     12
+    ],
+    "p": [
+     0,
+     18,
+     -25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c134",
+    "name": "Jolly Rancher watermelon \u2014 single wrapped",
+    "d": [
+     25,
+     15,
+     12
+    ],
+    "p": [
+     0,
+     -18,
+     -5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.5020995732253644,
+  "cost": 3.735,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c218",
+    "name": "Sour Patch Kids original \u2014 theater box",
+    "d": [
+     75,
+     24,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     76,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -76,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     0,
+     72,
+     83
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     0,
+     -72,
+     83
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c217",
+    "name": "Sour Patch Kids original \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     42.5,
+     -36.25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c217",
+    "name": "Sour Patch Kids original \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     -42.5,
+     -7.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.5020995732253644,
+  "cost": 3.735,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c220",
+    "name": "Sour Patch Kids watermelon \u2014 theater box",
+    "d": [
+     75,
+     24,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c213",
+    "name": "Haribo Watermelon \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     76,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -76,
+     0,
+     83
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     0,
+     72,
+     83
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     0,
+     -72,
+     83
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     42.5,
+     -36.25
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c225",
+    "name": "Sour Patch Kids tropical \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     -42.5,
+     -7.25
+    ]
+   }
+  ]
+ }
+]

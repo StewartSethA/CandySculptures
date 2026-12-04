@@ -1,0 +1,521 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.06991540101683,
+  "cost": 4.89,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     -88.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -88.5,
+     0,
+     80.5
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     50.75,
+     0,
+     42.5
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     0,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "front buffer",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     20,
+     51,
+     23
+    ],
+    "p": [
+     82.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     23,
+     54,
+     17
+    ],
+    "p": [
+     65.25,
+     0,
+     -24.5
+    ]
+   },
+   {
+    "what": "left front wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     36.25,
+     45.5,
+     -16
+    ]
+   },
+   {
+    "what": "right front wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     36.25,
+     -45.5,
+     -16
+    ]
+   },
+   {
+    "what": "left rear wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -21.75,
+     45.5,
+     -16
+    ]
+   },
+   {
+    "what": "right rear wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -21.75,
+     -45.5,
+     -16
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1022747739109293,
+  "cost": 5.319999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     -88.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -88.5,
+     0,
+     82
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     50.75,
+     0,
+     42.5
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     0,
+     0,
+     31.5
+    ]
+   },
+   {
+    "what": "front buffer",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     20,
+     51,
+     23
+    ],
+    "p": [
+     82.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     65.25,
+     0,
+     -27.5
+    ]
+   },
+   {
+    "what": "left front wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     36.25,
+     45.5,
+     -16
+    ]
+   },
+   {
+    "what": "right front wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     36.25,
+     -45.5,
+     -16
+    ]
+   },
+   {
+    "what": "left rear wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -21.75,
+     45.5,
+     -16
+    ]
+   },
+   {
+    "what": "right rear wheel",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -21.75,
+     -45.5,
+     -16
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.144193638696966,
+  "cost": 5.6,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     32,
+     75,
+     145
+    ],
+    "p": [
+     -96,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -96,
+     0,
+     82
+    ]
+   },
+   {
+    "what": "chimney",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     35,
+     31,
+     44
+    ],
+    "p": [
+     56,
+     0,
+     36
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c378",
+    "name": "Lindt Lindor white \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     0,
+     0,
+     28.5
+    ]
+   },
+   {
+    "what": "front buffer",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     20,
+     51,
+     23
+    ],
+    "p": [
+     90,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c075",
+    "name": "M&M's caramel \u2014 fun size",
+    "d": [
+     47,
+     60,
+     15
+    ],
+    "p": [
+     72,
+     0,
+     -21.5
+    ]
+   },
+   {
+    "what": "left front wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     40,
+     49.5,
+     -14
+    ]
+   },
+   {
+    "what": "right front wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     40,
+     -49.5,
+     -14
+    ]
+   },
+   {
+    "what": "left rear wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -24,
+     49.5,
+     -14
+    ]
+   },
+   {
+    "what": "right rear wheel",
+    "item": "c033",
+    "name": "Reese's Big Cup potato chips \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     -24,
+     -49.5,
+     -14
+    ]
+   }
+  ]
+ }
+]
