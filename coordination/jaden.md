@@ -47,6 +47,8 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   steering (needs a real browser with WebGPU, or the lab's wasm backend).
 - The rating game does not draw Seth's morphology meshes yet.
 
+- `recog/assemble.js` moved to `template-engine.js` at the repo root (Jaden's, new file, recog iteration 2); not yet loaded by any page.
+
 ## Landed on `jaden`, not yet on `main`
 
 - Nothing. The coordination files went to `main` in PR #1 on 2026-12-03.

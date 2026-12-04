@@ -1,0 +1,124 @@
+{
+ "templates": [
+  {
+   "slug": "abstract-sculpture",
+   "file": "abstract-sculpture.json"
+  },
+  {
+   "slug": "airplane",
+   "file": "airplane.json"
+  },
+  {
+   "slug": "bed",
+   "file": "bed.json"
+  },
+  {
+   "slug": "bicycle",
+   "file": "bicycle.json"
+  },
+  {
+   "slug": "bridge",
+   "file": "bridge.json"
+  },
+  {
+   "slug": "butterfly",
+   "file": "butterfly.json"
+  },
+  {
+   "slug": "chair",
+   "file": "chair.json"
+  },
+  {
+   "slug": "coffee-mug",
+   "file": "coffee-mug.json"
+  },
+  {
+   "slug": "desk-lamp",
+   "file": "desk-lamp.json"
+  },
+  {
+   "slug": "dog",
+   "file": "dog.json"
+  },
+  {
+   "slug": "fish",
+   "file": "fish.json"
+  },
+  {
+   "slug": "flower",
+   "file": "flower.json"
+  },
+  {
+   "slug": "giraffe",
+   "file": "giraffe.json"
+  },
+  {
+   "slug": "guitar",
+   "file": "guitar.json"
+  },
+  {
+   "slug": "helicopter",
+   "file": "helicopter.json"
+  },
+  {
+   "slug": "house",
+   "file": "house.json"
+  },
+  {
+   "slug": "locomotive",
+   "file": "locomotive.json"
+  },
+  {
+   "slug": "mushroom",
+   "file": "mushroom.json"
+  },
+  {
+   "slug": "piano",
+   "file": "piano.json"
+  },
+  {
+   "slug": "pine-tree",
+   "file": "pine-tree.json"
+  },
+  {
+   "slug": "race-car",
+   "file": "race-car.json"
+  },
+  {
+   "slug": "robot",
+   "file": "robot.json"
+  },
+  {
+   "slug": "rocket",
+   "file": "rocket.json"
+  },
+  {
+   "slug": "sailboat",
+   "file": "sailboat.json"
+  },
+  {
+   "slug": "satellite",
+   "file": "satellite.json"
+  },
+  {
+   "slug": "snowman",
+   "file": "snowman.json"
+  },
+  {
+   "slug": "teapot",
+   "file": "teapot.json"
+  },
+  {
+   "slug": "tower",
+   "file": "tower.json"
+  },
+  {
+   "slug": "truck",
+   "file": "truck.json"
+  },
+  {
+   "slug": "umbrella",
+   "file": "umbrella.json"
+  }
+ ]
+}
