@@ -75,7 +75,7 @@ Reorder only with a reason.
   top-5 fits, mirrored parts stay mirrored, colours only within a small Lab distance.
   Test: Sol naming at generation 0 versus the last generation (must not drop), the lab
   score rising, and candidates differing (count distinct candy sets).
-- [ ] **T4 into the rating game.** Template runs flow through `human-link.js` to the
+- [x] **T4 into the rating game.** (iteration 5 kept: `State.pair` draws the opponent from the same family, 300/300 same-family in a synthetic test; live GPU run untested) Template runs flow through `human-link.js` to the
   rating server (read `rating/README.md`; pool and votes are append-only), and the game
   pairs two candidates of the SAME object, so a pick means "the better teapot".
 

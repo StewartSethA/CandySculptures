@@ -98,3 +98,5 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   four audit scores in `RULESETS.md` on a clean checkout.
 - 2026-12-03: PR #1 merged; `jaden` and `main` are level at `43e2ba4`.
 - 2026-12-03: merged `main` at `ae7186e` (browser lab, 382-item catalog, CLIP blind judge).
+
+- 2026-12-03 (recog iter 5): `rating/server.py` `State.pair` now pairs two candidates of the same intended family (T4). Restart the server to pick it up.
