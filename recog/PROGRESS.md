@@ -1,5 +1,17 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 2 (new loop): leaf T1, template engine as a lab module, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change: `git mv recog/assemble.js template-engine.js` (repo root). It defines `window.templateEngine`
+  (`assemble`, `montage`, and new `build(template, n, keep, budget)`), which returns candidates in the lab's own
+  format `{family, parts:[{item,d,p,parent,axis,sign,contact}], failed, cost, minutes}`; parts now carry
+  `axis`/`sign` from the glue face so `minutes` and exports work. `assets/templates/index.json` lists the 30
+  templates. `render.py` and `author.py` load the new file (`recogAssemble` kept as an alias). Assembly logic unchanged.
+- Test: rendered teapot, dog, bicycle, house (12 PNGs) through the new path: byte-identical to T0's. Lab
+  untouched (browser.html does not load the module yet), so no console-error risk.
+- Next: T2, load `template-engine.js` in browser.html and make the lab's generate step use it for families with a
+  template (one COORD(jaden) line per touch; picker lists templates; `render.py` then drives that same step).
+
 ## 2026-12-03 iteration 1 (new loop): leaf T0, baseline from static templates, zero Claude calls
 - Sync: nothing new on `main` from Seth. Working tree had no unfinished recog/lab changes.
 - Change: none to code. `spot.py` on the 15 families and the 15 dev names (30 templates, no model call), Sol two-stage.

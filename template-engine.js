@@ -1,5 +1,10 @@
-// Plan -> candy sculpture assembler for recog/render.py (Jaden's). Runs inside browser.html?recog
-// and uses the lab's own catalog and renderer (window.candyLab, a COORD(jaden) hook in browser-engine.js).
+// Template engine (Jaden's; moved from recog/assemble.js in recog iteration 2, leaf T1). NO model call
+// here, ever: templates are static data written offline by recog/author.py (assets/templates/*.json,
+// listed in assets/templates/index.json). A plain script: loaded into browser.html, it defines
+// window.templateEngine and uses the lab's own catalog and renderer through window.candyLab
+// (a COORD(jaden) hook in browser-engine.js). templateEngine.build(template, n, keep, budget) returns
+// candidates in the lab's own candidate format {family, parts:[{item,d,p,parent,axis,sign,contact}],
+// failed, cost, minutes}, best first, so scoring, Export and human-link.js work on them unchanged.
 //
 // A plan is {parts:[{what, parent, face, at, dims, shape, color}, ...]} in world mm, x = front,
 // y = left, z = up. parts[0] is the root (parent -1) at the origin. Every other part is glued
@@ -123,7 +128,8 @@
             p[k] += Math.max(-room, Math.min(room, (+at[j] || 0) * a.d[k] / 2));
           });
         }
-        const g = { item: c.item, d, p, one, cnt, parent: parentIdx, what: spec.what };
+        const fa = String(spec.face || "+z");
+        const g = { item: c.item, d, p, one, cnt, parent: parentIdx, what: spec.what, axis: i === 0 ? 0 : (AX[fa[1]] ?? 2), sign: fa[0] === "-" ? -1 : 1 };
         if (groups.some((b, j) => j !== parentIdx && overlaps(b, g, 1.5))) continue;
         map.set(i, groups.length); groups.push(g); same.set(key, c); err += c.err; spent += c.N * c.item.unit_cost_usd; break;
       }
@@ -135,7 +141,9 @@
       const first = parts.length; firstOf.push(first);
       for (let a = 0; a < g.cnt[0]; a++) for (let b = 0; b < g.cnt[1]; b++) for (let c = 0; c < g.cnt[2]; c++) {
         const p = [a, b, c].map((k, ax) => g.p[ax] - g.d[ax] / 2 + g.one[ax] * (k + .5));
-        parts.push({ item: g.item, d: [...g.one], p, parent: parts.length === first ? (g.parent < 0 ? -1 : firstOf[g.parent]) : first, what: g.what });
+        const root = parts.length === first;
+        parts.push({ item: g.item, d: [...g.one], p, parent: root ? (g.parent < 0 ? -1 : firstOf[g.parent]) : first, what: g.what,
+          axis: root ? g.axis : 2, sign: root ? g.sign : 1, contact: null });
       }
     }
     return { parts, groups: groups.length, dropped, scale, err: groups.length ? err / groups.length : 9, cost: L.cost(parts, L.defaults.R) };
@@ -148,5 +156,23 @@
     views.forEach(([az, el], i) => x.drawImage(window.candyLab.render(parts, az, el, size), i * size, 0));
     return c.toDataURL("image/png");
   }
-  window.recogAssemble = { assemble, montage };
+  // Best `keep` distinct candidates over `n` variants (seeds), ranked by parts dropped then mean mismatch,
+  // in the lab's candidate format. `template` is a parsed assets/templates/<slug>.json.
+  function build(template, n = 24, keep = 3, budget = 30, family = template.name) {
+    const all = [];
+    for (let s = 0; s < n; s++) all.push(assemble(template, s, budget));
+    all.sort((x, y) => x.dropped - y.dropped || x.err - y.err);
+    const out = [], seen = new Set();
+    for (const r of all) {
+      const sig = r.parts.map(p => p.item.id).join(",");
+      if (seen.has(sig) || !r.parts.length) continue;
+      seen.add(sig);
+      out.push({ family, parts: r.parts, failed: r.dropped, cost: r.cost, err: r.err, scale: r.scale,
+        minutes: 2 + 1.25 * (r.parts.length - 1) + .35 * r.parts.filter(p => p.axis === 2 && p.sign < 0).length });
+      if (out.length === keep) break;
+    }
+    return out;
+  }
+  window.templateEngine = { assemble, build, montage };
+  window.recogAssemble = window.templateEngine;  // alias for recog/author.py
 })();

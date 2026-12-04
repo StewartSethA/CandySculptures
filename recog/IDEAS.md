@@ -29,7 +29,7 @@ discover, never delete one.
   iteration 6 (15 families + 15 dev objects). Rendering them reproduces iteration 6's
   PNGs byte for byte.
 - **The lab does not use any of this yet.** `browser-engine.js` still generates from its
-  `grammars` tuples; `recog/assemble.js` is reached only through the `?recog` hook. The
+  `grammars` tuples; `template-engine.js` (was `recog/assemble.js`) is reached only through render.py's headless `?recog` page. The
   rating game still shows the old piles. Closing that gap (leaves T1 to T3) is the main job.
 - Numbers so far (Sol, open answer): families 83%, dev 73% on the iteration 6 plans. Ten
   of those 30 plans were only half critiqued (the usage limit cut the critic off).
@@ -53,7 +53,7 @@ Reorder only with a reason.
 - [x] **T0 baseline under the new rule.** (iteration 1 kept: 80% / 80% open, 100% forced; dirs `ratings/spotcheck/recog-t0*`) `spot.py` on the 15 families and the 15 dev
   names from `assets/templates`, Sol on both. Should match iteration 6 (83% / 73%) within
   Sol's noise. Zero Claude calls. Record it as the line every later change is compared to.
-- [ ] **T1 a template engine module the lab can load** (may take 2 iterations). Move the
+- [x] **T1 a template engine module the lab can load** (iteration 2 kept: `template-engine.js` + `assets/templates/index.json`; render.py and author.py use it; PNGs of teapot, dog, bicycle, house byte-identical to T0. Not yet loaded by browser.html: that is T2). Move the
   assembler out of `recog/` into a plain browser module at the repo root (say
   `template-engine.js`) plus `assets/templates/index.json` listing the templates. It must
   return candidates in the lab's OWN candidate format (read how `browser-engine.js`

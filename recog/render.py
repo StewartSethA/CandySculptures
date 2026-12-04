@@ -11,7 +11,7 @@ an LLM. The held-out validator runs it with no Claude or opencode credentials in
 A template is a part plan (what each part is, its size in mm, which face of which parent it
 is glued to, its shape and colour). Templates are written OFFLINE by recog/author.py, which
 is where the LLM planner and critic live, and are checked in as static data.
-recog/assemble.js picks the catalog candy closest to each part and places it; candidates
+template-engine.js picks the catalog candy closest to each part and places it; candidates
 are ranked by parts dropped (collisions, budget) then by mean candy-to-part mismatch, and
 drawn by the lab's own renderer. A NAME with no template is an error (exit 2), not a guess.
 --work DIR keeps the part lists (DIR/<slug>.parts.json).
@@ -44,24 +44,13 @@ def serve(root):
     return httpd
 
 
-BUILD = """([plan, n, keep, budget]) => {
-    const all = [];
-    for (let s = 0; s < n; s++) all.push(recogAssemble.assemble(plan, s, budget));
-    all.sort((x, y) => x.dropped - y.dropped || x.err - y.err);
-    const out = [], seen = new Set();
-    for (const r of all) {
-      const sig = r.parts.map(p => p.item.id).join(",");
-      if (seen.has(sig) || !r.parts.length) continue;
-      seen.add(sig); out.push(r);
-      if (out.length === keep) break;
-    }
-    return out.map(r => ({image: recogAssemble.montage(r.parts), dropped: r.dropped, err: r.err, cost: r.cost, scale: r.scale,
-      parts: r.parts.map(p => ({what: p.what, item: p.item.id, name: p.item.name, d: p.d, p: p.p}))}));
-}"""
+BUILD = """([plan, n, keep, budget]) => templateEngine.build(plan, n, keep, budget, plan.name)
+    .map(r => ({image: templateEngine.montage(r.parts), dropped: r.failed, err: r.err, cost: r.cost, scale: r.scale,
+      parts: r.parts.map(p => ({what: p.what, item: p.item.id, name: p.item.name, d: p.d, p: p.p}))}))"""
 
 
 class Lab:
-    """The browser lab, headless, with recog/assemble.js loaded. build(plan) -> ranked renders."""
+    """The browser lab, headless, with template-engine.js loaded. build(plan) -> ranked renders."""
 
     def __init__(self, variants=24, keep=3, budget=30.0):
         from playwright.sync_api import sync_playwright
@@ -72,7 +61,7 @@ class Lab:
         self.page = self.browser.new_page()
         self.page.goto(f"http://127.0.0.1:{self.httpd.server_port}/browser.html?recog")
         self.page.wait_for_function("window.candyLab && window.candyLab.inventory.length > 0", timeout=60000)
-        self.page.add_script_tag(path=os.path.join(REPO, "recog", "assemble.js"))
+        self.page.add_script_tag(path=os.path.join(REPO, "template-engine.js"))
 
     def build(self, plan):
         return self.page.evaluate(BUILD, [plan] + self.args)

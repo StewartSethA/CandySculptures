@@ -260,7 +260,7 @@ def main():
             page = browser.new_page()
             page.goto(f"http://127.0.0.1:{httpd.server_port}/browser.html?recog")
             page.wait_for_function("window.candyLab && window.candyLab.inventory.length > 0", timeout=60000)
-            page.add_script_tag(path=os.path.join(REPO, "recog", "assemble.js"))
+            page.add_script_tag(path=os.path.join(REPO, "template-engine.js"))
 
             def build(plan):
                 return page.evaluate("""([plan, n, keep, budget]) => {

@@ -21,7 +21,7 @@ Jaden's rating game. From now on:
 - **Allowed uses of an LLM:** (1) you, changing code and data; (2) the OFFLINE authoring
   tool `recog/author.py`, which writes static templates into `assets/templates/` that are
   checked in like any other data; (3) Sol as the blind judge.
-- **Not allowed:** any model call in `recog/render.py`, `recog/assemble.js`, the lab, or
+- **Not allowed:** any model call in `recog/render.py`, `template-engine.js`, the lab, or
   anything they run. The held-out validator renders with no credentials in reach, so a
   model call there fails the run.
 - **What you optimize:** the engine (assembly, part and template format, meshes, catalog,
@@ -39,7 +39,7 @@ check them against the votes before trusting them (leaves H1 to H3).
 `OUTDIR/<slug>-<k>.png` (k = 1..3; slug = name lowercased, spaces to `-`): the project's
 best sculptures for NAME, built from the static template `DIR/<slug>.json` (default
 `assets/templates/`) with no model call, drawn by the lab's renderer. A name without a
-template is an error. Today render.py drives `recog/assemble.js` through the lab's
+template is an error. Today render.py drives `template-engine.js` through the lab's
 `?recog` hook; the T leaves in `IDEAS.md` move that assembly INTO the lab's own generator,
 after which render.py must call the same code path the lab's Generate button uses.
 
