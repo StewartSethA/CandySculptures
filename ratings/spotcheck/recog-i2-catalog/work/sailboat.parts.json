@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9647946716640659,
+  "cost": 5.454999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     7.25,
+     0,
+     116
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     9,
+     180
+    ],
+    "p": [
+     -41.25,
+     0,
+     126
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     43.25,
+     0,
+     96
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     15,
+     22
+    ],
+    "p": [
+     7.25,
+     0,
+     227
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     -43.5,
+     0,
+     25.5
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     24,
+     24,
+     22
+    ],
+    "p": [
+     84.5,
+     0,
+     4.8
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     42.5,
+     9.6
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9891453204072364,
+  "cost": 1.8950000000000002,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c277",
+    "name": "Red Vines original red \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -12.95,
+     0,
+     79.35
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     22,
+     95
+    ],
+    "p": [
+     28.05,
+     0,
+     60.3
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     15,
+     22
+    ],
+    "p": [
+     6.550000000000001,
+     0,
+     147.5
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -39.3,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     24,
+     24,
+     22
+    ],
+    "p": [
+     77.5,
+     0,
+     2.85
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     30,
+     5.7
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9921677446419209,
+  "cost": 4.884999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     11.5,
+     0,
+     111
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     9,
+     180
+    ],
+    "p": [
+     -37,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     47.5,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     15,
+     22
+    ],
+    "p": [
+     11.5,
+     0,
+     222
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     -69,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     3.3
+    ]
+   },
+   {
+    "what": "red stripe",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     175,
+     14,
+     14
+    ],
+    "p": [
+     0,
+     44.5,
+     6.6
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8214556687361044,
+  "cost": 1.7550000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     95,
+     33,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c454",
+    "name": "Gumballs red \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     28.5,
+     0,
+     23.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     4.75,
+     61.5,
+     -3.3
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     4.75,
+     -61.5,
+     -3.3
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -40.375,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -40.375,
+     48.5,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -40.375,
+     -48.5,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.841776519351459,
+  "cost": 5.1949999999999985,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c454",
+    "name": "Gumballs red \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     127.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     69,
+     0,
+     18.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     11.5,
+     92.5,
+     -1.7999999999999998
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     11.5,
+     -92.5,
+     -1.7999999999999998
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -97.75,
+     0,
+     31.5
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -97.75,
+     73,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -97.75,
+     -73,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8996436771440616,
+  "cost": 1.7550000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c370",
+    "name": "Kinder Bueno white \u2014 standard pack",
+    "d": [
+     105,
+     38,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c454",
+    "name": "Gumballs red \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     31.5,
+     0,
+     22.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     5.25,
+     64,
+     -3
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     5.25,
+     -64,
+     -3
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -44.625,
+     0,
+     35.5
+    ]
+   },
+   {
+    "what": "left stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -44.625,
+     51,
+     0
+    ]
+   },
+   {
+    "what": "right stabilizer",
+    "item": "c294",
+    "name": "Now and Later apple \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -44.625,
+     -51,
+     0
+    ]
+   }
+  ]
+ }
+]

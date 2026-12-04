@@ -1,0 +1,521 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8270724227319196,
+  "cost": 3.5099999999999993,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     32,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     102.5,
+     0,
+     -22.5
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -10.5
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -46.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     34,
+     -52.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     -34,
+     -52.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     -20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -20,
+     -37.5
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     84.5,
+     24,
+     29.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8270724227319196,
+  "cost": 3.5099999999999993,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     32,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     102.5,
+     0,
+     -22.5
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -10.5
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c124",
+    "name": "Airheads white mystery \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -46.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     34,
+     -52.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     -34,
+     -52.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     -20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     20,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -20,
+     -37.5
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     84.5,
+     24,
+     29.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8371620533746577,
+  "cost": 3.5099999999999993,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     102.5,
+     0,
+     -22.5
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c128",
+    "name": "Airheads grape \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -10.5
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c128",
+    "name": "Airheads grape \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     134.5,
+     0,
+     -46.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     34,
+     -52.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     114.5,
+     -34,
+     -52.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     14,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     -14,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     14,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -14,
+     -37.5
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     84.5,
+     24,
+     29.5
+    ]
+   }
+  ]
+ }
+]

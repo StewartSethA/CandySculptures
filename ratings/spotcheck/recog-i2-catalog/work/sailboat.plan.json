@@ -1,0 +1,128 @@
+{
+ "name": "sailboat",
+ "parts": [
+  {
+   "what": "hull",
+   "parent": -1,
+   "dims": [
+    160.0,
+    60.0,
+    40.0
+   ],
+   "shape": "rounded",
+   "color": "#8b4a22"
+  },
+  {
+   "what": "mast",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.1,
+    0
+   ],
+   "dims": [
+    15.0,
+    15.0,
+    150.0
+   ],
+   "shape": "stick",
+   "color": "#5a3a20"
+  },
+  {
+   "what": "main sail",
+   "parent": 1,
+   "face": "-x",
+   "at": [
+    0,
+    0.1
+   ],
+   "dims": [
+    60.0,
+    12.0,
+    130.0
+   ],
+   "shape": "box",
+   "color": "#ffffff"
+  },
+  {
+   "what": "jib sail",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    -0.2
+   ],
+   "dims": [
+    45.0,
+    12.0,
+    100.0
+   ],
+   "shape": "box",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "flag",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    22.0,
+    12.0,
+    22.0
+   ],
+   "shape": "box",
+   "color": "#d42a2a"
+  },
+  {
+   "what": "cabin",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    0
+   ],
+   "dims": [
+    40.0,
+    40.0,
+    25.0
+   ],
+   "shape": "rounded",
+   "color": "#f5e6c8"
+  },
+  {
+   "what": "bow",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    30.0,
+    40.0,
+    30.0
+   ],
+   "shape": "cone",
+   "color": "#8b4a22"
+  },
+  {
+   "what": "red stripe",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.6
+   ],
+   "dims": [
+    130.0,
+    8.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#d42a2a"
+  }
+ ]
+}

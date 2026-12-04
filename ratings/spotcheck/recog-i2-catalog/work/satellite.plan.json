@@ -1,0 +1,144 @@
+{
+ "name": "satellite",
+ "parts": [
+  {
+   "what": "central bus",
+   "parent": -1,
+   "dims": [
+    100.0,
+    90.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#d4a62a"
+  },
+  {
+   "what": "left solar panel arm",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    15.0,
+    40.0,
+    15.0
+   ],
+   "shape": "stick",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "right solar panel arm",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    15.0,
+    40.0,
+    15.0
+   ],
+   "shape": "stick",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "left solar panel",
+   "parent": 1,
+   "face": "+y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    90.0,
+    15.0,
+    140.0
+   ],
+   "shape": "box",
+   "color": "#1f3f8f"
+  },
+  {
+   "what": "right solar panel",
+   "parent": 2,
+   "face": "-y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    90.0,
+    15.0,
+    140.0
+   ],
+   "shape": "box",
+   "color": "#1f3f8f"
+  },
+  {
+   "what": "antenna mast",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    40.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "antenna dish",
+   "parent": 5,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    90.0,
+    90.0,
+    25.0
+   ],
+   "shape": "disc",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "front sensor",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.3
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  },
+  {
+   "what": "small antenna",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    50.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  }
+ ]
+}

@@ -1,0 +1,371 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6346274694161568,
+  "cost": 3.6950000000000007,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -60,
+     42,
+     -59
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -60,
+     -42,
+     -59
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     60,
+     42,
+     -59
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     60,
+     -42,
+     -59
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -67.5,
+     42,
+     59
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -67.5,
+     -42,
+     59
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c063",
+    "name": "M&M's milk chocolate \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     -67.5,
+     2,
+     77.6
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6366750221293581,
+  "cost": 3.055,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c208",
+    "name": "Haribo Sour Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -60,
+     42,
+     -62.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -60,
+     -42,
+     -62.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     60,
+     42,
+     -62.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     60,
+     -42,
+     -62.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -67.5,
+     42,
+     59
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c160",
+    "name": "Tootsie Roll lemon \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -67.5,
+     -42,
+     59
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c063",
+    "name": "M&M's milk chocolate \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     -67.5,
+     2,
+     77.6
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.5142161449884955,
+  "cost": 3.4200000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c262",
+    "name": "Dots original \u2014 theater box",
+    "d": [
+     145,
+     75,
+     23
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -58,
+     30,
+     -58
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -58,
+     -30,
+     -58
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     58,
+     30,
+     -58
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     58,
+     -30,
+     -58
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -65.25,
+     30,
+     61.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -65.25,
+     -30,
+     61.5
+    ]
+   }
+  ]
+ }
+]

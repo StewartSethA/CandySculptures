@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0512764858990347,
+  "cost": 5.425,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     55,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -55,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c408",
+    "name": "Snyder's white fudge dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     -125
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     11,
+     -155
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -11,
+     -95
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1551526945493407,
+  "cost": 5.685,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     55,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -55,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c408",
+    "name": "Snyder's white fudge dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     -125
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c284",
+    "name": "Laffy Taffy strawberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     12.5,
+     -155
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c284",
+    "name": "Laffy Taffy strawberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     -12.5,
+     -95
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1640049289297625,
+  "cost": 5.685,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -65,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     55,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -55,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     0,
+     0,
+     -125
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     12.5,
+     -155
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     0,
+     -12.5,
+     -95
+    ]
+   }
+  ]
+ }
+]

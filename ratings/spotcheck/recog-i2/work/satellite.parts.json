@@ -1,0 +1,431 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2050013822870922,
+  "cost": 2.77,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     60.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -60.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c419",
+    "name": "Stretch Island fruit leather grape \u2014 single strip",
+    "d": [
+     75,
+     2,
+     190
+    ],
+    "p": [
+     0,
+     83.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c419",
+    "name": "Stretch Island fruit leather grape \u2014 single strip",
+    "d": [
+     75,
+     2,
+     190
+    ],
+    "p": [
+     0,
+     -83.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -74
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     114
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2257245742938594,
+  "cost": 9.189999999999998,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     105,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     82,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     -82,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     117.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -117.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     32.5
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -76
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     95,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     116
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2476041622893026,
+  "cost": 5.91,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c215",
+    "name": "Haribo Frogs \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     60.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -60.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     0,
+     85.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     100,
+     6,
+     150
+    ],
+    "p": [
+     0,
+     -85.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     15,
+     14,
+     59
+    ],
+    "p": [
+     0,
+     0,
+     -40
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     114
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0611364291423377,
+  "cost": 3.135,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     27,
+     83
+    ],
+    "p": [
+     -21.75,
+     0,
+     51
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -21.75,
+     0,
+     114
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     36.25,
+     15,
+     54
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c461",
+    "name": "Brach's gumdrops lime \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     36.25,
+     15,
+     109.5
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     36.25,
+     -18.75,
+     19.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     -21.75,
+     43,
+     63.45
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -21.75,
+     85,
+     63.45
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.132440087366527,
+  "cost": 3.3249999999999997,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -21.75,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -21.75,
+     0,
+     115
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     36.25,
+     15,
+     54
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     36.25,
+     15,
+     111
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     36.25,
+     -18.75,
+     19.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c352",
+    "name": "PEZ grape \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     -21.75,
+     38,
+     64.1
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -21.75,
+     80,
+     64.1
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2115122271157395,
+  "cost": 6.315,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "pedestal base",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red block",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     53,
+     27,
+     83
+    ],
+    "p": [
+     -34.5,
+     0,
+     47.5
+    ]
+   },
+   {
+    "what": "yellow ball on top",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -34.5,
+     0,
+     110.5
+    ]
+   },
+   {
+    "what": "blue column",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     57.5,
+     19,
+     50.5
+    ]
+   },
+   {
+    "what": "green cone",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     35,
+     31,
+     44
+    ],
+    "p": [
+     57.5,
+     19,
+     117
+    ]
+   },
+   {
+    "what": "purple disc",
+    "item": "c197",
+    "name": "Nerds Gummy Clusters rainbow \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     57.5,
+     -23.75,
+     13.5
+    ]
+   },
+   {
+    "what": "pink side arm",
+    "item": "c169",
+    "name": "Dum Dums cherry \u2014 single wrapped",
+    "d": [
+     19,
+     76,
+     19
+    ],
+    "p": [
+     -34.5,
+     51.5,
+     59.95
+    ]
+   },
+   {
+    "what": "cyan arm ball",
+    "item": "c358",
+    "name": "Ring Pop watermelon \u2014 single wrapped",
+    "d": [
+     44,
+     35,
+     31
+    ],
+    "p": [
+     -34.5,
+     107,
+     59.95
+    ]
+   }
+  ]
+ }
+]

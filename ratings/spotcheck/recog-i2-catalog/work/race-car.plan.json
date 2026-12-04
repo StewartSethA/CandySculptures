@@ -1,0 +1,160 @@
+{
+ "name": "race car",
+ "parts": [
+  {
+   "what": "chassis body",
+   "parent": -1,
+   "dims": [
+    170.0,
+    60.0,
+    25.0
+   ],
+   "shape": "rounded",
+   "color": "#d11a1a"
+  },
+  {
+   "what": "cockpit",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.1,
+    0
+   ],
+   "dims": [
+    45.0,
+    30.0,
+    22.0
+   ],
+   "shape": "rounded",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "nose cone",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    50.0,
+    30.0,
+    18.0
+   ],
+   "shape": "cone",
+   "color": "#d11a1a"
+  },
+  {
+   "what": "front wing",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    -0.3
+   ],
+   "dims": [
+    20.0,
+    95.0,
+    15.0
+   ],
+   "shape": "box",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "rear wing support",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    35.0
+   ],
+   "shape": "box",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "rear wing",
+   "parent": 4,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    90.0,
+    15.0
+   ],
+   "shape": "box",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "front left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.6,
+    -1
+   ],
+   "dims": [
+    45.0,
+    25.0,
+    45.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  },
+  {
+   "what": "front right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.6,
+    -1
+   ],
+   "dims": [
+    45.0,
+    25.0,
+    45.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  },
+  {
+   "what": "rear left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    55.0,
+    30.0,
+    55.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  },
+  {
+   "what": "rear right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    55.0,
+    30.0,
+    55.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  }
+ ]
+}

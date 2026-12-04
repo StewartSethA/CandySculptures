@@ -1,0 +1,386 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0857137297294637,
+  "cost": 6.415,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     75,
+     32,
+     145
+    ],
+    "p": [
+     -40,
+     -11.4,
+     86.5
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -40,
+     -11.4,
+     189
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     40,
+     15.200000000000001,
+     74
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     6,
+     100,
+     150
+    ],
+    "p": [
+     0.5,
+     -11.4,
+     101
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     40,
+     15.200000000000001,
+     197.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     40,
+     25.200000000000003,
+     235.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     102.5,
+     0,
+     -7
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1200935040279814,
+  "cost": 7.0249999999999995,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c368",
+    "name": "Pocky matcha \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c366",
+    "name": "Pocky strawberry \u2014 standard box",
+    "d": [
+     76,
+     28,
+     160
+    ],
+    "p": [
+     -40,
+     -11.4,
+     94
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -40,
+     -11.4,
+     204
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     40,
+     15.200000000000001,
+     74
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     6,
+     100,
+     150
+    ],
+    "p": [
+     1,
+     -11.4,
+     110
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     40,
+     15.200000000000001,
+     197.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     40,
+     25.200000000000003,
+     235.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c195",
+    "name": "Nerds Big Chewy \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     105.5,
+     0,
+     -7
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1380262658924982,
+  "cost": 6.345,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     145,
+     75,
+     32
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     76,
+     28,
+     160
+    ],
+    "p": [
+     -36.25,
+     -11.25,
+     96
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -36.25,
+     -11.25,
+     206
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     36.25,
+     15,
+     76
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     6,
+     100,
+     150
+    ],
+    "p": [
+     4.75,
+     -11.25,
+     112
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     36.25,
+     15,
+     196
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     36.25,
+     26.5,
+     232
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     95,
+     0,
+     -8
+    ]
+   }
+  ]
+ }
+]

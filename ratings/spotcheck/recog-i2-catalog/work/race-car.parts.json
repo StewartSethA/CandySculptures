@@ -1,0 +1,476 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.995884263927673,
+  "cost": 1.7650000000000006,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c277",
+    "name": "Red Vines original red \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -6.550000000000001,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     95,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -55.675,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     24,
+     54,
+     19
+    ],
+    "p": [
+     -55.675,
+     0,
+     44
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.3,
+     32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.3,
+     -32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -39.3,
+     32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -39.3,
+     -32.5,
+     -9.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.015238716482464,
+  "cost": 3.1250000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -8,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     103,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     142.5,
+     0,
+     -2.4
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     -68,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     33,
+     95,
+     22
+    ],
+    "p": [
+     -68,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     48,
+     48.5,
+     -11
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     48,
+     -48.5,
+     -11
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     48.5,
+     -11
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     -48.5,
+     -11
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0452927134488692,
+  "cost": 1.9050000000000007,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "chassis body",
+    "item": "c277",
+    "name": "Red Vines original red \u2014 small pouch",
+    "d": [
+     131,
+     55,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -6.550000000000001,
+     0,
+     19.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     95,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "rear wing support",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     22,
+     20,
+     53
+    ],
+    "p": [
+     -55.675,
+     0,
+     36
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c298",
+    "name": "Now and Later grape \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -55.675,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.3,
+     32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.3,
+     -32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -39.3,
+     32.5,
+     -9.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -39.3,
+     -32.5,
+     -9.5
+    ]
+   }
+  ]
+ }
+]

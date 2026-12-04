@@ -1,0 +1,431 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.04741684037525,
+  "cost": 3.05,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "central bus",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel arm",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     49,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel arm",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -49,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     75.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -75.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     32
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     52,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "small antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -46,
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0731992736706744,
+  "cost": 3.05,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "central bus",
+    "item": "c263",
+    "name": "Dots tropical \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel arm",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     49,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel arm",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -49,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     75.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -75.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     32
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     52,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "small antenna",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     15,
+     14,
+     59
+    ],
+    "p": [
+     -47,
+     0,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0934364758945627,
+  "cost": 5.079999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "central bus",
+    "item": "c262",
+    "name": "Dots original \u2014 theater box",
+    "d": [
+     145,
+     75,
+     23
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel arm",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     59.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel arm",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -59.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c190",
+    "name": "Nerds grape strawberry \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     91,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c190",
+    "name": "Nerds grape strawberry \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     -91,
+     0
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     0,
+     0,
+     37
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     82.5
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     85,
+     0,
+     -3.4499999999999997
+    ]
+   },
+   {
+    "what": "small antenna",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -84,
+     0,
+     5.75
+    ]
+   }
+  ]
+ }
+]

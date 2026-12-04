@@ -1,0 +1,144 @@
+{
+ "name": "bridge",
+ "parts": [
+  {
+   "what": "deck",
+   "parent": -1,
+   "dims": [
+    200.0,
+    70.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#8a8a8a"
+  },
+  {
+   "what": "front pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    30.0,
+    50.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#6b6b6b"
+  },
+  {
+   "what": "back pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.6,
+    0
+   ],
+   "dims": [
+    30.0,
+    50.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#6b6b6b"
+  },
+  {
+   "what": "front left tower",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    0.6
+   ],
+   "dims": [
+    20.0,
+    15.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#c0392b"
+  },
+  {
+   "what": "front right tower",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    -0.6
+   ],
+   "dims": [
+    20.0,
+    15.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#c0392b"
+  },
+  {
+   "what": "back left tower",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    0.6
+   ],
+   "dims": [
+    20.0,
+    15.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#c0392b"
+  },
+  {
+   "what": "back right tower",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    -0.6
+   ],
+   "dims": [
+    20.0,
+    15.0,
+    90.0
+   ],
+   "shape": "box",
+   "color": "#c0392b"
+  },
+  {
+   "what": "left railing",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0.95
+   ],
+   "dims": [
+    200.0,
+    8.0,
+    20.0
+   ],
+   "shape": "stick",
+   "color": "#e8e8e8"
+  },
+  {
+   "what": "right railing",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    -0.95
+   ],
+   "dims": [
+    200.0,
+    8.0,
+    20.0
+   ],
+   "shape": "stick",
+   "color": "#e8e8e8"
+  }
+ ]
+}
