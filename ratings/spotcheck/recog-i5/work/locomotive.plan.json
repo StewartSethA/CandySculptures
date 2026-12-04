@@ -1,0 +1,192 @@
+{
+ "name": "locomotive",
+ "parts": [
+  {
+   "what": "boiler",
+   "parent": -1,
+   "dims": [
+    150.0,
+    60.0,
+    60.0
+   ],
+   "shape": "cylinder",
+   "color": "#222222"
+  },
+  {
+   "what": "cab",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    55.0,
+    70.0,
+    40.0
+   ],
+   "shape": "box",
+   "color": "#b02020"
+  },
+  {
+   "what": "cab roof",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    65.0,
+    80.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#333333"
+  },
+  {
+   "what": "chassis",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    200.0,
+    60.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#444444"
+  },
+  {
+   "what": "smokestack",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    40.0
+   ],
+   "shape": "cylinder",
+   "color": "#111111"
+  },
+  {
+   "what": "steam dome",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.1,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    25.0
+   ],
+   "shape": "ball",
+   "color": "#d4a017"
+  },
+  {
+   "what": "front cone",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    25.0,
+    45.0,
+    45.0
+   ],
+   "shape": "cone",
+   "color": "#555555"
+  },
+  {
+   "what": "front left wheel",
+   "parent": 3,
+   "face": "+y",
+   "at": [
+    0.55,
+    -0.3
+   ],
+   "dims": [
+    44.0,
+    6.0,
+    44.0
+   ],
+   "shape": "disc",
+   "color": "#8a1c1c"
+  },
+  {
+   "what": "front right wheel",
+   "parent": 3,
+   "face": "-y",
+   "at": [
+    0.55,
+    -0.3
+   ],
+   "dims": [
+    44.0,
+    6.0,
+    44.0
+   ],
+   "shape": "disc",
+   "color": "#8a1c1c"
+  },
+  {
+   "what": "rear left wheel",
+   "parent": 3,
+   "face": "+y",
+   "at": [
+    -0.4,
+    -0.3
+   ],
+   "dims": [
+    44.0,
+    6.0,
+    44.0
+   ],
+   "shape": "disc",
+   "color": "#8a1c1c"
+  },
+  {
+   "what": "rear right wheel",
+   "parent": 3,
+   "face": "-y",
+   "at": [
+    -0.4,
+    -0.3
+   ],
+   "dims": [
+    44.0,
+    6.0,
+    44.0
+   ],
+   "shape": "disc",
+   "color": "#8a1c1c"
+  },
+  {
+   "what": "cowcatcher",
+   "parent": 3,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    25.0,
+    50.0,
+    10.0
+   ],
+   "shape": "cone",
+   "color": "#d4a017"
+  }
+ ]
+}

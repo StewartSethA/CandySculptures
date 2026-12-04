@@ -1,0 +1,776 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6257103185708733,
+  "cost": 9.315,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -30
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     110.5,
+     0,
+     -24
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     150,
+     -15,
+     -8.799999999999997
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     150,
+     15,
+     -8.799999999999997
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     153,
+     -15,
+     -8.799999999999997
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     153,
+     15,
+     -8.799999999999997
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     150.5,
+     0,
+     -54.400000000000006
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     154.5,
+     0,
+     -54.400000000000006
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125.7,
+     43,
+     -62
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125.7,
+     -43,
+     -62
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     42.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     -42.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     41.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -41.5,
+     -40
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     87.7,
+     30.400000000000002,
+     36
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6582750112549878,
+  "cost": 7.959999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     -28
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     160,
+     76,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     28
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     118,
+     0,
+     -25.200000000000003
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     157.5,
+     -15,
+     -10
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     157.5,
+     15,
+     -10
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     160.5,
+     -15,
+     -10
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     160.5,
+     15,
+     -10
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     158,
+     0,
+     -55.599999999999994
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     162,
+     0,
+     -55.599999999999994
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     133.2,
+     43,
+     -63.2
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     133.2,
+     -43,
+     -63.2
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     43,
+     -42
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -48,
+     -43,
+     -42
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -8,
+     42,
+     -42
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -8,
+     -42,
+     -42
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     95.2,
+     30.400000000000002,
+     34.8
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.678893716816276,
+  "cost": 9.889999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -40
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     40
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     110.5,
+     0,
+     -30
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     8,
+     66,
+     31
+    ],
+    "p": [
+     152.5,
+     0,
+     -14.799999999999997
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     8,
+     66,
+     31
+    ],
+    "p": [
+     152.5,
+     0,
+     -60.400000000000006
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125.7,
+     43,
+     -68
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     125.7,
+     -43,
+     -68
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     42.5,
+     -50
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     -42.5,
+     -50
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     41.5,
+     -50
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -41.5,
+     -50
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     14,
+     15,
+     59
+    ],
+    "p": [
+     87.7,
+     30.400000000000002,
+     37.5
+    ]
+   }
+  ]
+ }
+]

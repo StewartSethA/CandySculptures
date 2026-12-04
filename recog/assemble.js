@@ -23,27 +23,46 @@
   function shapeMiss(item, shape) {
     const m = meshOf(item), k = kindOf(item), d = [...item.dimensions_mm].sort((a, b) => b - a);
     const ok = {
-      box: m === "box" ? 0 : m === "rounded" ? .35 : 1,
-      rounded: m === "rounded" || m === "ellipsoid" ? 0 : m === "box" ? .4 : .6,
+      box: m === "box" ? 0 : m === "rounded" ? .35 : m === "cylinder" ? 1.6 : 2.5,
+      rounded: m === "rounded" || m === "ellipsoid" ? 0 : m === "box" || m === "dome" ? .4 : m === "cone" || m === "gem" || m === "lollipop" ? 1 : .6,
       cylinder: m === "cylinder" || m === "frustum" ? 0 : k === "tube" || k === "twist-roll" ? .2 : .8,
       disc: k === "disc" || k === "cup" || (m === "cylinder" && d[2] < .5 * d[0]) ? 0 : .8,
-      ball: m === "ellipsoid" || k === "sphere" ? (d[2] > .7 * d[0] ? 0 : .3) : m === "lollipop" ? .6 : 1,
-      cone: m === "cone" ? 0 : m === "frustum" || m === "gem" ? .4 : 1,
+      ball: m === "ellipsoid" || k === "sphere" ? (d[2] > .7 * d[0] ? 0 : .3) : m === "dome" ? .35 : m === "lollipop" ? .6 : 1,
+      cone: m === "cone" ? 0 : m === "frustum" || m === "gem" || m === "dome" ? .4 : 1,
       lollipop: m === "lollipop" ? 0 : 1,
       stick: m === "lollipop" ? .4 : (d[1] < .3 * d[0] ? 0 : .7),
-      sheet: m === "box" && d[2] < .15 * d[1] ? 0 : d[2] < .3 * d[1] ? .4 : 1,
+      sheet: m === "box" && d[2] < .15 * d[1] ? 0 : d[2] < .3 * d[1] ? .4 : m === "box" || m === "rounded" || m === "cylinder" ? 1 : 2.5,
+      dome: m === "dome" ? 0 : m === "ellipsoid" ? .4 : m === "frustum" || m === "cone" ? .6 : 1,
     }[shape];
     return ok ?? 0;
   }
   // Every candy is tried in all 6 orientations, alone or as a composite: a small grid of
   // identical copies (stacked bars, a row of wheels) when the part is bigger than any one candy,
   // e.g. house walls 140x110x80 = three 150x105x25 bags stacked. Copies cost a little error each.
+  // Target axes, longest first. Exception: an axial part (cone, cylinder, disc, dome) has its axis
+  // on its odd dimension (a 150x150x50 tree tier is a squat upright cone, not a 150 mm cone on its
+  // side; an 85x85x100 mug stands up), so the odd axis goes first, and an axial candy must put its
+  // own axis there (candyAxis: which of its sorted extents the lab's mesh lathes around).
+  const AXIAL = { cone: 1, cylinder: 1, disc: 1, dome: 1 };
+  function candyAxis(item) {
+    const m = meshOf(item);
+    if (m === "cone" || m === "ellipsoid" || m === "lollipop" || (m === "cylinder" && kindOf(item) !== "disc")) return 0;
+    if (m === "cylinder" || m === "dome" || m === "frustum") return 2;
+    return -1;
+  }
+  function axisOrder(spec) {
+    const d = spec.dims.map(v => Math.max(6, +v || 20)), order = [0, 1, 2].sort((a, b) => d[b] - d[a]);
+    if (!AXIAL[spec.shape]) return order;
+    const L = d.map(Math.log), odd = [0, 1, 2].sort((a, b) => Math.abs(L[b] - (L[0] + L[1] + L[2] - L[b]) / 2) - Math.abs(L[a] - (L[0] + L[1] + L[2] - L[a]) / 2))[0];
+    return [odd, ...order.filter(k => k !== odd)];
+  }
   const PERMS = [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]];
   const MAXN = 12, PER_COPY = .06;
   function candidates(inv, spec, budgetLeft, scale) {
-    const t = [...spec.dims].map(v => Math.max(6, (+v || 20) * scale)).sort((a, b) => b - a);
+    const t = axisOrder(spec).map(k => Math.max(6, (+spec.dims[k] || 20) * scale));
     const want = spec.color ? lab(hex(spec.color)) : null;
-    const round = { ball: 1, cone: 1, lollipop: 1, disc: 1 }[spec.shape];
+    const round = { ball: 1, cone: 1, lollipop: 1, disc: 1, dome: 1, cylinder: 1, rounded: 1, stick: 1 }[spec.shape];
+    const column = { cylinder: 1, rounded: 1, stick: 1 }[spec.shape];
     const out = [];
     for (const item of inv) {
       if (item.unit_cost_usd > budgetLeft) continue;
@@ -52,15 +71,20 @@
       if (want) { const h = lab(hex(item.color)); colour = Math.min(1, Math.hypot(h[0] - want[0], h[1] - want[1], h[2] - want[2]) / 100); }
       const base = .7 * shapeMiss(item, spec.shape) + 1.5 * colour;
       let best = null;
+      const ax = AXIAL[spec.shape] ? candyAxis(item) : -1, single = { cone: 1, dome: 1, ellipsoid: 1, lollipop: 1, gem: 1 }[meshOf(item)];
       for (const perm of PERMS) {
+        if (ax >= 0 && perm[0] !== ax) continue;  // the candy's own axis lies along the part's axis
         const e = perm.map(k => c[k]);  // candy extent along the target's 1st, 2nd, 3rd longest axis
-        const n = e.map((v, j) => Math.max(1, Math.min(6, Math.round(t[j] / v))));
+        // Round parts never become grids (iteration 4: a 2x2x3 block of marshmallows read as "a jetpack
+        // with four tanks", 8 jawbreakers as "a toy tank"). Balls, cones, discs: one candy. Cylinders and
+        // rounded bodies and sticks may only stack into a single column along their main axis.
+        // Cones, domes, balls, lollipops and gems never repeat at all: a grid of them reads as a heap.
+        const n = e.map((v, j) => (!round || (column && j === 0)) && !single ? Math.max(1, Math.min(6, Math.round(t[j] / v))) : 1);
         let N = n[0] * n[1] * n[2];
         while (N > MAXN || N * item.unit_cost_usd > budgetLeft) { const j = n.indexOf(Math.max(...n)); if (n[j] === 1) break; n[j]--; N = n[0] * n[1] * n[2]; }
         if (N * item.unit_cost_usd > budgetLeft) continue;
         const size = [1, .85, .75].reduce((s, w, j) => s + w * Math.abs(Math.log(n[j] * e[j] / t[j])), 0);
-        const multi = n.filter(v => v > 1).length;
-        const err = size + base + PER_COPY * (N - 1) + (N > 1 && round ? .5 : 0) + (multi > 1 && spec.shape === "cylinder" ? .3 : 0);
+        const err = size + base + PER_COPY * (N - 1);
         if (!best || err < best.err) best = { item, e, n, N, err };
       }
       if (best) out.push(best);
@@ -84,7 +108,7 @@
       let list = candidates(inv, spec, budget - spent, scale);
       if (same.has(key)) list = [same.get(key), ...list];  // symmetric parts share a candy
       else if (seed >= SCALES.length) { const top = list.slice(0, 8); const w = top.map(c => Math.exp(-(c.err - top[0].err) / .25)); let r = rand() * w.reduce((a, b) => a + b, 0); const k = w.findIndex(x => (r -= x) <= 0); list = [top[Math.max(0, k)], ...list]; }
-      const order = [0, 1, 2].sort((a, b) => spec.dims[b] - spec.dims[a]);
+      const order = axisOrder(spec);
       for (const c of list.filter(Boolean).slice(0, 10)) {
         if (c.N * c.item.unit_cost_usd > budget - spent) continue;
         const d = [0, 0, 0], one = [0, 0, 0], cnt = [1, 1, 1];

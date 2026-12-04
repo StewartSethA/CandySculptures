@@ -1,0 +1,761 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6825899510192406,
+  "cost": 23.659999999999993,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     -120
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     227.5
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     56,
+     0,
+     62.99999999999999
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     55,
+     -22.5,
+     -36
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     55,
+     22.5,
+     -36
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     56,
+     -175
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     56,
+     -113
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -56,
+     -175
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -56,
+     -113
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     95,
+     0,
+     -184
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     95,
+     0,
+     -122
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -95,
+     0,
+     -184
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -95,
+     0,
+     -122
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     -199
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     -278
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8189638449972458,
+  "cost": 23.029999999999983,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     -120
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     227.5
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     56,
+     0,
+     62.99999999999999
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     55,
+     -25.5,
+     -36
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     55,
+     25.5,
+     -36
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     56,
+     -175
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     56,
+     -113
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -56,
+     -175
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -56,
+     -113
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     72.5,
+     0,
+     -178.5
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     72.5,
+     0,
+     -127.5
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     117.5,
+     0,
+     -178.5
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     117.5,
+     0,
+     -127.5
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -117.5,
+     0,
+     -178.5
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -117.5,
+     0,
+     -127.5
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -72.5,
+     0,
+     -178.5
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -72.5,
+     0,
+     -127.5
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -205
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     0,
+     0,
+     -263.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8248523022824846,
+  "cost": 16.94,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     -60
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     167.5
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     55,
+     0,
+     42
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     54.5,
+     0,
+     -24
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     0,
+     56,
+     -96
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     0,
+     -56,
+     -96
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     81,
+     0,
+     -102
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -81,
+     0,
+     -102
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     -139
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     0,
+     0,
+     -191.5
+    ]
+   }
+  ]
+ }
+]

@@ -12610,6 +12610,1518 @@
         "rigidity": 0.7
       },
       "geometry_version": 2
+    },
+    {
+      "id": "c468",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch red",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch red — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#d22a2e",
+      "shape": "cylinder",
+      "image": "assets/candy/c468.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20red",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c469",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch blue",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch blue — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#2a62c8",
+      "shape": "cylinder",
+      "image": "assets/candy/c469.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20blue",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c470",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch yellow",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch yellow — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#f2cf2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c470.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20yellow",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c471",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch green",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch green — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#2f9e44",
+      "shape": "cylinder",
+      "image": "assets/candy/c471.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20green",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c472",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch white",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch white — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#f4f2ec",
+      "shape": "cylinder",
+      "image": "assets/candy/c472.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20white",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c473",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch black",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch black — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#1e1c1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c473.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20black",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c474",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch orange",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch orange — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#f0862a",
+      "shape": "cylinder",
+      "image": "assets/candy/c474.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20orange",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c475",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch purple",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch purple — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#6a3a9a",
+      "shape": "cylinder",
+      "image": "assets/candy/c475.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20purple",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c476",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch pink",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch pink — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#ec8fb4",
+      "shape": "cylinder",
+      "image": "assets/candy/c476.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20pink",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c477",
+      "brand": "Jawbreaker",
+      "flavor": "3-inch brown",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker 3-inch brown — single ball",
+      "dimensions_mm": [
+        76,
+        76,
+        76
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#6b4226",
+      "shape": "cylinder",
+      "image": "assets/candy/c477.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%203-inch%20brown",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c478",
+      "brand": "Hollow chocolate egg",
+      "flavor": "red foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg red foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#c8202e",
+      "shape": "cylinder",
+      "image": "assets/candy/c478.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20red%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c479",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant red foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant red foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#c8202e",
+      "shape": "cylinder",
+      "image": "assets/candy/c479.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20red%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c480",
+      "brand": "Hollow chocolate egg",
+      "flavor": "blue foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg blue foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#2a5cc0",
+      "shape": "cylinder",
+      "image": "assets/candy/c480.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20blue%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c481",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant blue foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant blue foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#2a5cc0",
+      "shape": "cylinder",
+      "image": "assets/candy/c481.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20blue%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c482",
+      "brand": "Hollow chocolate egg",
+      "flavor": "green foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg green foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#2a8a40",
+      "shape": "cylinder",
+      "image": "assets/candy/c482.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20green%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c483",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant green foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant green foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#2a8a40",
+      "shape": "cylinder",
+      "image": "assets/candy/c483.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20green%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c484",
+      "brand": "Hollow chocolate egg",
+      "flavor": "gold foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg gold foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#d4af37",
+      "shape": "cylinder",
+      "image": "assets/candy/c484.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20gold%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c485",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant gold foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant gold foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#d4af37",
+      "shape": "cylinder",
+      "image": "assets/candy/c485.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20gold%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c486",
+      "brand": "Hollow chocolate egg",
+      "flavor": "silver foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg silver foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#c4c7cc",
+      "shape": "cylinder",
+      "image": "assets/candy/c486.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20silver%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c487",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant silver foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant silver foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#c4c7cc",
+      "shape": "cylinder",
+      "image": "assets/candy/c487.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20silver%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c488",
+      "brand": "Hollow chocolate egg",
+      "flavor": "purple foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg purple foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#6a3592",
+      "shape": "cylinder",
+      "image": "assets/candy/c488.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20purple%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c489",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant purple foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant purple foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#6a3592",
+      "shape": "cylinder",
+      "image": "assets/candy/c489.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20purple%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c490",
+      "brand": "Hollow chocolate egg",
+      "flavor": "pink foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg pink foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#e8789e",
+      "shape": "cylinder",
+      "image": "assets/candy/c490.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20pink%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c491",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant pink foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant pink foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#e8789e",
+      "shape": "cylinder",
+      "image": "assets/candy/c491.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20pink%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c492",
+      "brand": "Hollow chocolate egg",
+      "flavor": "orange foil large",
+      "format": "single egg",
+      "type": "pouch",
+      "name": "Hollow chocolate egg orange foil large — single egg",
+      "dimensions_mm": [
+        140,
+        100,
+        100
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#ec7a22",
+      "shape": "cylinder",
+      "image": "assets/candy/c492.svg",
+      "source": "https://www.walmart.com/search?q=Hollow%20chocolate%20egg%20orange%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.1,
+        "rigidity": 0.6
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c493",
+      "brand": "Hershey's Kisses",
+      "flavor": "giant orange foil",
+      "format": "single giant kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses giant orange foil — single giant kiss",
+      "dimensions_mm": [
+        95,
+        90,
+        90
+      ],
+      "unit_cost_usd": 3.0,
+      "color": "#ec7a22",
+      "shape": "cylinder",
+      "image": "assets/candy/c493.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20giant%20orange%20foil",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c494",
+      "brand": "Candy melts",
+      "flavor": "molded dome red",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome red — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#d22a2e",
+      "shape": "cylinder",
+      "image": "assets/candy/c494.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20red",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c495",
+      "brand": "Candy melts",
+      "flavor": "molded dome red small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome red small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#d22a2e",
+      "shape": "cylinder",
+      "image": "assets/candy/c495.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20red%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c496",
+      "brand": "Candy tub",
+      "flavor": "red canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub red canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#d22a2e",
+      "shape": "cylinder",
+      "image": "assets/candy/c496.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20red%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c497",
+      "brand": "Candy melts",
+      "flavor": "molded dome blue",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome blue — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#2a62c8",
+      "shape": "cylinder",
+      "image": "assets/candy/c497.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20blue",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c498",
+      "brand": "Candy melts",
+      "flavor": "molded dome blue small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome blue small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#2a62c8",
+      "shape": "cylinder",
+      "image": "assets/candy/c498.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20blue%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c499",
+      "brand": "Candy tub",
+      "flavor": "blue canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub blue canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#2a62c8",
+      "shape": "cylinder",
+      "image": "assets/candy/c499.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20blue%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c500",
+      "brand": "Candy melts",
+      "flavor": "molded dome yellow",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome yellow — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#f2cf2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c500.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20yellow",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c501",
+      "brand": "Candy melts",
+      "flavor": "molded dome yellow small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome yellow small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#f2cf2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c501.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20yellow%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c502",
+      "brand": "Candy tub",
+      "flavor": "yellow canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub yellow canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#f2cf2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c502.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20yellow%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c503",
+      "brand": "Candy melts",
+      "flavor": "molded dome green",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome green — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#2f9e44",
+      "shape": "cylinder",
+      "image": "assets/candy/c503.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20green",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c504",
+      "brand": "Candy melts",
+      "flavor": "molded dome green small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome green small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#2f9e44",
+      "shape": "cylinder",
+      "image": "assets/candy/c504.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20green%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c505",
+      "brand": "Candy tub",
+      "flavor": "green canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub green canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#2f9e44",
+      "shape": "cylinder",
+      "image": "assets/candy/c505.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20green%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c506",
+      "brand": "Candy melts",
+      "flavor": "molded dome white",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome white — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#f4f2ec",
+      "shape": "cylinder",
+      "image": "assets/candy/c506.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20white",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c507",
+      "brand": "Candy melts",
+      "flavor": "molded dome white small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome white small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#f4f2ec",
+      "shape": "cylinder",
+      "image": "assets/candy/c507.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20white%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c508",
+      "brand": "Candy tub",
+      "flavor": "white canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub white canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#f4f2ec",
+      "shape": "cylinder",
+      "image": "assets/candy/c508.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20white%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c509",
+      "brand": "Candy melts",
+      "flavor": "molded dome black",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome black — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#1e1c1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c509.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20black",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c510",
+      "brand": "Candy melts",
+      "flavor": "molded dome black small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome black small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#1e1c1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c510.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20black%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c511",
+      "brand": "Candy tub",
+      "flavor": "black canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub black canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#1e1c1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c511.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20black%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c512",
+      "brand": "Candy melts",
+      "flavor": "molded dome orange",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome orange — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#f0862a",
+      "shape": "cylinder",
+      "image": "assets/candy/c512.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20orange",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c513",
+      "brand": "Candy melts",
+      "flavor": "molded dome orange small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome orange small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#f0862a",
+      "shape": "cylinder",
+      "image": "assets/candy/c513.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20orange%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c514",
+      "brand": "Candy tub",
+      "flavor": "orange canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub orange canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#f0862a",
+      "shape": "cylinder",
+      "image": "assets/candy/c514.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20orange%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c515",
+      "brand": "Candy melts",
+      "flavor": "molded dome purple",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome purple — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#6a3a9a",
+      "shape": "cylinder",
+      "image": "assets/candy/c515.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20purple",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c516",
+      "brand": "Candy melts",
+      "flavor": "molded dome purple small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome purple small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#6a3a9a",
+      "shape": "cylinder",
+      "image": "assets/candy/c516.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20purple%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c517",
+      "brand": "Candy tub",
+      "flavor": "purple canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub purple canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#6a3a9a",
+      "shape": "cylinder",
+      "image": "assets/candy/c517.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20purple%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c518",
+      "brand": "Candy melts",
+      "flavor": "molded dome pink",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome pink — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#ec8fb4",
+      "shape": "cylinder",
+      "image": "assets/candy/c518.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20pink",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c519",
+      "brand": "Candy melts",
+      "flavor": "molded dome pink small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome pink small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#ec8fb4",
+      "shape": "cylinder",
+      "image": "assets/candy/c519.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20pink%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c520",
+      "brand": "Candy tub",
+      "flavor": "pink canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub pink canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#ec8fb4",
+      "shape": "cylinder",
+      "image": "assets/candy/c520.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20pink%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c521",
+      "brand": "Candy melts",
+      "flavor": "molded dome brown",
+      "format": "large dome",
+      "type": "bar",
+      "name": "Candy melts molded dome brown — large dome",
+      "dimensions_mm": [
+        140,
+        140,
+        65
+      ],
+      "unit_cost_usd": 4.0,
+      "color": "#6b4226",
+      "shape": "cylinder",
+      "image": "assets/candy/c521.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20brown",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c522",
+      "brand": "Candy melts",
+      "flavor": "molded dome brown small",
+      "format": "small dome",
+      "type": "bar",
+      "name": "Candy melts molded dome brown small — small dome",
+      "dimensions_mm": [
+        75,
+        75,
+        38
+      ],
+      "unit_cost_usd": 1.5,
+      "color": "#6b4226",
+      "shape": "cylinder",
+      "image": "assets/candy/c522.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20melts%20molded%20dome%20brown%20small",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "dome",
+        "mesh": "dome",
+        "roundness": 0.9,
+        "flatness": 0.4,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c523",
+      "brand": "Candy tub",
+      "flavor": "brown canister",
+      "format": "single tub",
+      "type": "box",
+      "name": "Candy tub brown canister — single tub",
+      "dimensions_mm": [
+        120,
+        100,
+        100
+      ],
+      "unit_cost_usd": 5.0,
+      "color": "#6b4226",
+      "shape": "cylinder",
+      "image": "assets/candy/c523.svg",
+      "source": "https://www.walmart.com/search?q=Candy%20tub%20brown%20canister",
+      "verification": "unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.2,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
     }
   ]
 }

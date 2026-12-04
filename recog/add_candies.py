@@ -22,6 +22,9 @@ M = {  # kind -> (mesh, roundness, flatness, rigidity)
     "cup": ("frustum", .7, .3, .4),
     "cone": ("cone", .6, .1, .7),
     "brick": ("box", .1, .4, .8),
+    "egg": ("ellipsoid", 1, .1, .6),
+    "tub": ("cylinder", .9, .2, .9),
+    "dome": ("dome", .9, .4, .7),
 }
 # (brand, flavor, format, type, kind, dims mm, unit cost $, colour)
 ROWS = []
@@ -89,6 +92,23 @@ ROWS += [
     ("Hershey's Kisses", "milk chocolate unwrapped", "single kiss", "pouch", "cone", [24, 24, 22], .05, "#4a2a1c"),
 ]
 
+# Iteration 5: big round pieces. The largest ball was 60 mm and the largest cylinder 48 mm, so a mug
+# body, teapot belly, fish body, mushroom cap or umbrella canopy became a grid of small copies (read as
+# "jetpack with four tanks", "toy tank"). Each comes in several colours.
+SOLID = [("red", "#d22a2e"), ("blue", "#2a62c8"), ("yellow", "#f2cf2a"), ("green", "#2f9e44"), ("white", "#f4f2ec"),
+         ("black", "#1e1c1c"), ("orange", "#f0862a"), ("purple", "#6a3a9a"), ("pink", "#ec8fb4"), ("brown", "#6b4226")]
+FOIL = [("red", "#c8202e"), ("blue", "#2a5cc0"), ("green", "#2a8a40"), ("gold", "#d4af37"), ("silver", "#c4c7cc"),
+        ("purple", "#6a3592"), ("pink", "#e8789e"), ("orange", "#ec7a22")]
+for fl, col in SOLID:
+    ROWS.append(("Jawbreaker", "3-inch " + fl, "single ball", "hard", "sphere", [76, 76, 76], 2.0, col))
+for fl, col in FOIL:
+    ROWS.append(("Hollow chocolate egg", fl + " foil large", "single egg", "pouch", "egg", [140, 100, 100], 4.0, col))
+    ROWS.append(("Hershey's Kisses", "giant " + fl + " foil", "single giant kiss", "pouch", "cone", [95, 90, 90], 3.0, col))
+for fl, col in SOLID:
+    ROWS.append(("Candy melts", "molded dome " + fl, "large dome", "bar", "dome", [140, 140, 65], 4.0, col))
+    ROWS.append(("Candy melts", "molded dome " + fl + " small", "small dome", "bar", "dome", [75, 75, 38], 1.5, col))
+    ROWS.append(("Candy tub", fl + " canister", "single tub", "box", "tub", [120, 100, 100], 5.0, col))
+
 
 def main():
     cat = json.load(open(CAT))
@@ -103,10 +123,10 @@ def main():
         mesh, rnd, flat, rig = M[kind]
         iid = f"c{n:03d}"
         item = dict(id=iid, brand=brand, flavor=flavor, format=fmt, type=typ, name=name, dimensions_mm=dims,
-                    unit_cost_usd=cost, color=color, shape="cylinder" if mesh in ("cylinder", "cone", "frustum", "ellipsoid") else "box",
+                    unit_cost_usd=cost, color=color, shape="cylinder" if mesh in ("cylinder", "cone", "frustum", "ellipsoid", "dome") else "box",
                     image=f"assets/candy/{iid}.svg", source="https://www.walmart.com/search?q=" + "%20".join(f"{brand} {flavor}".split()),
-                    verification="unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
-                    morphology=dict(kind="disc" if kind == "disc" else ("tube" if kind == "lace" else kind), mesh=mesh,
+                    verification="unverified modeled candidate (recog loop, building piece); variant/format may not exist",
+                    morphology=dict(kind={"lace": "tube", "egg": "sphere", "tub": "tube"}.get(kind, kind), mesh=mesh,
                                     roundness=rnd, flatness=flat, rigidity=rig), geometry_version=2)
         cat["items"].append(item)
         added.append(item)

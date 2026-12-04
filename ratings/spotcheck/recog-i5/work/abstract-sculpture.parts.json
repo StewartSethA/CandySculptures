@@ -1,0 +1,941 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9093749154996176,
+  "cost": 19.455000000000005,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -74.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -74.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -40.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -40.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     224
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     57.5,
+     19,
+     78
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -24,
+     -14.25,
+     91.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -24,
+     -14.25,
+     145.8
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     57.5,
+     19,
+     201.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     57.5,
+     29,
+     239.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     137.5,
+     0,
+     -9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0189467704194335,
+  "cost": 30.105000000000008,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     -47.5,
+     -12
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     -47.5,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     -47.5,
+     12
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     47.5,
+     -12
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     47.5,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     47.5,
+     12
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -45.5,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -45.5,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -28.5,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -28.5,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -11.5,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     53,
+     17,
+     84
+    ],
+    "p": [
+     -57.5,
+     -11.5,
+     144
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     -57.5,
+     -28.5,
+     224
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     57.5,
+     38,
+     78
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c415",
+    "name": "Fruit Roll-Ups green apple \u2014 unrolled sheet",
+    "d": [
+     2,
+     125,
+     125
+    ],
+    "p": [
+     -30,
+     -28.5,
+     118.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c415",
+    "name": "Fruit Roll-Ups green apple \u2014 unrolled sheet",
+    "d": [
+     2,
+     125,
+     125
+    ],
+    "p": [
+     -28,
+     -28.5,
+     118.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c415",
+    "name": "Fruit Roll-Ups green apple \u2014 unrolled sheet",
+    "d": [
+     2,
+     125,
+     125
+    ],
+    "p": [
+     -26,
+     -28.5,
+     118.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c415",
+    "name": "Fruit Roll-Ups green apple \u2014 unrolled sheet",
+    "d": [
+     2,
+     125,
+     125
+    ],
+    "p": [
+     -24,
+     -28.5,
+     118.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c415",
+    "name": "Fruit Roll-Ups green apple \u2014 unrolled sheet",
+    "d": [
+     2,
+     125,
+     125
+    ],
+    "p": [
+     -22,
+     -28.5,
+     118.8
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     57.5,
+     38,
+     225.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     57.5,
+     50,
+     278
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     142.5,
+     0,
+     -9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0251194041511913,
+  "cost": 13.640000000000004,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     -46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     -23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     -46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     -23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     46,
+     0
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -63.5,
+     -17.25,
+     57
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -63.5,
+     -17.25,
+     141
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -46.5,
+     -17.25,
+     57
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -46.5,
+     -17.25,
+     141
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -29.5,
+     -17.25,
+     57
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -29.5,
+     -17.25,
+     141
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     -46.5,
+     -17.25,
+     221
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     46.5,
+     23,
+     75
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -13,
+     -17.25,
+     88.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -13,
+     -17.25,
+     142.8
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     46.5,
+     23,
+     198.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     46.5,
+     33,
+     236.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     47,
+     51,
+     15
+    ],
+    "p": [
+     116.5,
+     0,
+     -7.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,686 @@
+[
+ {
+  "dropped": 1,
+  "err": 0.8692828680343315,
+  "cost": 13.005000000000006,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     141.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -142.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -127.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -172.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -167.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -25.5,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     25.5,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -12,
+     0,
+     -72.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     84,
+     55,
+     17.5
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     84,
+     -55,
+     17.5
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     12,
+     55,
+     -15
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.8864522783311976,
+  "cost": 19.514999999999993,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c474",
+    "name": "Jawbreaker 3-inch orange \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     188,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     43,
+     45
+    ],
+    "p": [
+     -183.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -227.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -224.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -221.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -218.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     -4,
+     91
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     4,
+     91
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -15,
+     0,
+     -91
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     105,
+     55,
+     21
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     105,
+     -55,
+     21
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     15,
+     55,
+     -18
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.8938853009179097,
+  "cost": 14.625000000000005,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c514",
+    "name": "Candy tub orange canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c474",
+    "name": "Jawbreaker 3-inch orange \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     158,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -142.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c045",
+    "name": "Twix caramel \u2014 fun size",
+    "d": [
+     15,
+     28,
+     57
+    ],
+    "p": [
+     -127.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -170,
+     -5,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -170,
+     5,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -25.5,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     25.5,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -12,
+     0,
+     -72.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     84,
+     55,
+     17.5
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     84,
+     -55,
+     17.5
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     12,
+     55,
+     -15
+    ]
+   }
+  ]
+ }
+]

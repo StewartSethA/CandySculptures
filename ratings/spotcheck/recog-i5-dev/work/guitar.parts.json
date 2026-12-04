@@ -1,0 +1,761 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9452966608480591,
+  "cost": 11.590000000000003,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     140,
+     65,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     140,
+     65,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     75,
+     0,
+     7
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     72.5,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     23,
+     30,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     256.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     23,
+     30,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     349.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     23,
+     30,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     442.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     526.5
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     50,
+     537.75
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -50,
+     537.75
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9978303750492002,
+  "cost": 8.335,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c512",
+    "name": "Candy melts molded dome orange \u2014 large dome",
+    "d": [
+     140,
+     65,
+     140
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     124.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     75,
+     0,
+     7
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     72.5,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -42
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     225.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     318.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     411.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     468
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     488
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     22,
+     53,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     508
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     39,
+     497
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -39,
+     497
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0064998748420753,
+  "cost": 6.074999999999998,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c214",
+    "name": "Haribo Watermelon \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     0,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c214",
+    "name": "Haribo Watermelon \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     0,
+     52.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     0,
+     10.5
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     82.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c038",
+    "name": "Snickers almond \u2014 standard",
+    "d": [
+     22,
+     30,
+     94
+    ],
+    "p": [
+     0,
+     0,
+     261
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c038",
+    "name": "Snickers almond \u2014 standard",
+    "d": [
+     22,
+     30,
+     94
+    ],
+    "p": [
+     0,
+     0,
+     355
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c038",
+    "name": "Snickers almond \u2014 standard",
+    "d": [
+     22,
+     30,
+     94
+    ],
+    "p": [
+     0,
+     0,
+     449
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     22,
+     54,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     505.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     22,
+     54,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     524.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     22,
+     54,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     543.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c039",
+    "name": "Snickers peanut butter \u2014 fun size",
+    "d": [
+     22,
+     54,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     562.5
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     39.5,
+     545.4
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -39.5,
+     545.4
+    ]
+   }
+  ]
+ }
+]

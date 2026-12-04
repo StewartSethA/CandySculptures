@@ -1,0 +1,296 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8966060512716526,
+  "cost": 11.765,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     144
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c483",
+    "name": "Hershey's Kisses giant green foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     224
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     35,
+     31,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     293.5
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     328
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8966060512716526,
+  "cost": 11.765,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     144
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c483",
+    "name": "Hershey's Kisses giant green foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     224
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     35,
+     31,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     293.5
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     328
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.959172729390457,
+  "cost": 9.265,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c483",
+    "name": "Hershey's Kisses giant green foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     159
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c504",
+    "name": "Candy melts molded dome green small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     225.5
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     31,
+     44,
+     35
+    ],
+    "p": [
+     0,
+     0,
+     262
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     292
+    ]
+   }
+  ]
+ }
+]
