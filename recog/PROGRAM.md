@@ -5,8 +5,8 @@ read this file, `recog/PROGRESS.md` (newest entry first), `AGENTS.md` and
 `coordination/jaden.md`, then do ONE focused improvement, measure it, log it, land it, exit.
 
 ## Goal (Jaden's, 2026-12-03)
-Generated candy sculptures should "actually look like something" to brief blind
-spot-checks by Sonnet ("Sol") agents. Pass bar: on renders the system makes for a
+Generated candy sculptures should "actually look like something" to brief blind spot-checks by Sol (OpenAI gpt-5.6-sol via
+opencode, on manticore). Pass bar: on renders the system makes for a
 name, a blind checker names the object unprompted (open answer) at least **50%**
 of the time, both on the 15 training families and on held-out names (below).
 Baseline 2026-12-03: 7% open, 13% forced choice (see `ratings/spotcheck/`).
@@ -25,16 +25,18 @@ Until render.py exists and works, building it IS the next improvement.
 ## Held-out validation (you never see it)
 Every few iterations the loop runs a validator you cannot read. It calls render.py
 on secret held-out names (different everyday objects, not the 15 families) and
-has Sol agents name the renders blind. You get only the aggregate score, appended
+has Sol name the renders blind. You get only the aggregate score, appended
 to `recog/VALIDATION.log`. **Do not try to find, guess-list, or special-case the
 held-out names**; do not read anything under `~/candy-heldout/`. Improve the
 general method. Overfitting to the 15 families shows up as a gap between your
 own spot-check and VALIDATION.log.
 
 ## Your own measurement
-`rating/spotcheck.py` (make / score) plus blind Sonnet subagents (Agent tool,
-model sonnet): give each checker only PNGs + families.txt, never key.json; open
-answer first, then pick. Use >= 30 renders. Record numbers in PROGRESS.md.
+`rating/spotcheck.py make EXPORT.json ratings/spotcheck/NAME --per-family 2`, then
+`bash recog/solcheck.sh ratings/spotcheck/NAME` (Sol via opencode, blind: it gets only
+PNGs + families list, answers open-then-pick, then the script scores). Use >= 30
+renders; Sol is the judge of record (Jaden). Do not use Claude subagents as checkers.
+Record numbers in PROGRESS.md.
 
 ## Levers you may pull (Jaden approved 2026-12-03)
 - Templates (`blueprints.js`), a per-part size factor relative to its parent,
