@@ -10315,6 +10315,2301 @@
         "rigidity": 0.1
       },
       "geometry_version": 2
+    },
+    {
+      "id": "c383",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "peppermint",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks peppermint — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f1e4e2",
+      "shape": "cylinder",
+      "image": "assets/candy/c383.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20peppermint",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c384",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "cherry",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks cherry — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#c8202f",
+      "shape": "cylinder",
+      "image": "assets/candy/c384.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20cherry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c385",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "lemon",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks lemon — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f2d33c",
+      "shape": "cylinder",
+      "image": "assets/candy/c385.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20lemon",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c386",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "lime",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks lime — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#55b83a",
+      "shape": "cylinder",
+      "image": "assets/candy/c386.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20lime",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c387",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "blue raspberry",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks blue raspberry — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#2f6ccf",
+      "shape": "cylinder",
+      "image": "assets/candy/c387.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20blue%20raspberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c388",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "grape",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks grape — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#6a3a9a",
+      "shape": "cylinder",
+      "image": "assets/candy/c388.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20grape",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c389",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "orange",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks orange — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f08a24",
+      "shape": "cylinder",
+      "image": "assets/candy/c389.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20orange",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c390",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "root beer",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks root beer — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#7a4a28",
+      "shape": "cylinder",
+      "image": "assets/candy/c390.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20root%20beer",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c391",
+      "brand": "Old-fashioned candy sticks",
+      "flavor": "licorice",
+      "format": "single stick",
+      "type": "hard",
+      "name": "Old-fashioned candy sticks licorice — single stick",
+      "dimensions_mm": [
+        127,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#1d1a1a",
+      "shape": "cylinder",
+      "image": "assets/candy/c391.svg",
+      "source": "https://www.walmart.com/search?q=Old-fashioned%20candy%20sticks%20licorice",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c392",
+      "brand": "Pocky",
+      "flavor": "chocolate",
+      "format": "single stick",
+      "type": "bar",
+      "name": "Pocky chocolate — single stick",
+      "dimensions_mm": [
+        135,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.08,
+      "color": "#4b2a1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c392.svg",
+      "source": "https://www.walmart.com/search?q=Pocky%20chocolate",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c393",
+      "brand": "Pocky",
+      "flavor": "strawberry",
+      "format": "single stick",
+      "type": "bar",
+      "name": "Pocky strawberry — single stick",
+      "dimensions_mm": [
+        135,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.08,
+      "color": "#e98fa8",
+      "shape": "cylinder",
+      "image": "assets/candy/c393.svg",
+      "source": "https://www.walmart.com/search?q=Pocky%20strawberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c394",
+      "brand": "Pocky",
+      "flavor": "matcha",
+      "format": "single stick",
+      "type": "bar",
+      "name": "Pocky matcha — single stick",
+      "dimensions_mm": [
+        135,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.08,
+      "color": "#8fb46b",
+      "shape": "cylinder",
+      "image": "assets/candy/c394.svg",
+      "source": "https://www.walmart.com/search?q=Pocky%20matcha",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c395",
+      "brand": "Pocky",
+      "flavor": "cookies and cream",
+      "format": "single stick",
+      "type": "bar",
+      "name": "Pocky cookies and cream — single stick",
+      "dimensions_mm": [
+        135,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.08,
+      "color": "#ece6d8",
+      "shape": "cylinder",
+      "image": "assets/candy/c395.svg",
+      "source": "https://www.walmart.com/search?q=Pocky%20cookies%20and%20cream",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c396",
+      "brand": "Sour Punch straws",
+      "flavor": "strawberry",
+      "format": "single straw",
+      "type": "roll",
+      "name": "Sour Punch straws strawberry — single straw",
+      "dimensions_mm": [
+        140,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#d8263a",
+      "shape": "cylinder",
+      "image": "assets/candy/c396.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20straws%20strawberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c397",
+      "brand": "Sour Punch straws",
+      "flavor": "blue raspberry",
+      "format": "single straw",
+      "type": "roll",
+      "name": "Sour Punch straws blue raspberry — single straw",
+      "dimensions_mm": [
+        140,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#2c79d6",
+      "shape": "cylinder",
+      "image": "assets/candy/c397.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20straws%20blue%20raspberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c398",
+      "brand": "Sour Punch straws",
+      "flavor": "green apple",
+      "format": "single straw",
+      "type": "roll",
+      "name": "Sour Punch straws green apple — single straw",
+      "dimensions_mm": [
+        140,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#6cc23c",
+      "shape": "cylinder",
+      "image": "assets/candy/c398.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20straws%20green%20apple",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c399",
+      "brand": "Sour Punch straws",
+      "flavor": "lemonade",
+      "format": "single straw",
+      "type": "roll",
+      "name": "Sour Punch straws lemonade — single straw",
+      "dimensions_mm": [
+        140,
+        10,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#f4d84a",
+      "shape": "cylinder",
+      "image": "assets/candy/c399.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20straws%20lemonade",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c400",
+      "brand": "Gustaf's licorice laces",
+      "flavor": "red",
+      "format": "single lace",
+      "type": "roll",
+      "name": "Gustaf's licorice laces red — single lace",
+      "dimensions_mm": [
+        240,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.06,
+      "color": "#c81e2c",
+      "shape": "cylinder",
+      "image": "assets/candy/c400.svg",
+      "source": "https://www.walmart.com/search?q=Gustaf's%20licorice%20laces%20red",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.95,
+        "flatness": 0.05,
+        "rigidity": 0.2
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c401",
+      "brand": "Gustaf's licorice laces",
+      "flavor": "black",
+      "format": "single lace",
+      "type": "roll",
+      "name": "Gustaf's licorice laces black — single lace",
+      "dimensions_mm": [
+        240,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.06,
+      "color": "#1b1717",
+      "shape": "cylinder",
+      "image": "assets/candy/c401.svg",
+      "source": "https://www.walmart.com/search?q=Gustaf's%20licorice%20laces%20black",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.95,
+        "flatness": 0.05,
+        "rigidity": 0.2
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c402",
+      "brand": "Gustaf's licorice laces",
+      "flavor": "blue",
+      "format": "single lace",
+      "type": "roll",
+      "name": "Gustaf's licorice laces blue — single lace",
+      "dimensions_mm": [
+        240,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.06,
+      "color": "#2a62c8",
+      "shape": "cylinder",
+      "image": "assets/candy/c402.svg",
+      "source": "https://www.walmart.com/search?q=Gustaf's%20licorice%20laces%20blue",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.95,
+        "flatness": 0.05,
+        "rigidity": 0.2
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c403",
+      "brand": "Gustaf's licorice laces",
+      "flavor": "green",
+      "format": "single lace",
+      "type": "roll",
+      "name": "Gustaf's licorice laces green — single lace",
+      "dimensions_mm": [
+        240,
+        5,
+        5
+      ],
+      "unit_cost_usd": 0.06,
+      "color": "#3fa83a",
+      "shape": "cylinder",
+      "image": "assets/candy/c403.svg",
+      "source": "https://www.walmart.com/search?q=Gustaf's%20licorice%20laces%20green",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.95,
+        "flatness": 0.05,
+        "rigidity": 0.2
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c404",
+      "brand": "Twizzlers",
+      "flavor": "strawberry twist",
+      "format": "single twist",
+      "type": "roll",
+      "name": "Twizzlers strawberry twist — single twist",
+      "dimensions_mm": [
+        175,
+        14,
+        14
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#c8202a",
+      "shape": "cylinder",
+      "image": "assets/candy/c404.svg",
+      "source": "https://www.walmart.com/search?q=Twizzlers%20strawberry%20twist",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c405",
+      "brand": "Twizzlers",
+      "flavor": "black licorice twist",
+      "format": "single twist",
+      "type": "roll",
+      "name": "Twizzlers black licorice twist — single twist",
+      "dimensions_mm": [
+        175,
+        14,
+        14
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#1e1a1a",
+      "shape": "cylinder",
+      "image": "assets/candy/c405.svg",
+      "source": "https://www.walmart.com/search?q=Twizzlers%20black%20licorice%20twist",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c406",
+      "brand": "Snyder's",
+      "flavor": "pretzel rod",
+      "format": "single rod",
+      "type": "bar",
+      "name": "Snyder's pretzel rod — single rod",
+      "dimensions_mm": [
+        200,
+        13,
+        13
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#b8763a",
+      "shape": "cylinder",
+      "image": "assets/candy/c406.svg",
+      "source": "https://www.walmart.com/search?q=Snyder's%20pretzel%20rod",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c407",
+      "brand": "Snyder's",
+      "flavor": "milk chocolate dipped pretzel rod",
+      "format": "single rod",
+      "type": "bar",
+      "name": "Snyder's milk chocolate dipped pretzel rod — single rod",
+      "dimensions_mm": [
+        200,
+        17,
+        17
+      ],
+      "unit_cost_usd": 0.55,
+      "color": "#5a3420",
+      "shape": "cylinder",
+      "image": "assets/candy/c407.svg",
+      "source": "https://www.walmart.com/search?q=Snyder's%20milk%20chocolate%20dipped%20pretzel%20rod",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c408",
+      "brand": "Snyder's",
+      "flavor": "white fudge dipped pretzel rod",
+      "format": "single rod",
+      "type": "bar",
+      "name": "Snyder's white fudge dipped pretzel rod — single rod",
+      "dimensions_mm": [
+        200,
+        17,
+        17
+      ],
+      "unit_cost_usd": 0.55,
+      "color": "#f1ece0",
+      "shape": "cylinder",
+      "image": "assets/candy/c408.svg",
+      "source": "https://www.walmart.com/search?q=Snyder's%20white%20fudge%20dipped%20pretzel%20rod",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c409",
+      "brand": "Pirouline",
+      "flavor": "vanilla wafer roll",
+      "format": "single roll",
+      "type": "roll",
+      "name": "Pirouline vanilla wafer roll — single roll",
+      "dimensions_mm": [
+        120,
+        13,
+        13
+      ],
+      "unit_cost_usd": 0.2,
+      "color": "#dcb676",
+      "shape": "cylinder",
+      "image": "assets/candy/c409.svg",
+      "source": "https://www.walmart.com/search?q=Pirouline%20vanilla%20wafer%20roll",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c410",
+      "brand": "Bob's",
+      "flavor": "candy cane",
+      "format": "single cane",
+      "type": "hard",
+      "name": "Bob's candy cane — single cane",
+      "dimensions_mm": [
+        150,
+        12,
+        12
+      ],
+      "unit_cost_usd": 0.2,
+      "color": "#e05a5a",
+      "shape": "cylinder",
+      "image": "assets/candy/c410.svg",
+      "source": "https://www.walmart.com/search?q=Bob's%20candy%20cane",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c411",
+      "brand": "Bob's",
+      "flavor": "mini candy cane",
+      "format": "single cane",
+      "type": "hard",
+      "name": "Bob's mini candy cane — single cane",
+      "dimensions_mm": [
+        62,
+        6,
+        6
+      ],
+      "unit_cost_usd": 0.06,
+      "color": "#e05a5a",
+      "shape": "cylinder",
+      "image": "assets/candy/c411.svg",
+      "source": "https://www.walmart.com/search?q=Bob's%20mini%20candy%20cane",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "tube",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.1,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c412",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "strawberry",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups strawberry — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#d0213a",
+      "shape": "box",
+      "image": "assets/candy/c412.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20strawberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c413",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "blue raspberry",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups blue raspberry — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#2b6fd1",
+      "shape": "box",
+      "image": "assets/candy/c413.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20blue%20raspberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c414",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "lemon",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups lemon — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#f2d23a",
+      "shape": "box",
+      "image": "assets/candy/c414.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20lemon",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c415",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "green apple",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups green apple — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#5cb83c",
+      "shape": "box",
+      "image": "assets/candy/c415.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20green%20apple",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c416",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "grape",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups grape — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#6a2f8a",
+      "shape": "box",
+      "image": "assets/candy/c416.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20grape",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c417",
+      "brand": "Fruit Roll-Ups",
+      "flavor": "tropical orange",
+      "format": "unrolled sheet",
+      "type": "bar",
+      "name": "Fruit Roll-Ups tropical orange — unrolled sheet",
+      "dimensions_mm": [
+        125,
+        125,
+        2
+      ],
+      "unit_cost_usd": 0.3,
+      "color": "#f2862a",
+      "shape": "box",
+      "image": "assets/candy/c417.svg",
+      "source": "https://www.walmart.com/search?q=Fruit%20Roll-Ups%20tropical%20orange",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c418",
+      "brand": "Stretch Island fruit leather",
+      "flavor": "apricot",
+      "format": "single strip",
+      "type": "bar",
+      "name": "Stretch Island fruit leather apricot — single strip",
+      "dimensions_mm": [
+        190,
+        75,
+        2
+      ],
+      "unit_cost_usd": 0.45,
+      "color": "#e0922f",
+      "shape": "box",
+      "image": "assets/candy/c418.svg",
+      "source": "https://www.walmart.com/search?q=Stretch%20Island%20fruit%20leather%20apricot",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c419",
+      "brand": "Stretch Island fruit leather",
+      "flavor": "grape",
+      "format": "single strip",
+      "type": "bar",
+      "name": "Stretch Island fruit leather grape — single strip",
+      "dimensions_mm": [
+        190,
+        75,
+        2
+      ],
+      "unit_cost_usd": 0.45,
+      "color": "#5c2a5a",
+      "shape": "box",
+      "image": "assets/candy/c419.svg",
+      "source": "https://www.walmart.com/search?q=Stretch%20Island%20fruit%20leather%20grape",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c420",
+      "brand": "Stretch Island fruit leather",
+      "flavor": "cherry",
+      "format": "single strip",
+      "type": "bar",
+      "name": "Stretch Island fruit leather cherry — single strip",
+      "dimensions_mm": [
+        190,
+        75,
+        2
+      ],
+      "unit_cost_usd": 0.45,
+      "color": "#8a1a2a",
+      "shape": "box",
+      "image": "assets/candy/c420.svg",
+      "source": "https://www.walmart.com/search?q=Stretch%20Island%20fruit%20leather%20cherry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c421",
+      "brand": "Sour Punch",
+      "flavor": "strawberry belt",
+      "format": "single belt",
+      "type": "bar",
+      "name": "Sour Punch strawberry belt — single belt",
+      "dimensions_mm": [
+        200,
+        25,
+        3
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#d42a3a",
+      "shape": "box",
+      "image": "assets/candy/c421.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20strawberry%20belt",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c422",
+      "brand": "Sour Punch",
+      "flavor": "blue raspberry belt",
+      "format": "single belt",
+      "type": "bar",
+      "name": "Sour Punch blue raspberry belt — single belt",
+      "dimensions_mm": [
+        200,
+        25,
+        3
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#2a72d8",
+      "shape": "box",
+      "image": "assets/candy/c422.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20blue%20raspberry%20belt",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c423",
+      "brand": "Sour Punch",
+      "flavor": "green apple belt",
+      "format": "single belt",
+      "type": "bar",
+      "name": "Sour Punch green apple belt — single belt",
+      "dimensions_mm": [
+        200,
+        25,
+        3
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#64c03a",
+      "shape": "box",
+      "image": "assets/candy/c423.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20green%20apple%20belt",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c424",
+      "brand": "Sour Punch",
+      "flavor": "rainbow belt",
+      "format": "single belt",
+      "type": "bar",
+      "name": "Sour Punch rainbow belt — single belt",
+      "dimensions_mm": [
+        200,
+        25,
+        3
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#e8548a",
+      "shape": "box",
+      "image": "assets/candy/c424.svg",
+      "source": "https://www.walmart.com/search?q=Sour%20Punch%20rainbow%20belt",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c425",
+      "brand": "Airheads",
+      "flavor": "cherry",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads cherry — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#d42a3a",
+      "shape": "box",
+      "image": "assets/candy/c425.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20cherry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c426",
+      "brand": "Airheads",
+      "flavor": "blue raspberry",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads blue raspberry — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#2a62c8",
+      "shape": "box",
+      "image": "assets/candy/c426.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20blue%20raspberry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c427",
+      "brand": "Airheads",
+      "flavor": "white mystery",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads white mystery — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f2efe8",
+      "shape": "box",
+      "image": "assets/candy/c427.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20white%20mystery",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c428",
+      "brand": "Airheads",
+      "flavor": "watermelon",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads watermelon — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#57b84a",
+      "shape": "box",
+      "image": "assets/candy/c428.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20watermelon",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c429",
+      "brand": "Airheads",
+      "flavor": "orange",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads orange — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f39a2c",
+      "shape": "box",
+      "image": "assets/candy/c429.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20orange",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c430",
+      "brand": "Airheads",
+      "flavor": "grape",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads grape — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#6b3f9e",
+      "shape": "box",
+      "image": "assets/candy/c430.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20grape",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c431",
+      "brand": "Airheads",
+      "flavor": "lemon",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads lemon — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#f3d63c",
+      "shape": "box",
+      "image": "assets/candy/c431.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20lemon",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c432",
+      "brand": "Airheads",
+      "flavor": "black",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Airheads black — unwrapped bar",
+      "dimensions_mm": [
+        114,
+        29,
+        5
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#222020",
+      "shape": "box",
+      "image": "assets/candy/c432.svg",
+      "source": "https://www.walmart.com/search?q=Airheads%20black",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c433",
+      "brand": "After Eight",
+      "flavor": "dark chocolate thin mint",
+      "format": "single thin",
+      "type": "bar",
+      "name": "After Eight dark chocolate thin mint — single thin",
+      "dimensions_mm": [
+        75,
+        75,
+        4
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#3a2218",
+      "shape": "box",
+      "image": "assets/candy/c433.svg",
+      "source": "https://www.walmart.com/search?q=After%20Eight%20dark%20chocolate%20thin%20mint",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c434",
+      "brand": "Lindt Classic Recipe",
+      "flavor": "white chocolate",
+      "format": "large bar",
+      "type": "bar",
+      "name": "Lindt Classic Recipe white chocolate — large bar",
+      "dimensions_mm": [
+        180,
+        80,
+        9
+      ],
+      "unit_cost_usd": 2.5,
+      "color": "#f1ead6",
+      "shape": "box",
+      "image": "assets/candy/c434.svg",
+      "source": "https://www.walmart.com/search?q=Lindt%20Classic%20Recipe%20white%20chocolate",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c435",
+      "brand": "Hershey's",
+      "flavor": "cookies 'n' creme giant bar",
+      "format": "unwrapped giant bar",
+      "type": "bar",
+      "name": "Hershey's cookies 'n' creme giant bar — unwrapped giant bar",
+      "dimensions_mm": [
+        230,
+        95,
+        12
+      ],
+      "unit_cost_usd": 3.5,
+      "color": "#e9e3d6",
+      "shape": "box",
+      "image": "assets/candy/c435.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20cookies%20'n'%20creme%20giant%20bar",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c436",
+      "brand": "Hershey's",
+      "flavor": "milk chocolate giant bar",
+      "format": "unwrapped giant bar",
+      "type": "bar",
+      "name": "Hershey's milk chocolate giant bar — unwrapped giant bar",
+      "dimensions_mm": [
+        230,
+        95,
+        12
+      ],
+      "unit_cost_usd": 3.5,
+      "color": "#5b3322",
+      "shape": "box",
+      "image": "assets/candy/c436.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20milk%20chocolate%20giant%20bar",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c437",
+      "brand": "Peppermint bark",
+      "flavor": "white chocolate peppermint",
+      "format": "slab",
+      "type": "bar",
+      "name": "Peppermint bark white chocolate peppermint — slab",
+      "dimensions_mm": [
+        150,
+        100,
+        6
+      ],
+      "unit_cost_usd": 2.0,
+      "color": "#f3eee6",
+      "shape": "box",
+      "image": "assets/candy/c437.svg",
+      "source": "https://www.walmart.com/search?q=Peppermint%20bark%20white%20chocolate%20peppermint",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c438",
+      "brand": "Honey Maid",
+      "flavor": "graham cracker",
+      "format": "full sheet",
+      "type": "bar",
+      "name": "Honey Maid graham cracker — full sheet",
+      "dimensions_mm": [
+        125,
+        62,
+        4
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#c9935a",
+      "shape": "box",
+      "image": "assets/candy/c438.svg",
+      "source": "https://www.walmart.com/search?q=Honey%20Maid%20graham%20cracker",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c439",
+      "brand": "Keebler",
+      "flavor": "chocolate graham cracker",
+      "format": "full sheet",
+      "type": "bar",
+      "name": "Keebler chocolate graham cracker — full sheet",
+      "dimensions_mm": [
+        125,
+        62,
+        4
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#5a3826",
+      "shape": "box",
+      "image": "assets/candy/c439.svg",
+      "source": "https://www.walmart.com/search?q=Keebler%20chocolate%20graham%20cracker",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "slab",
+        "mesh": "box",
+        "roundness": 0.05,
+        "flatness": 0.95,
+        "rigidity": 0.5
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c440",
+      "brand": "Rice Krispies Treats",
+      "flavor": "original",
+      "format": "unwrapped bar",
+      "type": "bar",
+      "name": "Rice Krispies Treats original — unwrapped bar",
+      "dimensions_mm": [
+        95,
+        55,
+        20
+      ],
+      "unit_cost_usd": 0.4,
+      "color": "#e8cf98",
+      "shape": "box",
+      "image": "assets/candy/c440.svg",
+      "source": "https://www.walmart.com/search?q=Rice%20Krispies%20Treats%20original",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "brick",
+        "mesh": "box",
+        "roundness": 0.1,
+        "flatness": 0.4,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c441",
+      "brand": "Haribo",
+      "flavor": "black licorice wheel",
+      "format": "single wheel",
+      "type": "roll",
+      "name": "Haribo black licorice wheel — single wheel",
+      "dimensions_mm": [
+        45,
+        45,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#1c1818",
+      "shape": "cylinder",
+      "image": "assets/candy/c441.svg",
+      "source": "https://www.walmart.com/search?q=Haribo%20black%20licorice%20wheel",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c442",
+      "brand": "Haribo",
+      "flavor": "red licorice wheel",
+      "format": "single wheel",
+      "type": "roll",
+      "name": "Haribo red licorice wheel — single wheel",
+      "dimensions_mm": [
+        45,
+        45,
+        10
+      ],
+      "unit_cost_usd": 0.12,
+      "color": "#c4202e",
+      "shape": "cylinder",
+      "image": "assets/candy/c442.svg",
+      "source": "https://www.walmart.com/search?q=Haribo%20red%20licorice%20wheel",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c443",
+      "brand": "Oreo",
+      "flavor": "original cookie",
+      "format": "single cookie",
+      "type": "bar",
+      "name": "Oreo original cookie — single cookie",
+      "dimensions_mm": [
+        45,
+        45,
+        10
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#2a201c",
+      "shape": "cylinder",
+      "image": "assets/candy/c443.svg",
+      "source": "https://www.walmart.com/search?q=Oreo%20original%20cookie",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c444",
+      "brand": "Oreo",
+      "flavor": "mini cookie",
+      "format": "single cookie",
+      "type": "bar",
+      "name": "Oreo mini cookie — single cookie",
+      "dimensions_mm": [
+        30,
+        30,
+        8
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#2a201c",
+      "shape": "cylinder",
+      "image": "assets/candy/c444.svg",
+      "source": "https://www.walmart.com/search?q=Oreo%20mini%20cookie",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c445",
+      "brand": "Golden Oreo",
+      "flavor": "golden cookie",
+      "format": "single cookie",
+      "type": "bar",
+      "name": "Golden Oreo golden cookie — single cookie",
+      "dimensions_mm": [
+        45,
+        45,
+        10
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#d8b26a",
+      "shape": "cylinder",
+      "image": "assets/candy/c445.svg",
+      "source": "https://www.walmart.com/search?q=Golden%20Oreo%20golden%20cookie",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c446",
+      "brand": "Chocolate coins",
+      "flavor": "gold foil large",
+      "format": "single coin",
+      "type": "bar",
+      "name": "Chocolate coins gold foil large — single coin",
+      "dimensions_mm": [
+        38,
+        38,
+        4
+      ],
+      "unit_cost_usd": 0.2,
+      "color": "#d4af37",
+      "shape": "cylinder",
+      "image": "assets/candy/c446.svg",
+      "source": "https://www.walmart.com/search?q=Chocolate%20coins%20gold%20foil%20large",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c447",
+      "brand": "Chocolate coins",
+      "flavor": "silver foil",
+      "format": "single coin",
+      "type": "bar",
+      "name": "Chocolate coins silver foil — single coin",
+      "dimensions_mm": [
+        30,
+        30,
+        3
+      ],
+      "unit_cost_usd": 0.15,
+      "color": "#c4c7cc",
+      "shape": "cylinder",
+      "image": "assets/candy/c447.svg",
+      "source": "https://www.walmart.com/search?q=Chocolate%20coins%20silver%20foil",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c448",
+      "brand": "Necco",
+      "flavor": "lemon wafer",
+      "format": "single wafer",
+      "type": "hard",
+      "name": "Necco lemon wafer — single wafer",
+      "dimensions_mm": [
+        30,
+        30,
+        3
+      ],
+      "unit_cost_usd": 0.03,
+      "color": "#f1e08a",
+      "shape": "cylinder",
+      "image": "assets/candy/c448.svg",
+      "source": "https://www.walmart.com/search?q=Necco%20lemon%20wafer",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c449",
+      "brand": "Necco",
+      "flavor": "lime wafer",
+      "format": "single wafer",
+      "type": "hard",
+      "name": "Necco lime wafer — single wafer",
+      "dimensions_mm": [
+        30,
+        30,
+        3
+      ],
+      "unit_cost_usd": 0.03,
+      "color": "#a8d48a",
+      "shape": "cylinder",
+      "image": "assets/candy/c449.svg",
+      "source": "https://www.walmart.com/search?q=Necco%20lime%20wafer",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c450",
+      "brand": "Necco",
+      "flavor": "wintergreen wafer",
+      "format": "single wafer",
+      "type": "hard",
+      "name": "Necco wintergreen wafer — single wafer",
+      "dimensions_mm": [
+        30,
+        30,
+        3
+      ],
+      "unit_cost_usd": 0.03,
+      "color": "#f1c6d0",
+      "shape": "cylinder",
+      "image": "assets/candy/c450.svg",
+      "source": "https://www.walmart.com/search?q=Necco%20wintergreen%20wafer",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c451",
+      "brand": "Jet-Puffed",
+      "flavor": "marshmallow",
+      "format": "single regular",
+      "type": "pouch",
+      "name": "Jet-Puffed marshmallow — single regular",
+      "dimensions_mm": [
+        32,
+        32,
+        28
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#f6f3ee",
+      "shape": "cylinder",
+      "image": "assets/candy/c451.svg",
+      "source": "https://www.walmart.com/search?q=Jet-Puffed%20marshmallow",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c452",
+      "brand": "Jet-Puffed",
+      "flavor": "campfire jumbo marshmallow",
+      "format": "single jumbo",
+      "type": "pouch",
+      "name": "Jet-Puffed campfire jumbo marshmallow — single jumbo",
+      "dimensions_mm": [
+        48,
+        48,
+        40
+      ],
+      "unit_cost_usd": 0.1,
+      "color": "#f6f3ee",
+      "shape": "cylinder",
+      "image": "assets/candy/c452.svg",
+      "source": "https://www.walmart.com/search?q=Jet-Puffed%20campfire%20jumbo%20marshmallow",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "disc",
+        "mesh": "cylinder",
+        "roundness": 0.9,
+        "flatness": 0.7,
+        "rigidity": 0.8
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c453",
+      "brand": "Jawbreaker",
+      "flavor": "giant",
+      "format": "single ball",
+      "type": "hard",
+      "name": "Jawbreaker giant — single ball",
+      "dimensions_mm": [
+        60,
+        60,
+        60
+      ],
+      "unit_cost_usd": 1.0,
+      "color": "#e64a8a",
+      "shape": "cylinder",
+      "image": "assets/candy/c453.svg",
+      "source": "https://www.walmart.com/search?q=Jawbreaker%20giant",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c454",
+      "brand": "Gumballs",
+      "flavor": "red",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs red — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#d42a2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c454.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20red",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c455",
+      "brand": "Gumballs",
+      "flavor": "blue",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs blue — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#2a6ad4",
+      "shape": "cylinder",
+      "image": "assets/candy/c455.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20blue",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c456",
+      "brand": "Gumballs",
+      "flavor": "yellow",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs yellow — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#f2cf2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c456.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20yellow",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c457",
+      "brand": "Gumballs",
+      "flavor": "green",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs green — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#3fae4a",
+      "shape": "cylinder",
+      "image": "assets/candy/c457.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20green",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c458",
+      "brand": "Gumballs",
+      "flavor": "white",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs white — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#f4f2ec",
+      "shape": "cylinder",
+      "image": "assets/candy/c458.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20white",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c459",
+      "brand": "Gumballs",
+      "flavor": "black",
+      "format": "single gumball",
+      "type": "hard",
+      "name": "Gumballs black — single gumball",
+      "dimensions_mm": [
+        25,
+        25,
+        25
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#1e1c1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c459.svg",
+      "source": "https://www.walmart.com/search?q=Gumballs%20black",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "sphere",
+        "mesh": "ellipsoid",
+        "roundness": 1,
+        "flatness": 0.03,
+        "rigidity": 0.9
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c460",
+      "brand": "Brach's gumdrops",
+      "flavor": "cherry",
+      "format": "single drop",
+      "type": "pouch",
+      "name": "Brach's gumdrops cherry — single drop",
+      "dimensions_mm": [
+        22,
+        22,
+        20
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#d02a34",
+      "shape": "cylinder",
+      "image": "assets/candy/c460.svg",
+      "source": "https://www.walmart.com/search?q=Brach's%20gumdrops%20cherry",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c461",
+      "brand": "Brach's gumdrops",
+      "flavor": "lime",
+      "format": "single drop",
+      "type": "pouch",
+      "name": "Brach's gumdrops lime — single drop",
+      "dimensions_mm": [
+        22,
+        22,
+        20
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#4fb440",
+      "shape": "cylinder",
+      "image": "assets/candy/c461.svg",
+      "source": "https://www.walmart.com/search?q=Brach's%20gumdrops%20lime",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c462",
+      "brand": "Brach's gumdrops",
+      "flavor": "lemon",
+      "format": "single drop",
+      "type": "pouch",
+      "name": "Brach's gumdrops lemon — single drop",
+      "dimensions_mm": [
+        22,
+        22,
+        20
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#f0d03a",
+      "shape": "cylinder",
+      "image": "assets/candy/c462.svg",
+      "source": "https://www.walmart.com/search?q=Brach's%20gumdrops%20lemon",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c463",
+      "brand": "Brach's gumdrops",
+      "flavor": "orange",
+      "format": "single drop",
+      "type": "pouch",
+      "name": "Brach's gumdrops orange — single drop",
+      "dimensions_mm": [
+        22,
+        22,
+        20
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#f08a2a",
+      "shape": "cylinder",
+      "image": "assets/candy/c463.svg",
+      "source": "https://www.walmart.com/search?q=Brach's%20gumdrops%20orange",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c464",
+      "brand": "Brach's gumdrops",
+      "flavor": "grape",
+      "format": "single drop",
+      "type": "pouch",
+      "name": "Brach's gumdrops grape — single drop",
+      "dimensions_mm": [
+        22,
+        22,
+        20
+      ],
+      "unit_cost_usd": 0.04,
+      "color": "#6a3592",
+      "shape": "cylinder",
+      "image": "assets/candy/c464.svg",
+      "source": "https://www.walmart.com/search?q=Brach's%20gumdrops%20grape",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c465",
+      "brand": "Joy",
+      "flavor": "sugar cone",
+      "format": "single cone",
+      "type": "box",
+      "name": "Joy sugar cone — single cone",
+      "dimensions_mm": [
+        120,
+        50,
+        50
+      ],
+      "unit_cost_usd": 0.25,
+      "color": "#c8873e",
+      "shape": "cylinder",
+      "image": "assets/candy/c465.svg",
+      "source": "https://www.walmart.com/search?q=Joy%20sugar%20cone",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c466",
+      "brand": "Joy",
+      "flavor": "cake cup cone",
+      "format": "single cone",
+      "type": "box",
+      "name": "Joy cake cup cone — single cone",
+      "dimensions_mm": [
+        70,
+        50,
+        50
+      ],
+      "unit_cost_usd": 0.2,
+      "color": "#e8c98a",
+      "shape": "cylinder",
+      "image": "assets/candy/c466.svg",
+      "source": "https://www.walmart.com/search?q=Joy%20cake%20cup%20cone",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cup",
+        "mesh": "frustum",
+        "roundness": 0.7,
+        "flatness": 0.3,
+        "rigidity": 0.4
+      },
+      "geometry_version": 2
+    },
+    {
+      "id": "c467",
+      "brand": "Hershey's Kisses",
+      "flavor": "milk chocolate unwrapped",
+      "format": "single kiss",
+      "type": "pouch",
+      "name": "Hershey's Kisses milk chocolate unwrapped — single kiss",
+      "dimensions_mm": [
+        24,
+        24,
+        22
+      ],
+      "unit_cost_usd": 0.05,
+      "color": "#4a2a1c",
+      "shape": "cylinder",
+      "image": "assets/candy/c467.svg",
+      "source": "https://www.walmart.com/search?q=Hershey's%20Kisses%20milk%20chocolate%20unwrapped",
+      "verification": "unverified modeled candidate (recog loop iteration 2, unwrapped piece); variant/format may not exist",
+      "morphology": {
+        "kind": "cone",
+        "mesh": "cone",
+        "roundness": 0.6,
+        "flatness": 0.1,
+        "rigidity": 0.7
+      },
+      "geometry_version": 2
     }
   ]
 }

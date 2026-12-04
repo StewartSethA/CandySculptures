@@ -42,6 +42,12 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 - `browser-engine.js`: one last line, `window.candyLab={render,...}` only when the URL has `?recog`,
   marked `COORD(jaden)`. Read-only handle so `recog/render.py` can draw with the lab's renderer and
   catalog in headless Chromium. Default lab unchanged (2026-12-03).
+- `assets/candy/catalog.json`: APPENDED 85 unwrapped building pieces c383-c467 (candy sticks, Pocky,
+  licorice laces, pretzel rods, unrolled fruit leather and Airheads sheets, sour belts, licorice wheels,
+  Oreos, chocolate coins, marshmallows, gumballs, gumdrops, cones) with their own flavour colours, plus
+  `assets/candy/c383.svg`..`c467.svg`. Existing items untouched. Made by `recog/add_candies.py`. Default
+  behaviour change: the lab's evolution pool now includes them too (all use existing morphology kinds)
+  (2026-12-03, recog iteration 2).
 - `browser.html`, `index.html`: one `<script src="ads.js">` line at the end of each (2026-12-03).
 - `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.
