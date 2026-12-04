@@ -1,0 +1,896 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0185940709633847,
+  "cost": 4.870000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c317",
+    "name": "PayDay peanut caramel \u2014 snack size",
+    "d": [
+     56,
+     20,
+     20
+    ],
+    "p": [
+     -85,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c317",
+    "name": "PayDay peanut caramel \u2014 snack size",
+    "d": [
+     56,
+     20,
+     20
+    ],
+    "p": [
+     -85,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c288",
+    "name": "Laffy Taffy sour apple \u2014 standard",
+    "d": [
+     8,
+     28,
+     95
+    ],
+    "p": [
+     -117,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c284",
+    "name": "Laffy Taffy strawberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c284",
+    "name": "Laffy Taffy strawberry \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     96.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     -2,
+     -73.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     2,
+     -73.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     31.35,
+     -31,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     28,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -28,
+     -16.349999999999994
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.114967937508281,
+  "cost": 5.065,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     -15
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     57,
+     28,
+     15
+    ],
+    "p": [
+     -85.5,
+     0,
+     15
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -119,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c286",
+    "name": "Laffy Taffy grape \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     96.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c291",
+    "name": "Laffy Taffy blue raspberry \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     -11.399999999999999,
+     0,
+     -84.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c291",
+    "name": "Laffy Taffy blue raspberry \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     -11.399999999999999,
+     0,
+     -64.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     31.35,
+     27.5,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     31.35,
+     -27.5,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     28,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -28,
+     -16.349999999999994
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1236110376501496,
+  "cost": 4.800000000000002,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c032",
+    "name": "Reese's Big Cup pretzels \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c317",
+    "name": "PayDay peanut caramel \u2014 snack size",
+    "d": [
+     56,
+     20,
+     20
+    ],
+    "p": [
+     -85,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c317",
+    "name": "PayDay peanut caramel \u2014 snack size",
+    "d": [
+     56,
+     20,
+     20
+    ],
+    "p": [
+     -85,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -118,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     95,
+     8,
+     28
+    ],
+    "p": [
+     -5.700000000000003,
+     0,
+     96.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     -2,
+     -73.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -11.399999999999999,
+     2,
+     -73.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     31.35,
+     30,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     31.35,
+     -30,
+     16.349999999999998
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     28,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -32,
+     -16.349999999999994
+    ]
+   },
+   {
+    "what": "right side fin",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     -5.699999999999999,
+     -28,
+     -16.349999999999994
+    ]
+   }
+  ]
+ }
+]

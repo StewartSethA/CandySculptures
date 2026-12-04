@@ -1,0 +1,701 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7965119459008149,
+  "cost": 4.989999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     -49.3,
+     58,
+     101
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     -49.3,
+     -58,
+     101
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     -12,
+     136
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     30,
+     136
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -49.3,
+     58,
+     194.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7965119459008149,
+  "cost": 4.989999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     -49.3,
+     58,
+     101
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     -49.3,
+     -58,
+     101
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c011",
+    "name": "Hershey's Symphony almond toffee \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     -12,
+     136
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c011",
+    "name": "Hershey's Symphony almond toffee \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     30,
+     136
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c161",
+    "name": "Tootsie Roll lime \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -49.3,
+     58,
+     194.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8243099633089788,
+  "cost": 5.029999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c406",
+    "name": "Snyder's pretzel rod \u2014 single rod",
+    "d": [
+     13,
+     13,
+     200
+    ],
+    "p": [
+     -49.3,
+     58,
+     113.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c406",
+    "name": "Snyder's pretzel rod \u2014 single rod",
+    "d": [
+     13,
+     13,
+     200
+    ],
+    "p": [
+     -49.3,
+     -58,
+     113.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     -11.5,
+     153.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     30.5,
+     153.5
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -49.3,
+     58,
+     219.5
+    ]
+   }
+  ]
+ }
+]

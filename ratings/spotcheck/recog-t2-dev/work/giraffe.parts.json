@@ -1,0 +1,881 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0668379870145843,
+  "cost": 4.835,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c211",
+    "name": "Haribo Peaches \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c211",
+    "name": "Haribo Peaches \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c211",
+    "name": "Haribo Peaches \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c211",
+    "name": "Haribo Peaches \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c211",
+    "name": "Haribo Peaches \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c319",
+    "name": "PayDay chocolatey \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     36.75,
+     0,
+     66.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c319",
+    "name": "PayDay chocolatey \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     36.75,
+     0,
+     122.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     40.75,
+     0,
+     166
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     68.75,
+     0,
+     162.9
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.65,
+     7.75,
+     199.5
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.65,
+     -7.75,
+     199.5
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     29.9,
+     17,
+     170.65
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     29.9,
+     20,
+     170.65
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     29.9,
+     -20,
+     170.65
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     29.9,
+     -17,
+     170.65
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -57.5,
+     0,
+     19.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.084510068259693,
+  "cost": 5.195000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c369",
+    "name": "Kinder Bueno \u2014 standard pack",
+    "d": [
+     20,
+     38,
+     105
+    ],
+    "p": [
+     36.75,
+     0,
+     91
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c377",
+    "name": "Lindt Lindor dark \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     40.75,
+     0,
+     158
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c112",
+    "name": "Starburst all pink \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     66.25,
+     -6,
+     155.1
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c112",
+    "name": "Starburst all pink \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     66.25,
+     6,
+     155.1
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.85,
+     7.25,
+     190.5
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c155",
+    "name": "Tootsie Roll cherry \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.85,
+     -7.25,
+     190.5
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     30.6,
+     20.5,
+     162.35
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     30.6,
+     -20.5,
+     162.35
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -57.5,
+     0,
+     19.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0998239836875519,
+  "cost": 5.280000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     -21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     21,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c209",
+    "name": "Haribo Starmix \u2014 mini pouch",
+    "d": [
+     21,
+     85,
+     77
+    ],
+    "p": [
+     42,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c319",
+    "name": "PayDay chocolatey \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     36.75,
+     0,
+     66.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c319",
+    "name": "PayDay chocolatey \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     36.75,
+     0,
+     122.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c380",
+    "name": "Lindt Lindor caramel \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     40.75,
+     0,
+     165
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     66.25,
+     -6,
+     162.1
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c114",
+    "name": "Starburst tropical \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     66.25,
+     6,
+     162.1
+    ]
+   },
+   {
+    "what": "left horn",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.85,
+     7.25,
+     197.5
+    ]
+   },
+   {
+    "what": "right horn",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     37.85,
+     -7.25,
+     197.5
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c112",
+    "name": "Starburst all pink \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     30.6,
+     20.5,
+     169.35
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c112",
+    "name": "Starburst all pink \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     30.6,
+     -20.5,
+     169.35
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     29.749999999999996,
+     -98.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     -39.375,
+     -29.75,
+     -98.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -57.5,
+     0,
+     19.25
+    ]
+   }
+  ]
+ }
+]

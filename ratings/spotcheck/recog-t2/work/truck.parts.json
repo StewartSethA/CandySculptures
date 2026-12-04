@@ -1,0 +1,716 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6556699092464829,
+  "cost": 4.435,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -4.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     4.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     -29,
+     0,
+     17.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     -29,
+     0,
+     34.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     -29,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     -19,
+     22
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     19,
+     22
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     68,
+     0,
+     27.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     71,
+     0,
+     27.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     47.125,
+     33,
+     -9
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     47.125,
+     -33,
+     -9
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -39.875,
+     33,
+     -9
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -39.875,
+     -33,
+     -9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6592901859834862,
+  "cost": 4.194999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -4.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     4.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -29,
+     -24,
+     40
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -29,
+     -12,
+     40
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -29,
+     0,
+     40
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -29,
+     12,
+     40
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c018",
+    "name": "Kit Kat white creme \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -29,
+     24,
+     40
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     -19,
+     22
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     43.5,
+     19,
+     22
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     68,
+     0,
+     27.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     71,
+     0,
+     27.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     47.125,
+     33,
+     -9
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     47.125,
+     -33,
+     -9
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -39.875,
+     33,
+     -9
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -39.875,
+     -33,
+     -9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6601408700474497,
+  "cost": 4.895,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     -40.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     81,
+     54,
+     16
+    ],
+    "p": [
+     40.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -32.400000000000006,
+     -24,
+     39
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -32.400000000000006,
+     -12,
+     39
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -32.400000000000006,
+     0,
+     39
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -32.400000000000006,
+     12,
+     39
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -32.400000000000006,
+     24,
+     39
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     48.6,
+     -19,
+     21
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     48.6,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     48.6,
+     19,
+     21
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     73.1,
+     0,
+     26.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     76.1,
+     0,
+     26.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     52.65,
+     31,
+     -8
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     52.65,
+     -31,
+     -8
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -44.550000000000004,
+     31,
+     -8
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -44.550000000000004,
+     -31,
+     -8
+    ]
+   }
+  ]
+ }
+]

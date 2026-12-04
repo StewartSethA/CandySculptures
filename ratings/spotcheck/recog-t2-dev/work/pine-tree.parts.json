@@ -1,0 +1,296 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.7294997089764907,
+  "cost": 5.085,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c509",
+    "name": "Candy melts molded dome black \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "lower-middle tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     136.5
+    ]
+   },
+   {
+    "what": "upper-middle tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     186.5
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     0,
+     0,
+     223
+    ]
+   },
+   {
+    "what": "top spire",
+    "item": "c461",
+    "name": "Brach's gumdrops lime \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     244.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.8361935221229568,
+  "cost": 5.124999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "lower-middle tier",
+    "item": "c223",
+    "name": "Sour Patch Kids extreme \u2014 small pouch",
+    "d": [
+     77,
+     61,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     121.5
+    ]
+   },
+   {
+    "what": "upper-middle tier",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     151.5
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     185.5
+    ]
+   },
+   {
+    "what": "top spire",
+    "item": "c461",
+    "name": "Brach's gumdrops lime \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     209.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.837814224505852,
+  "cost": 5.114999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c503",
+    "name": "Candy melts molded dome green \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "lower-middle tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     136.5
+    ]
+   },
+   {
+    "what": "upper-middle tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     221.5
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     301.5
+    ]
+   },
+   {
+    "what": "top spire",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     24,
+     22,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     333.5
+    ]
+   }
+  ]
+ }
+]

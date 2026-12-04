@@ -44,27 +44,57 @@ def serve(root):
     return httpd
 
 
-BUILD = """([plan, n, keep, budget]) => templateEngine.build(plan, n, keep, budget, plan.name)
-    .map(r => ({image: templateEngine.montage(r.parts), dropped: r.failed, err: r.err, cost: r.cost, scale: r.scale,
-      parts: r.parts.map(p => ({what: p.what, item: p.item.id, name: p.item.name, d: p.d, p: p.p}))}))"""
+# T2: this drives the lab's OWN generate step (the Generate button on browser.html, in the
+# unjudged preview mode), which builds from assets/templates/ through template-engine.js.
+RUN = """async ([name, n, seed]) => {
+  const $ = id => document.getElementById(id);
+  $("prompt").value = name; $("judge").value = "preview"; $("population").value = n; $("survivors").value = 3;
+  $("iterations").value = 1; $("seed").value = seed;
+  $("start").click();
+  await new Promise(ok => { const t = setInterval(() => { if (!$("start").disabled) { clearInterval(t); ok(); } }, 100); });
+  const L = window.candyLab, out = L.results.filter(r => r.family === name && r.template);
+  out.sort((a, b) => a.failed - b.failed || a.err - b.err);
+  return out.slice(0, 3).map(r => ({image: templateEngine.montage(r.parts), dropped: r.failed, err: r.err, cost: r.cost, scale: r.scale,
+    parts: r.parts.map(p => ({what: p.what, item: p.item.id, name: p.item.name, d: p.d, p: p.p}))}));
+}"""
 
 
 class Lab:
-    """The browser lab, headless, with template-engine.js loaded. build(plan) -> ranked renders."""
+    """The browser lab, headless. build(name) runs its Generate button for family NAME -> best renders."""
 
-    def __init__(self, variants=24, keep=3, budget=30.0):
+    def __init__(self, variants=24, keep=3, budget=30.0, templates=None):
         from playwright.sync_api import sync_playwright
-        self.args = [variants, keep, budget]
+        self.n = variants
         self.httpd = serve(REPO)
         self.pw = sync_playwright().start()
         self.browser = self.pw.chromium.launch()
         self.page = self.browser.new_page()
-        self.page.goto(f"http://127.0.0.1:{self.httpd.server_port}/browser.html?recog")
+        self.errors = []
+        self.page.on("pageerror", lambda e: self.errors.append(str(e)))
+        if templates and os.path.abspath(templates) != TEMPLATES:  # held-out validator: serve its own templates
+            import shutil, tempfile
+            self.tmp = tempfile.mkdtemp()
+            for f in os.listdir(REPO):
+                if f not in ("renders", ".git", "ratings", "recog") and not f.startswith("."):
+                    src = os.path.join(REPO, f)
+                    os.symlink(src, os.path.join(self.tmp, f))
+            os.remove(os.path.join(self.tmp, "assets"))
+            os.makedirs(os.path.join(self.tmp, "assets"))
+            for f in os.listdir(os.path.join(REPO, "assets")):
+                if f != "templates":
+                    os.symlink(os.path.join(REPO, "assets", f), os.path.join(self.tmp, "assets", f))
+            os.makedirs(os.path.join(self.tmp, "assets", "templates"))
+            for f in os.listdir(templates):
+                shutil.copy(os.path.join(templates, f), os.path.join(self.tmp, "assets", "templates", f))
+            idx = [{"slug": f[:-5], "file": f} for f in sorted(os.listdir(templates)) if f.endswith(".json") and f != "index.json"]
+            json.dump({"templates": idx}, open(os.path.join(self.tmp, "assets", "templates", "index.json"), "w"))
+            self.httpd.shutdown()
+            self.httpd = serve(self.tmp)
+        self.page.goto(f"http://127.0.0.1:{self.httpd.server_port}/browser.html")
         self.page.wait_for_function("window.candyLab && window.candyLab.inventory.length > 0", timeout=60000)
-        self.page.add_script_tag(path=os.path.join(REPO, "template-engine.js"))
 
-    def build(self, plan):
-        return self.page.evaluate(BUILD, [plan] + self.args)
+    def build(self, name):
+        return self.page.evaluate(RUN, [name, self.n, 1])
 
     def close(self):
         try:
@@ -88,7 +118,7 @@ def main():
     ap.add_argument("outdir")
     ap.add_argument("names", nargs="+")
     ap.add_argument("--templates", default=TEMPLATES)
-    ap.add_argument("--variants", type=int, default=24)
+    ap.add_argument("--variants", type=int, default=48)
     ap.add_argument("--keep", type=int, default=3)
     ap.add_argument("--work")
     ap.add_argument("--budget", type=float, default=30.0)
@@ -101,10 +131,10 @@ def main():
     os.makedirs(a.outdir, exist_ok=True)
     if a.work:
         os.makedirs(a.work, exist_ok=True)
-    lab = Lab(a.variants, a.keep, a.budget)
+    lab = Lab(a.variants, a.keep, a.budget, a.templates)
     try:
         for name in a.names:
-            write_renders(a.outdir, name, lab.build(json.load(open(paths[name]))), a.work)
+            write_renders(a.outdir, name, lab.build(json.load(open(paths[name]))["name"]), a.work)
     finally:
         lab.close()
 

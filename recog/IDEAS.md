@@ -61,7 +61,7 @@ Reorder only with a reason.
   rendering, scoring, Export and `human-link.js` work on them unchanged. `recog/assemble.js`
   becomes a thin wrapper or goes away. Test: a headless script loads `browser.html`,
   builds every template through the module, and the PNGs equal T0's.
-- [ ] **T2 the lab generates from templates** (may take 2 iterations). When the chosen
+- [x] **T2 the lab generates from templates** (iteration 3 kept: lab `generate()` builds from templates, render.py drives the Generate button; Sol 80% families / 67% dev open, 44/60 vs T0 48/60, noise; `?notemplates` restores the old path) (may take 2 iterations). When the chosen
   family has a template, the lab's normal generate step builds candidates with the
   template engine instead of the `grammars` tuples; the family picker lists every
   template; families without one behave exactly as before. One `COORD(jaden)` line per

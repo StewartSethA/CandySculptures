@@ -1,0 +1,956 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8791679782011963,
+  "cost": 5.424999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     180,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c195",
+    "name": "Nerds Big Chewy \u2014 small box",
+    "d": [
+     47,
+     51,
+     15
+    ],
+    "p": [
+     78,
+     0,
+     31.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -102,
+     0,
+     46.5
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -102,
+     0,
+     91.5
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     49.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     -49.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     5.5,
+     135.6,
+     -36.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     33.5,
+     135.6,
+     -36.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     5.5,
+     -98.4,
+     -36.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     33.5,
+     -98.4,
+     -36.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9290543281729399,
+  "cost": 3.6050000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -80,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     80,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c454",
+    "name": "Gumballs red \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     112.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     65,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -9.5,
+     81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     19.5,
+     81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -9.5,
+     -81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     19.5,
+     -81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -85,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -85,
+     46.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -85,
+     -46.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     15,
+     20,
+     20
+    ],
+    "p": [
+     6.199999999999999,
+     92.4,
+     -26.9
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     15,
+     20,
+     20
+    ],
+    "p": [
+     21.2,
+     92.4,
+     -26.9
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     15,
+     20,
+     20
+    ],
+    "p": [
+     6.199999999999999,
+     -69.6,
+     -26.9
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     15,
+     20,
+     20
+    ],
+    "p": [
+     21.2,
+     -69.6,
+     -26.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9480972614914188,
+  "cost": 5.5150000000000015,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -80,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     80,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     119,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     65,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -9.5,
+     81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     19.5,
+     81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -9.5,
+     -81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     19.5,
+     -81,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -85,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -85,
+     46.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -85,
+     -46.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     1.6999999999999993,
+     92.4,
+     -28.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     9.7,
+     92.4,
+     -28.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     17.7,
+     92.4,
+     -28.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     25.7,
+     92.4,
+     -28.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     1.6999999999999993,
+     -69.6,
+     -28.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     9.7,
+     -69.6,
+     -28.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     17.7,
+     -69.6,
+     -28.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     25.7,
+     -69.6,
+     -28.4
+    ]
+   }
+  ]
+ }
+]

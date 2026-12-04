@@ -55,6 +55,8 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 
 ## Shared files I touched
 
+- `browser-engine.js` (2026-12-03, recog T2): four `COORD(jaden)` touches. Loads `template-engine.js` + `assets/templates/*` at start; `categories` includes template families; `generate()` builds from a template when the family has one; template candidates use `templateEngine.montage` for `x.image`; `window.candyLab` now always set (was `?recog` only) and has `results`. **Default demo behaviour changed**: the 15 original families now build from templates. `?notemplates` gives the old grammar path.
+
 - `browser-engine.js`: an `import` line and two `humanLink` calls, marked `COORD(jaden)` (2026-12-03).
 - `browser-engine.js`: one last line, `window.candyLab={render,...}` only when the URL has `?recog`,
   marked `COORD(jaden)`. Read-only handle so `recog/render.py` can draw with the lab's renderer and

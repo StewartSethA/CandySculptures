@@ -1,0 +1,356 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7210154667652792,
+  "cost": 2.505,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -9,
+     0,
+     68.5
+    ]
+   },
+   {
+    "what": "elbow joint",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -9,
+     0,
+     144.5
+    ]
+   },
+   {
+    "what": "arm",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     67,
+     0,
+     144.5
+    ]
+   },
+   {
+    "what": "shade",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     120.5
+    ]
+   },
+   {
+    "what": "bulb",
+    "item": "c380",
+    "name": "Lindt Lindor caramel \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     87
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7626831450159243,
+  "cost": 3.1149999999999998,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     27
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     71
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     115
+    ]
+   },
+   {
+    "what": "elbow joint",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -9,
+     0,
+     149.5
+    ]
+   },
+   {
+    "what": "arm",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     67,
+     0,
+     149.5
+    ]
+   },
+   {
+    "what": "shade",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     125.5
+    ]
+   },
+   {
+    "what": "bulb",
+    "item": "c380",
+    "name": "Lindt Lindor caramel \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     92
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7626831450159243,
+  "cost": 3.1149999999999998,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     27
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     71
+    ]
+   },
+   {
+    "what": "post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -9,
+     0,
+     115
+    ]
+   },
+   {
+    "what": "elbow joint",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -9,
+     0,
+     149.5
+    ]
+   },
+   {
+    "what": "arm",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     67,
+     0,
+     149.5
+    ]
+   },
+   {
+    "what": "shade",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     125.5
+    ]
+   },
+   {
+    "what": "bulb",
+    "item": "c382",
+    "name": "Lindt Lindor strawberries and cream \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     117.80000000000001,
+     0,
+     92
+    ]
+   }
+  ]
+ }
+]

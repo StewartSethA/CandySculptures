@@ -1,0 +1,851 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.055277830076251,
+  "cost": 5.414999999999998,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c012",
+    "name": "Hershey's Symphony almond toffee \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c012",
+    "name": "Hershey's Symphony almond toffee \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c012",
+    "name": "Hershey's Symphony almond toffee \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c012",
+    "name": "Hershey's Symphony almond toffee \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c265",
+    "name": "Dots sour \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c265",
+    "name": "Dots sour \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     39
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -59,
+     -15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -59,
+     -15,
+     53.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -59,
+     15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -59,
+     15,
+     53.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -29,
+     -15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -29,
+     -15,
+     53.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -29,
+     15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -29,
+     15,
+     53.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     1,
+     -15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     1,
+     -15,
+     53.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     1,
+     15,
+     50.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     1,
+     15,
+     53.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -51.5,
+     -9,
+     65
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -51.5,
+     -9,
+     85
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -51.5,
+     -9,
+     105
+    ]
+   },
+   {
+    "what": "orange tall rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     2.4999999999999964,
+     15,
+     118.5
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     40,
+     10
+    ],
+    "p": [
+     -51.5,
+     -9,
+     120
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     -46.400000000000006,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1206055286323728,
+  "cost": 5.095,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     39
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -29,
+     -14.5,
+     51.5
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -29,
+     14.5,
+     51.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -57.5,
+     -8.7,
+     64
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -57.5,
+     -8.7,
+     84
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     -57.5,
+     -8.7,
+     104
+    ]
+   },
+   {
+    "what": "orange tall rod",
+    "item": "c396",
+    "name": "Sour Punch straws strawberry \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     10.899999999999999,
+     14.5,
+     124
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     -57.5,
+     -8.7,
+     118
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     -46.400000000000006,
+     39
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1206902288593767,
+  "cost": 5.3100000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "yellow block",
+    "item": "c261",
+    "name": "Dots original \u2014 mini box",
+    "d": [
+     79,
+     54,
+     20
+    ],
+    "p": [
+     -29,
+     0,
+     39
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -29,
+     0,
+     51
+    ]
+   },
+   {
+    "what": "green cap sheet",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -29,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     61.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     70.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     79.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     88.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     97.5
+    ]
+   },
+   {
+    "what": "red cylinder",
+    "item": "c347",
+    "name": "Brach's cinnamon discs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     106.5
+    ]
+   },
+   {
+    "what": "orange tall rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     14.75,
+     15.5,
+     120.5
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -60.25,
+     -9.299999999999997,
+     116
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     72.5,
+     -46.400000000000006,
+     39
+    ]
+   }
+  ]
+ }
+]

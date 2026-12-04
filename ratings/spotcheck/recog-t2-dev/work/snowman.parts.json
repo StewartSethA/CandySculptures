@@ -1,0 +1,566 @@
+[
+ {
+  "dropped": 2,
+  "err": 0.9975666575909368,
+  "cost": 5.244999999999998,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     158
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     166
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     174
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     182
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     190
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c340",
+    "name": "Werther's Original creamy caramel filled \u2014 single wrapped",
+    "d": [
+     28,
+     11,
+     19
+    ],
+    "p": [
+     38,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c348",
+    "name": "Brach's lemon drops \u2014 single wrapped",
+    "d": [
+     15,
+     12,
+     22
+    ],
+    "p": [
+     31.5,
+     -12,
+     142
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     101.5,
+     87.4
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     -101.5,
+     87.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.0348773263516302,
+  "cost": 5.184999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     159
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     168
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     176
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     184
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     192
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c342",
+    "name": "Werther's Original soft caramel \u2014 single wrapped",
+    "d": [
+     28,
+     11,
+     19
+    ],
+    "p": [
+     38,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c348",
+    "name": "Brach's lemon drops \u2014 single wrapped",
+    "d": [
+     15,
+     12,
+     22
+    ],
+    "p": [
+     31.5,
+     -12,
+     142
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     101.5,
+     87.4
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c396",
+    "name": "Sour Punch straws strawberry \u2014 single straw",
+    "d": [
+     10,
+     140,
+     10
+    ],
+    "p": [
+     0,
+     -108,
+     87.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.0545691572180296,
+  "cost": 5.264999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c472",
+    "name": "Jawbreaker 3-inch white \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     0,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     159
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     168
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     176
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     184
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     192
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c153",
+    "name": "Tootsie Roll vanilla \u2014 mini roll",
+    "d": [
+     36,
+     12,
+     14
+    ],
+    "p": [
+     42,
+     0,
+     134
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c348",
+    "name": "Brach's lemon drops \u2014 single wrapped",
+    "d": [
+     15,
+     12,
+     22
+    ],
+    "p": [
+     31.5,
+     -12,
+     142
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     0,
+     101.5,
+     87.4
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c396",
+    "name": "Sour Punch straws strawberry \u2014 single straw",
+    "d": [
+     10,
+     140,
+     10
+    ],
+    "p": [
+     0,
+     -108,
+     87.4
+    ]
+   }
+  ]
+ }
+]

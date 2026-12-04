@@ -1,0 +1,761 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.776285007909011,
+  "cost": 5.37,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     -52.5,
+     0
+    ]
+   },
+   {
+    "what": "lower bout",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     52.5,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     17.5,
+     0,
+     11.25
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     15,
+     0,
+     -45
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     20,
+     0,
+     -45
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     230.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     323.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     416.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     0,
+     0,
+     489.5
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     27,
+     497.45
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -27,
+     497.45
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8026664714847054,
+  "cost": 5.205,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     -52.5,
+     0
+    ]
+   },
+   {
+    "what": "lower bout",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     52.5,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     17.5,
+     0,
+     11.25
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     16.5,
+     0,
+     -45
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     230.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     323.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     416.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     23,
+     30,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     509.5
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     31,
+     523.45
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -31,
+     523.45
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8026664714847054,
+  "cost": 5.205,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "lower bout",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     -52.5,
+     0
+    ]
+   },
+   {
+    "what": "lower bout",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     25,
+     105,
+     150
+    ],
+    "p": [
+     0,
+     52.5,
+     0
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     -9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     9.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     28.5,
+     129.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     0,
+     47.5,
+     129.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     17.5,
+     0,
+     11.25
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c011",
+    "name": "Hershey's Symphony almond toffee \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     16.5,
+     0,
+     -45
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     230.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     323.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c156",
+    "name": "Tootsie Roll cherry \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     416.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     23,
+     30,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     509.5
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     31,
+     523.45
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -31,
+     523.45
+    ]
+   }
+  ]
+ }
+]

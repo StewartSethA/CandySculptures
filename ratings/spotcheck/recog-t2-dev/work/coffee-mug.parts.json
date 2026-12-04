@@ -1,0 +1,281 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.1109104624387156,
+  "cost": 4.01,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c487",
+    "name": "Hershey's Kisses giant silver foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     52.5
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     51.5,
+     16.625
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     51.5,
+     -16.625
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     64.5,
+     10.125
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1109104624387156,
+  "cost": 4.01,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c487",
+    "name": "Hershey's Kisses giant silver foil \u2014 single giant kiss",
+    "d": [
+     90,
+     90,
+     95
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     52.5
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     51.5,
+     16.625
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     51.5,
+     -16.625
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     64.5,
+     10.125
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1132083581936538,
+  "cost": 1.6600000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -25
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     52
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     75,
+     4
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     31.5,
+     17.5
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     31.5,
+     -17.5
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     44.5,
+     11
+    ]
+   }
+  ]
+ }
+]

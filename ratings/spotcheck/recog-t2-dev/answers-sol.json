@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "02": {
+  "open": "red desk lamp",
+  "pick": "desk lamp"
+ },
+ "03": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "04": {
+  "open": "stylized tree",
+  "pick": "pine tree"
+ },
+ "05": {
+  "open": "grand piano",
+  "pick": "piano"
+ },
+ "06": {
+  "open": "stationary exercise bike",
+  "pick": "bicycle"
+ },
+ "07": {
+  "open": "blue submarine",
+  "pick": "fish"
+ },
+ "08": {
+  "open": "rocket",
+  "pick": "rocket"
+ },
+ "09": {
+  "open": "snowman",
+  "pick": "snowman"
+ },
+ "10": {
+  "open": "orange camera",
+  "pick": "teapot"
+ },
+ "11": {
+  "open": "wind-up spinning top",
+  "pick": "coffee mug"
+ },
+ "12": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "13": {
+  "open": "wind-up spinning top",
+  "pick": "coffee mug"
+ },
+ "14": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "15": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "16": {
+  "open": "grand piano",
+  "pick": "piano"
+ },
+ "17": {
+  "open": "spotted mushroom",
+  "pick": "mushroom"
+ },
+ "18": {
+  "open": "blue submarine",
+  "pick": "fish"
+ },
+ "19": {
+  "open": "red desk lamp",
+  "pick": "desk lamp"
+ },
+ "20": {
+  "open": "spotted mushroom",
+  "pick": "mushroom"
+ },
+ "21": {
+  "open": "red umbrella",
+  "pick": "umbrella"
+ },
+ "22": {
+  "open": "snowman",
+  "pick": "snowman"
+ },
+ "23": {
+  "open": "orange camera",
+  "pick": "teapot"
+ },
+ "24": {
+  "open": "stylized tree",
+  "pick": "pine tree"
+ },
+ "25": {
+  "open": "red umbrella",
+  "pick": "umbrella"
+ },
+ "26": {
+  "open": "stationary exercise bike",
+  "pick": "bicycle"
+ },
+ "27": {
+  "open": "bed with blue blanket",
+  "pick": "bed"
+ },
+ "28": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "29": {
+  "open": "bed with blue blanket",
+  "pick": "bed"
+ },
+ "30": {
+  "open": "rocket",
+  "pick": "rocket"
+ }
+}
