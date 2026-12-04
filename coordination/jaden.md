@@ -17,6 +17,11 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   Since iteration 6 render.py runs a vision self-critique: Sonnet names the best render blind, a critic
   that knows the name revises the plan when the blind answer misses (up to 2 revisions, `--rounds`).
   Only files under `recog/` changed; about 2-3 extra Sonnet calls per name.
+  **Seth, heads-up (2026-12-04): three changes to selection in `browser-engine.js`, one-object runs only.**
+  When every candidate in a batch has the same family (a template object such as "teapot"), the per-label
+  survivor caps, the label-concentration failures and the inheritance cut on diversity failure are skipped.
+  They made a teapot run keep at most one teapot-looking survivor and drove inheritance to 0 by generation 5.
+  Mixed-object runs are unchanged. Each touch is marked COORD(jaden); `singleObject()` is the switch.
   **Direction change, 2026-12-03 late evening (Jaden):** no LLM when a sculpture is made. `recog/author.py`
   (offline, LLM) writes static templates to `assets/templates/`; `recog/render.py` builds from them with no
   model call. Next the loop moves that template engine into the lab's own generator (leaves T1, T2 in
