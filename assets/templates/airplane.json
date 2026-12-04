@@ -1,0 +1,160 @@
+{
+ "name": "airplane",
+ "parts": [
+  {
+   "what": "fuselage",
+   "parent": -1,
+   "dims": [
+    200.0,
+    40.0,
+    40.0
+   ],
+   "shape": "cylinder",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "nose cone",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    40.0,
+    36.0,
+    36.0
+   ],
+   "shape": "cone",
+   "color": "#d63030"
+  },
+  {
+   "what": "cockpit window",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.65,
+    0
+   ],
+   "dims": [
+    30.0,
+    26.0,
+    10.0
+   ],
+   "shape": "rounded",
+   "color": "#3a6fd0"
+  },
+  {
+   "what": "left wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.05,
+    -0.6
+   ],
+   "dims": [
+    60.0,
+    110.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#d63030"
+  },
+  {
+   "what": "right wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.05,
+    -0.6
+   ],
+   "dims": [
+    60.0,
+    110.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#d63030"
+  },
+  {
+   "what": "vertical tail fin",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    40.0,
+    6.0,
+    55.0
+   ],
+   "shape": "sheet",
+   "color": "#d63030"
+  },
+  {
+   "what": "left tail stabilizer",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    30.0,
+    45.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#d63030"
+  },
+  {
+   "what": "right tail stabilizer",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.85,
+    0
+   ],
+   "dims": [
+    30.0,
+    45.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#d63030"
+  },
+  {
+   "what": "left engine",
+   "parent": 3,
+   "face": "-z",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    20.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#999999"
+  },
+  {
+   "what": "right engine",
+   "parent": 4,
+   "face": "-z",
+   "at": [
+    0.3,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    20.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#999999"
+  }
+ ]
+}

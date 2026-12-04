@@ -1,0 +1,112 @@
+{
+ "name": "abstract sculpture",
+ "parts": [
+  {
+   "what": "base slab",
+   "parent": -1,
+   "dims": [
+    160.0,
+    100.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#2b2b2b"
+  },
+  {
+   "what": "yellow block",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.4,
+    0
+   ],
+   "dims": [
+    80.0,
+    60.0,
+    45.0
+   ],
+   "shape": "box",
+   "color": "#fcbf49"
+  },
+  {
+   "what": "green cap sheet",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    80.0,
+    60.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#2a9d8f"
+  },
+  {
+   "what": "red cylinder",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    60.0
+   ],
+   "shape": "cylinder",
+   "color": "#d62828"
+  },
+  {
+   "what": "orange tall rod",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0.7,
+    0.5
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    120.0
+   ],
+   "shape": "stick",
+   "color": "#f77f00"
+  },
+  {
+   "what": "purple ring cookie",
+   "parent": 3,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    8.0
+   ],
+   "shape": "disc",
+   "color": "#7b2cbf"
+  },
+  {
+   "what": "blue ball",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    1,
+    -0.8
+   ],
+   "dims": [
+    55.0,
+    55.0,
+    55.0
+   ],
+   "shape": "ball",
+   "color": "#1d4ed8"
+  }
+ ]
+}

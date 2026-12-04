@@ -1,5 +1,25 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 late evening: DIRECTION CHANGE (Jaden), pipeline split, no iteration ran
+Written by Jaden's supervising agent. Read `recog/PROGRAM.md` again: its goal section changed.
+- Jaden: the loop is meant to improve how the PROJECT makes sculptures, not to make
+  sculptures with an LLM beside it. Iterations 1 to 6 had Sonnet plan every sculpture, so
+  nothing reached the lab or the rating game. He chose: LLMs may write static templates
+  offline, never run when a sculpture is made. And human picks are the ground truth for
+  "better", not one more criterion.
+- Change: the old `recog/render.py` is now `recog/author.py` (offline: planner + critic,
+  writes `assets/templates/<slug>.json`). The new `recog/render.py` builds from templates
+  with no model call (`Lab` class: headless lab + `recog/assemble.js`). `spot.py` follows.
+  30 templates checked in (iteration 6's final plans). Checked: rendering teapot from its
+  template with no Claude credentials in reach gives iteration 6's PNG byte for byte; a
+  name without a template exits 2.
+- Validator: now authors templates for its secret names with `author.py` (cached until
+  that file changes), then runs `render.py` with an empty HOME and bare PATH.
+- `recog/IDEAS.md` rewritten around the new goal: T leaves (get the template engine into
+  the lab's own generator, evolution, rating game), H leaves (human picks as ground
+  truth), then shapes, authoring, views. Sol as the blind guesser in author.py is approved.
+- Next: leaf T0 (baseline from templates, zero Claude calls), then T1.
+
 ## 2026-12-03 iteration 6: vision self-critique in render.py (CUT OFF by the usage limit; numbers provisional)
 Written by Jaden's supervising agent from the files iteration 6 left behind; the iteration
 itself ran out of quota before logging or committing.

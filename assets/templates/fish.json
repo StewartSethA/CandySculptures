@@ -1,0 +1,144 @@
+{
+ "name": "fish",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    110.0,
+    40.0,
+    85.0
+   ],
+   "shape": "rounded",
+   "color": "#f28c28"
+  },
+  {
+   "what": "tail stalk",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    20.0,
+    35.0
+   ],
+   "shape": "rounded",
+   "color": "#f28c28"
+  },
+  {
+   "what": "tail fin",
+   "parent": 1,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    6.0,
+    8.0,
+    90.0
+   ],
+   "shape": "sheet",
+   "color": "#ffb000"
+  },
+  {
+   "what": "dorsal fin",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.1,
+    0
+   ],
+   "dims": [
+    70.0,
+    6.0,
+    40.0
+   ],
+   "shape": "sheet",
+   "color": "#ffb000"
+  },
+  {
+   "what": "belly fin",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.2,
+    0
+   ],
+   "dims": [
+    40.0,
+    6.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#ffb000"
+  },
+  {
+   "what": "left eye",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.55,
+    0.3
+   ],
+   "dims": [
+    28.0,
+    6.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "right eye",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.55,
+    0.3
+   ],
+   "dims": [
+    28.0,
+    6.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "left side fin",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.1,
+    -0.3
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    24.0
+   ],
+   "shape": "sheet",
+   "color": "#ffb000"
+  },
+  {
+   "what": "right side fin",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.1,
+    -0.3
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    24.0
+   ],
+   "shape": "sheet",
+   "color": "#ffb000"
+  }
+ ]
+}

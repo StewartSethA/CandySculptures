@@ -1,0 +1,192 @@
+{
+ "name": "butterfly",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    130.0,
+    20.0,
+    20.0
+   ],
+   "shape": "rounded",
+   "color": "#3a2418"
+  },
+  {
+   "what": "head",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    30.0
+   ],
+   "shape": "ball",
+   "color": "#3a2418"
+  },
+  {
+   "what": "left antenna",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0.6,
+    0.5
+   ],
+   "dims": [
+    45.0,
+    6.0,
+    6.0
+   ],
+   "shape": "stick",
+   "color": "#222222"
+  },
+  {
+   "what": "right antenna",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    -0.6,
+    0.5
+   ],
+   "dims": [
+    45.0,
+    6.0,
+    6.0
+   ],
+   "shape": "stick",
+   "color": "#222222"
+  },
+  {
+   "what": "left upper wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.4,
+    0
+   ],
+   "dims": [
+    70.0,
+    80.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#ff7a00"
+  },
+  {
+   "what": "right upper wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.4,
+    0
+   ],
+   "dims": [
+    70.0,
+    80.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#ff7a00"
+  },
+  {
+   "what": "left lower wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.6,
+    0
+   ],
+   "dims": [
+    50.0,
+    60.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#ffc21a"
+  },
+  {
+   "what": "right lower wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.6,
+    0
+   ],
+   "dims": [
+    50.0,
+    60.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#ffc21a"
+  },
+  {
+   "what": "left upper wing spot",
+   "parent": 4,
+   "face": "+z",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    6.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "right upper wing spot",
+   "parent": 5,
+   "face": "+z",
+   "at": [
+    0,
+    -0.3
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    6.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "left lower wing spot",
+   "parent": 6,
+   "face": "+z",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    6.0
+   ],
+   "shape": "disc",
+   "color": "#7a3b00"
+  },
+  {
+   "what": "right lower wing spot",
+   "parent": 7,
+   "face": "+z",
+   "at": [
+    0,
+    -0.2
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    6.0
+   ],
+   "shape": "disc",
+   "color": "#7a3b00"
+  }
+ ]
+}
