@@ -1,0 +1,176 @@
+{
+ "name": "truck",
+ "parts": [
+  {
+   "what": "cargo box",
+   "parent": -1,
+   "dims": [
+    150.0,
+    70.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#d9262c"
+  },
+  {
+   "what": "cab",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    60.0,
+    70.0,
+    70.0
+   ],
+   "shape": "rounded",
+   "color": "#2b5fb8"
+  },
+  {
+   "what": "windshield",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    0.4
+   ],
+   "dims": [
+    6.0,
+    56.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#9fd8f0"
+  },
+  {
+   "what": "hood",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    -0.8
+   ],
+   "dims": [
+    6.0,
+    70.0,
+    22.0
+   ],
+   "shape": "sheet",
+   "color": "#2b5fb8"
+  },
+  {
+   "what": "front left wheel",
+   "parent": 1,
+   "face": "+y",
+   "at": [
+    0.4,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "front right wheel",
+   "parent": 1,
+   "face": "-y",
+   "at": [
+    0.4,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.6,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear mid left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.1,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "rear mid right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.1,
+    -1
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "exhaust stack",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    -0.6,
+    0.8
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    50.0
+   ],
+   "shape": "stick",
+   "color": "#999999"
+  }
+ ]
+}

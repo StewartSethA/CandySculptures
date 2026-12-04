@@ -1,0 +1,2201 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8300425669659917,
+  "cost": 10.410000000000002,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     69,
+     -12,
+     -51
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     69,
+     12,
+     -51
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     -69,
+     -12,
+     -51
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     -69,
+     12,
+     -51
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     64,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     69,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     74,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     64,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     69,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     74,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -74,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -69,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -64,
+     38,
+     63
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -74,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -69,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -64,
+     -38,
+     63
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     33,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     38,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     43,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     -43,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     -38,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     4.5,
+     -33,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     15,
+     22,
+     22
+    ],
+    "p": [
+     69,
+     -9.5,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     15,
+     22,
+     22
+    ],
+    "p": [
+     69,
+     12.5,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     15,
+     22,
+     22
+    ],
+    "p": [
+     -69,
+     -9.5,
+     111.44999999999999
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     15,
+     22,
+     22
+    ],
+    "p": [
+     -69,
+     12.5,
+     111.44999999999999
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8454633651177589,
+  "cost": 18.984999999999996,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     111.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     130.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     149.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     -149.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     -130.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     19,
+     75,
+     145
+    ],
+    "p": [
+     -111.5,
+     0,
+     -81.5
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     38.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     41.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     44.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     47.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     50.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     53.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -53.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -50.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -47.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -44.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -41.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     130.5,
+     -38.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     38.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     41.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     44.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     47.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     50.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     53.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -53.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -50.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -47.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -44.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -41.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -130.5,
+     -38.900000000000006,
+     109
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     -71,
+     46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     -17,
+     46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     37,
+     46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     91,
+     46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     -71,
+     -46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     -17,
+     -46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     37,
+     -46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c327",
+    "name": "100 Grand caramel crisp \u2014 fun size",
+    "d": [
+     54,
+     23,
+     17
+    ],
+    "p": [
+     91,
+     -46.400000000000006,
+     194
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     130.5,
+     5.400000000000006,
+     188
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     130.5,
+     5.400000000000006,
+     200
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -130.5,
+     5.400000000000006,
+     188
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -130.5,
+     5.400000000000006,
+     200
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8683267957431369,
+  "cost": 18.375000000000007,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -145,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     -29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     -29,
+     4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     29,
+     -4.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     145,
+     29,
+     4.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -97
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -81
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -65
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -49
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     130.5,
+     0,
+     -17
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -97
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -81
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -65
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -49
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -130.5,
+     0,
+     -17
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     40.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     40.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     40.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     52.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     52.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "front left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     52.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -52.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -52.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -52.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -40.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -40.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "front right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     130.5,
+     -40.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     40.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     40.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     40.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     52.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     52.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "back left tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     52.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -52.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -52.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -52.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -40.400000000000006,
+     41
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -40.400000000000006,
+     105
+    ]
+   },
+   {
+    "what": "back right tower post",
+    "item": "c296",
+    "name": "Now and Later cherry \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     -130.5,
+     -40.400000000000006,
+     169
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     179.1
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     182.1
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     185.1
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     188.1
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     191.1
+    ]
+   },
+   {
+    "what": "left top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     46.400000000000006,
+     194.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     179.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     182.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     185.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     188.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     191.1
+    ]
+   },
+   {
+    "what": "right top beam",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     25,
+     3
+    ],
+    "p": [
+     18.5,
+     -46.400000000000006,
+     194.1
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     130.5,
+     2.4000000000000057,
+     180.6
+    ]
+   },
+   {
+    "what": "front cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     130.5,
+     2.4000000000000057,
+     192.6
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -130.5,
+     2.4000000000000057,
+     180.6
+    ]
+   },
+   {
+    "what": "back cross beam",
+    "item": "c300",
+    "name": "Now and Later banana \u2014 small pack",
+    "d": [
+     24,
+     64,
+     12
+    ],
+    "p": [
+     -130.5,
+     2.4000000000000057,
+     192.6
+    ]
+   }
+  ]
+ }
+]

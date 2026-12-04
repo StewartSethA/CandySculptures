@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "airplane",
+  "pick": "airplane"
+ },
+ "02": {
+  "open": "Japanese hanging lantern",
+  "pick": "tower"
+ },
+ "03": {
+  "open": "motorboat",
+  "pick": "butterfly"
+ },
+ "04": {
+  "open": "satellite",
+  "pick": "satellite"
+ },
+ "05": {
+  "open": "robot",
+  "pick": "robot"
+ },
+ "06": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "07": {
+  "open": "race car",
+  "pick": "race car"
+ },
+ "08": {
+  "open": "chair",
+  "pick": "chair"
+ },
+ "09": {
+  "open": "broom beside a door",
+  "pick": "house"
+ },
+ "10": {
+  "open": "wagon",
+  "pick": "bridge"
+ },
+ "11": {
+  "open": "reindeer wind chime",
+  "pick": "dog"
+ },
+ "12": {
+  "open": "flowering tree",
+  "pick": "flower"
+ },
+ "13": {
+  "open": "reindeer",
+  "pick": "dog"
+ },
+ "14": {
+  "open": "airplane",
+  "pick": "airplane"
+ },
+ "15": {
+  "open": "motorboat",
+  "pick": "butterfly"
+ },
+ "16": {
+  "open": "robot",
+  "pick": "robot"
+ },
+ "17": {
+  "open": "semi truck",
+  "pick": "truck"
+ },
+ "18": {
+  "open": "race car",
+  "pick": "race car"
+ },
+ "19": {
+  "open": "Japanese hanging lantern",
+  "pick": "tower"
+ },
+ "20": {
+  "open": "semi truck",
+  "pick": "truck"
+ },
+ "21": {
+  "open": "wagon carrying balls",
+  "pick": "locomotive"
+ },
+ "22": {
+  "open": "broom beside a door",
+  "pick": "house"
+ },
+ "23": {
+  "open": "wagon",
+  "pick": "bridge"
+ },
+ "24": {
+  "open": "satellite",
+  "pick": "satellite"
+ },
+ "25": {
+  "open": "wagon carrying balls",
+  "pick": "locomotive"
+ },
+ "26": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "27": {
+  "open": "old-fashioned camera",
+  "pick": "abstract sculpture"
+ },
+ "28": {
+  "open": "flowering tree",
+  "pick": "flower"
+ },
+ "29": {
+  "open": "old-fashioned camera",
+  "pick": "abstract sculpture"
+ },
+ "30": {
+  "open": "chair",
+  "pick": "chair"
+ }
+}

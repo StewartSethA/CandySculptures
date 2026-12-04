@@ -1,0 +1,1151 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7743852616358546,
+  "cost": 6.494999999999998,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     150,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     65,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     91,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -102,
+     0,
+     69
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     49.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     -49.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -45.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -35.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -25.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -45.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -35.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -25.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7827902822287671,
+  "cost": 5.934999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     131.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     154.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     177.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     65,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     91,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -102,
+     0,
+     69
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     49.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     -49.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -45.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -35.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -25.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -45.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -35.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -25.4
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8315208782168231,
+  "cost": 7.099999999999998,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c093",
+    "name": "Skittles wild berry \u2014 fun size",
+    "d": [
+     63,
+     49,
+     16
+    ],
+    "p": [
+     151.5,
+     0,
+     -16
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c093",
+    "name": "Skittles wild berry \u2014 fun size",
+    "d": [
+     63,
+     49,
+     16
+    ],
+    "p": [
+     151.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c093",
+    "name": "Skittles wild berry \u2014 fun size",
+    "d": [
+     63,
+     49,
+     16
+    ],
+    "p": [
+     151.5,
+     0,
+     16
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c197",
+    "name": "Nerds Gummy Clusters rainbow \u2014 small box",
+    "d": [
+     47,
+     51,
+     15
+    ],
+    "p": [
+     78,
+     0,
+     31.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c022",
+    "name": "Kit Kat duos mocha chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -102,
+     0,
+     69
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     49.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     -49.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -45.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -35.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -25.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -45.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -35.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -25.4
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1031 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.027371409621971,
+  "cost": 27.444999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -30,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -18,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -6,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     18,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -48,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     48,
+     0,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     -25,
+     -25,
+     199
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     -25,
+     25,
+     199
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     25,
+     -25,
+     199
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     25,
+     25,
+     199
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     13,
+     13,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     319
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     0,
+     8.5,
+     355
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     38,
+     4,
+     38
+    ],
+    "p": [
+     0,
+     12.5,
+     355
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -95.5
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     -65.5
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     51.5,
+     0,
+     40.25
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     40,
+     40.25
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -40,
+     40.25
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     -37.5,
+     -124.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     145,
+     75,
+     19
+    ],
+    "p": [
+     0,
+     37.5,
+     -124.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1466891725890218,
+  "cost": 10.400000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     -28.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     -9.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     9.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     28.5,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     -32,
+     84.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     32,
+     84.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c231",
+    "name": "Swedish Fish red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     -28.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c231",
+    "name": "Swedish Fish red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     -9.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c231",
+    "name": "Swedish Fish red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     9.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c231",
+    "name": "Swedish Fish red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     28.5,
+     127
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     221
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     6.5,
+     259.1
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     9.5,
+     259.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     28,
+     19
+    ],
+    "p": [
+     43,
+     0,
+     -60.25
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     28,
+     19
+    ],
+    "p": [
+     43,
+     0,
+     -41.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     41.5,
+     0,
+     25.375
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     42,
+     25.375
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -42,
+     25.375
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     -27,
+     0,
+     -80.5
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     54,
+     81,
+     16
+    ],
+    "p": [
+     27,
+     0,
+     -80.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2025029890076957,
+  "cost": 12.045000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "tower shaft",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     -28.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     -9.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     9.5,
+     0
+    ]
+   },
+   {
+    "what": "tower shaft",
+    "item": "c198",
+    "name": "Nerds Gummy Clusters rainbow \u2014 theater box",
+    "d": [
+     75,
+     19,
+     145
+    ],
+    "p": [
+     0,
+     28.5,
+     0
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     -32,
+     84.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "battlement platform",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     90,
+     32,
+     24
+    ],
+    "p": [
+     0,
+     32,
+     84.5
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c235",
+    "name": "Swedish Fish mini red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     -28.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c235",
+    "name": "Swedish Fish mini red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     -9.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c235",
+    "name": "Swedish Fish mini red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     9.5,
+     127
+    ]
+   },
+   {
+    "what": "conical roof",
+    "item": "c235",
+    "name": "Swedish Fish mini red \u2014 small pouch",
+    "d": [
+     83,
+     19,
+     61
+    ],
+    "p": [
+     0,
+     28.5,
+     127
+    ]
+   },
+   {
+    "what": "flag pole",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     221
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c281",
+    "name": "Laffy Taffy banana \u2014 mini",
+    "d": [
+     54,
+     7,
+     20
+    ],
+    "p": [
+     0,
+     8.5,
+     259.1
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c343",
+    "name": "Werther's Original caramel apple \u2014 single wrapped",
+    "d": [
+     11,
+     28,
+     19
+    ],
+    "p": [
+     43,
+     0,
+     -60.25
+    ]
+   },
+   {
+    "what": "door",
+    "item": "c343",
+    "name": "Werther's Original caramel apple \u2014 single wrapped",
+    "d": [
+     11,
+     28,
+     19
+    ],
+    "p": [
+     43,
+     0,
+     -41.25
+    ]
+   },
+   {
+    "what": "front window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     41.5,
+     0,
+     25.375
+    ]
+   },
+   {
+    "what": "left window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     42,
+     25.375
+    ]
+   },
+   {
+    "what": "right window",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     -42,
+     25.375
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     -25.5,
+     -23.5,
+     -80
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     -25.5,
+     23.5,
+     -80
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     25.5,
+     -23.5,
+     -80
+    ]
+   },
+   {
+    "what": "base",
+    "item": "c191",
+    "name": "Nerds watermelon cherry \u2014 small box",
+    "d": [
+     51,
+     47,
+     15
+    ],
+    "p": [
+     25.5,
+     23.5,
+     -80
+    ]
+   }
+  ]
+ }
+]
