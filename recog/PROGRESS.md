@@ -1,5 +1,23 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 4 (new loop): leaf T3, evolution keeps the object, zero Claude calls
+- Sync: nothing new on `main` from Seth. Working tree had only untracked data.
+- Change: `template-engine.js`: `assemble(plan, seed, budget, genome)` now returns the `genome` it used
+  (`{scale, jit:{partkey:factor}, rank:{partkey:int}}`, partkey = dims+shape+colour so mirrored parts stay
+  mirrored) and rebuilds exactly from one; new `mutate(genome, rand)`: overall scale +-10% (0.7 to 2.1x), each
+  distinct part size jittered up to 15% (cumulative 0.75 to 1.3x, p .4), each candy swapped for another of its top 5
+  fits (p .2); colours never change. `browser-engine.js` (one COORD(jaden) line, `generate()`): a template candidate
+  stores `genome`; with a template parent the child is built from `mutate(parent.genome)`.
+  New `recog/evo_test.py` (no model call): 5 generations x 48, top 6 breed, selection proxy = parts dropped then mismatch
+  (the lab's CLIP score needs a browser model, so headless runs cannot use it).
+- Numbers: mean mismatch over 15 families 1.11 -> 0.87, mean dropped parts falls in every family, distinct candy sets
+  39-48 of 48 in the last generation (flower, truck, chair lowest at 39-42). Sol (30 renders each, best 3 of
+  generation 0 vs of the last): open **70% -> 90%**, forced 93% -> 100% (`ratings/spotcheck/recog-i4-g0`, `-gN`).
+  Last-generation forced misses: house 1/2, abstract sculpture 0/2. Evolution did not drop naming.
+- Not done: the live lab with the CLIP judge steering selection (cannot run headless); colours-within-small-Lab-distance
+  mutation (left out, colours fixed). No console errors with and without `?notemplates`; render.py unchanged output.
+- Next: T4 (template runs through human-link.js; the game pairs candidates of the SAME object), then HE.
+
 ## 2026-12-03 iteration 3 (new loop): leaf T2, the lab generates from templates, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change (`browser-engine.js`, four COORD(jaden) touches): loads `template-engine.js` and every non-`weak`

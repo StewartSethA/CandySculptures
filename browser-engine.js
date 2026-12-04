@@ -91,7 +91,7 @@ function recordMaterials(parts,ctx){for(const p of parts){const k=materialKey(p.
 function collision(a,b){return a.p.every((x,i)=>Math.abs(x-b.p[i])<(a.d[i]+b.d[i])/2-1e-6)}
 function cost(parts,R){return parts.reduce((s,p)=>s+p.item.unit_cost_usd,0)+Math.max(0,parts.length-1)*R.glueCost}
 function generate(family,pool,R,T,budget,parent,ctx=materialContext(pool)){
- if(templates.has(family)){const seed=Math.floor(rand()*1e9),r=templateEngine.assemble(templates.get(family),seed,budget);if(!r.parts.length)return null;return {family,parts:r.parts,failed:r.dropped,cost:r.cost,minutes:2+1.25*(r.parts.length-1)+.35*r.parts.filter(p=>p.axis===2&&p.sign<0).length,template:true,err:r.err,scale:r.scale}} // COORD(jaden): build from the static template (no model call); T3 will add template-aware mutation
+ if(templates.has(family)){const seed=Math.floor(rand()*1e9),r=templateEngine.assemble(templates.get(family),seed,budget,parent?.genome?templateEngine.mutate(parent.genome,rand):null);if(!r.parts.length)return null;return {family,parts:r.parts,failed:r.dropped,cost:r.cost,minutes:2+1.25*(r.parts.length-1)+.35*r.parts.filter(p=>p.axis===2&&p.sign<0).length,template:true,err:r.err,scale:r.scale,genome:r.genome}} // COORD(jaden): build from the static template (no model call); with a template parent, mutate its genome (T3: scale, part sizes, candy swaps)
  const parts=[], map=new Map(), template=grammars[family].map(x=>[...x]);let failed=0;
  if(rand()<T.detail)template.push([0,2,1,rand()*1.6-.8,"small"]);
  if(rand()<T.detail)template.push([0,0,-1,0,"small"]);
