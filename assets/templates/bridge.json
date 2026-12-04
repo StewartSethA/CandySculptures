@@ -1,0 +1,112 @@
+{
+ "name": "bridge",
+ "parts": [
+  {
+   "what": "road deck",
+   "parent": -1,
+   "dims": [
+    220.0,
+    60.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#4a4a4a"
+  },
+  {
+   "what": "front pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.65,
+    0
+   ],
+   "dims": [
+    36.0,
+    60.0,
+    55.0
+   ],
+   "shape": "box",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "back pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.65,
+    0
+   ],
+   "dims": [
+    36.0,
+    60.0,
+    55.0
+   ],
+   "shape": "box",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "left railing",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0.92
+   ],
+   "dims": [
+    220.0,
+    6.0,
+    22.0
+   ],
+   "shape": "sheet",
+   "color": "#c9b48a"
+  },
+  {
+   "what": "right railing",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    -0.92
+   ],
+   "dims": [
+    220.0,
+    6.0,
+    22.0
+   ],
+   "shape": "sheet",
+   "color": "#c9b48a"
+  },
+  {
+   "what": "front end post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    1.0,
+    0
+   ],
+   "dims": [
+    14.0,
+    60.0,
+    34.0
+   ],
+   "shape": "box",
+   "color": "#8a8a8a"
+  },
+  {
+   "what": "back end post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -1.0,
+    0
+   ],
+   "dims": [
+    14.0,
+    60.0,
+    34.0
+   ],
+   "shape": "box",
+   "color": "#8a8a8a"
+  }
+ ]
+}

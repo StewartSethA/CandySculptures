@@ -1,0 +1,208 @@
+{
+ "name": "robot",
+ "parts": [
+  {
+   "what": "torso",
+   "parent": -1,
+   "dims": [
+    70.0,
+    100.0,
+    120.0
+   ],
+   "shape": "box",
+   "color": "#9aa3ad"
+  },
+  {
+   "what": "chest panel",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    6.0,
+    60.0,
+    50.0
+   ],
+   "shape": "sheet",
+   "color": "#e63946"
+  },
+  {
+   "what": "head",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    60.0,
+    80.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#c0c7ce"
+  },
+  {
+   "what": "left eye",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    6.0,
+    30.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#ffd60a"
+  },
+  {
+   "what": "right eye",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    6.0,
+    30.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#ffd60a"
+  },
+  {
+   "what": "left antenna",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    50.0
+   ],
+   "shape": "stick",
+   "color": "#3a86ff"
+  },
+  {
+   "what": "right antenna",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    50.0
+   ],
+   "shape": "stick",
+   "color": "#3a86ff"
+  },
+  {
+   "what": "left arm",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    100.0
+   ],
+   "shape": "cylinder",
+   "color": "#3a86ff"
+  },
+  {
+   "what": "right arm",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    100.0
+   ],
+   "shape": "cylinder",
+   "color": "#3a86ff"
+  },
+  {
+   "what": "left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#6c757d"
+  },
+  {
+   "what": "right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    80.0
+   ],
+   "shape": "box",
+   "color": "#6c757d"
+  },
+  {
+   "what": "left foot",
+   "parent": 9,
+   "face": "-z",
+   "at": [
+    0.4,
+    0
+   ],
+   "dims": [
+    50.0,
+    34.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#e63946"
+  },
+  {
+   "what": "right foot",
+   "parent": 10,
+   "face": "-z",
+   "at": [
+    0.4,
+    0
+   ],
+   "dims": [
+    50.0,
+    34.0,
+    20.0
+   ],
+   "shape": "box",
+   "color": "#e63946"
+  }
+ ]
+}

@@ -16,6 +16,10 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   Since iteration 6 render.py runs a vision self-critique: Sonnet names the best render blind, a critic
   that knows the name revises the plan when the blind answer misses (up to 2 revisions, `--rounds`).
   Only files under `recog/` changed; about 2-3 extra Sonnet calls per name.
+  **Direction change, 2026-12-03 late evening (Jaden):** no LLM when a sculpture is made. `recog/author.py`
+  (offline, LLM) writes static templates to `assets/templates/`; `recog/render.py` builds from them with no
+  model call. Next the loop moves that template engine into the lab's own generator (leaves T1, T2 in
+  `recog/IDEAS.md`), so the Pages site and the rating game get these sculptures.
   From 2026-12-03 evening the loop agent is Sonnet (was Opus) and works from the idea tree in
   `recog/IDEAS.md`; it may add part meshes (prism, ring, hook) and tilted parts to the engine,
   each behind a COORD(jaden) line as before.

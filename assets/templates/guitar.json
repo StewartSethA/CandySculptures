@@ -1,0 +1,128 @@
+{
+ "name": "guitar",
+ "parts": [
+  {
+   "what": "lower bout",
+   "parent": -1,
+   "dims": [
+    30.0,
+    120.0,
+    100.0
+   ],
+   "shape": "rounded",
+   "color": "#c8702a"
+  },
+  {
+   "what": "upper bout",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    85.0,
+    65.0
+   ],
+   "shape": "rounded",
+   "color": "#c8702a"
+  },
+  {
+   "what": "sound hole",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.15
+   ],
+   "dims": [
+    6.0,
+    42.0,
+    42.0
+   ],
+   "shape": "disc",
+   "color": "#1a100a"
+  },
+  {
+   "what": "bridge",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    6.0,
+    60.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#3a2418"
+  },
+  {
+   "what": "neck",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    12.0,
+    16.0,
+    170.0
+   ],
+   "shape": "stick",
+   "color": "#6a4426"
+  },
+  {
+   "what": "headstock",
+   "parent": 4,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    10.0,
+    28.0,
+    45.0
+   ],
+   "shape": "rounded",
+   "color": "#3a2418"
+  },
+  {
+   "what": "tuning peg left",
+   "parent": 5,
+   "face": "+y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#d8d8d8"
+  },
+  {
+   "what": "tuning peg right",
+   "parent": 5,
+   "face": "-y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#d8d8d8"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
   python recog/spot.py OUT [--per 2] [--names "a,b,..."] [--seed 0]
 
 Runs render.py for the names (default: the lab's 15 families) into OUT/raw (PNGs) and
-OUT/work (plans, part lists), then copies <per> renders per name to OUT/01.png ... in
+OUT/work (part lists), then copies <per> renders per name to OUT/01.png ... in
 shuffled order with OUT/key.json and OUT/families.txt in the format that
 `rating/spotcheck.py score OUT` reads. Give checkers the numbered PNGs and families.txt only.
 """
@@ -30,10 +30,12 @@ def main():
     ap.add_argument("--per", type=int, default=2)
     ap.add_argument("--names")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--templates", help="template dir for render.py (default: assets/templates)")
     a = ap.parse_args()
     names = [n.strip() for n in a.names.split(",")] if a.names else FAMILIES
     raw, work = os.path.join(a.out, "raw"), os.path.join(a.out, "work")
-    subprocess.run([sys.executable, os.path.join(HERE, "render.py"), raw, *names, "--work", work], check=True)
+    cmd = [sys.executable, os.path.join(HERE, "render.py"), raw, *names, "--work", work]
+    subprocess.run(cmd + (["--templates", a.templates] if a.templates else []), check=True)
     rng = random.Random(a.seed)
     pick = [(n, k) for n in names for k in range(1, a.per + 1) if os.path.exists(os.path.join(raw, f"{slug(n)}-{k}.png"))]
     rng.shuffle(pick)
