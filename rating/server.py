@@ -299,10 +299,13 @@ class State:
         if not same:  # no unseen rival of a's family for this rater: any rival of that family
             same = [i for i in ids if i != a and self.by_id[i]["family"] == self.by_id[a]["family"]]
         pool = same or pool
-        if random.random() < 0.5:
-            if self.judge and self.judge.w is not None:
+        # H4: once the judge exists, ask mostly about the pairs it is least sure of
+        # (smallest score gap = predicted win probability nearest 50%), from the 5 closest.
+        judged = bool(self.judge and self.judge.w is not None)
+        if random.random() < (0.8 if judged else 0.5):
+            if judged:
                 ra = self.judge.raw(self.features(a))
-                pool = sorted(pool, key=lambda i: abs(self.judge.raw(self.features(i)) - ra))[:15]
+                pool = sorted(pool, key=lambda i: abs(self.judge.raw(self.features(i)) - ra))[:5]
             else:
                 r = self.elo()[0]
                 pool = sorted(pool, key=lambda i: abs(r[i] - r[a]))[:15]

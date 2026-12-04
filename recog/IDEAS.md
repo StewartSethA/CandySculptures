@@ -117,7 +117,7 @@ first, reuse them, and find out by running them what really works.
   floor, rank by the learned judge with a weight that grows with its held-out accuracy
   and vote count, up to deciding the order outright; below the floor recognizability
   still gates. Needs H2 and enough votes to mean anything; until then leave 0.3.
-- [ ] **H4 ask about the pairs the judge is unsure of** (already planned in AGENTS.md).
+- [x] **H4 (iteration 8 kept: judge-active pairs 80% nearest-5 by judge score, hitl_e2e ALL PASS)** ask about the pairs the judge is unsure of** (already planned in AGENTS.md).
 
 ## A. Shapes a template cannot express (the visible cause of the real misses)
 - [ ] **A2 new meshes with real candies behind them** (like `dome` in iteration 5: one
