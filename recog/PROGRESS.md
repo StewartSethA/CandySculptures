@@ -1,5 +1,17 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 7 (new loop): leaf H3, the judge's weight follows the evidence, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change (`human-link.js`, Jaden's file only): new exported `judgeWeight(status, E)`. Weight = 0.3 + 0.7 x evidence x votes,
+  evidence = (held-out accuracy - bar)/(0.9 - bar) clamped 0..1 (bar = max(0.55, lab-score baseline)), votes = min(1, votes/200).
+  Judge inactive -> 0.3 as before; `E.human`, if set, overrides. Floor: a candidate whose blind guess missed its family
+  (`visual.fidelity === 0`) keeps at most 0.3, so recognizability still gates. Lab default unchanged until the judge is active.
+- Test: node on the pure function: inactive 0.30, acc .70/base .60/50 votes 0.36, acc .85/200 votes 0.90, override 0.2.
+  `recog/hitl_e2e.py` still ALL PASS (judge +306% vs control). No Sol run: no change to shapes.
+- Not done: weight 1.0 ("decides outright") is never reached (cap is 0.9 at accuracy 0.9); H2 (checking the lab score against votes)
+  still unmeasured, so the real ordering effect is untested with real votes (66 so far).
+- Next: H4 (pairs the judge is unsure of), then H1, H2.
+
 ## 2026-12-03 iteration 6 (new loop): leaf HE, closed-loop proof with a simulated rater, zero Claude calls
 - Sync: nothing new on `main` from Seth. Working tree had only untracked data.
 - Change: new `recog/hitl_e2e.py` (no edits to the lab or the server). Starts `rating/server.py` on a spare port with
