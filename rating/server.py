@@ -216,6 +216,10 @@ class State:
                     if fresh.w is not None or self.judge.w is None:
                         self.judge = fresh
                     self.fitting = False
+            # Picks that arrived while this fit ran were skipped above; without this they wait for the next vote,
+            # so a burst of picks at the end of a session stayed unlearned (seen 2026-12-04: 150 picks, judge at 10).
+            if not wait:
+                self.refit()
 
         if wait:
             work()

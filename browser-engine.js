@@ -190,8 +190,9 @@ function diversityReport(xs,E){const labels=histogram(xs,semantic),concepts=hist
  for(let i=0;i<xs.length;i++)for(let j=0;j<i;j++){const d=pairDistance(xs[i],xs[j]);for(const k of dimsKeys)totals[k]+=d[k];pairs++;if(nearDuplicate(d,E))duplicates++}
  const means=Object.fromEntries(dimsKeys.map(k=>[k,pairs?totals[k]/pairs:0]));return {count:xs.length,semanticClasses:Object.keys(labels).length,conceptClasses:Object.keys(concepts).length,semanticHistogram:labels,conceptHistogram:concepts,intentHistogram:intent,maxSemanticShare:maxShare(labels,xs.length),maxConceptShare:maxShare(concepts,xs.length),maxIntentShare:maxShare(intent,xs.length),dimensions:means,diversity:weighted(means,E),nearDuplicateRate:pairs?duplicates/pairs:0,pairCount:pairs}}
 function acrossReport(xs,archive,E){if(!archive.length)return {count:xs.length,referenceCount:0,meanNearestDistance:null,novelFraction:null};let sum=0,novel=0;for(const a of xs){let min=1,duplicate=false;for(const b of archive){const d=pairDistance(a,b);min=Math.min(min,weighted(d,E));if(nearDuplicate(d,E))duplicate=true}sum+=min;if(!duplicate)novel++}return {count:xs.length,referenceCount:archive.length,meanNearestDistance:xs.length?sum/xs.length:0,novelFraction:xs.length?novel/xs.length:0}}
+function singleObject(batch){return batch.length>0&&batch.every(x=>x.family===batch[0].family)} // COORD(jaden): one intended object, e.g. a template family
 function selectSurvivors(batch,n,E,archive=[]){const left=[...batch].sort((a,b)=>(b.score??0)-(a.score??0)||a.id.localeCompare(b.id)),out=[],labels={},concepts={};
- const semanticCap=Math.max(1,Math.floor(n*E.maxSemanticShare)),conceptCap=Math.max(1,Math.floor(n*E.maxConceptShare));
+ const one=singleObject(batch),semanticCap=one?Infinity:Math.max(1,Math.floor(n*E.maxSemanticShare)),conceptCap=one?Infinity:Math.max(1,Math.floor(n*E.maxConceptShare)); // COORD(jaden): label caps only when objects are mixed
  for(const a of batch){a.winner=false;a.selectionStatus="rejected"}
  const history=new Map();if(archive.length)for(const a of left){let min=1;for(const b of archive)min=Math.min(min,weighted(pairDistance(a,b),E));history.set(a,min)}
  while(left.length&&out.length<n){let best=-1,max=-Infinity;left.forEach((a,i)=>{if(a.score===null||a.score<E.minQuality||(recognitionRequired(E)&&semantic(a)==="unknown")||(labels[semantic(a)]||0)>=semanticCap||(concepts[concept(a)]||0)>=conceptCap)return;
@@ -201,9 +202,10 @@ function selectSurvivors(batch,n,E,archive=[]){const left=[...batch].sort((a,b)=
  }return out}
 function signature(a){return a.parts.map(p=>p.item.id+":"+p.p.map(x=>x.toFixed(2)).join(",")+":"+p.d.join(",")).join("|")}
 function evaluateCollection(batch,winners,target,E,archive){const population=diversityReport(batch,E),survivors=diversityReport(winners,E),across=acrossReport(winners,archive,E),populationAcross=acrossReport(batch,archive,E),failures=[];
- if(batch.length>1&&population.maxSemanticShare>E.maxPopulationShare)failures.push("Population semantic concentration");
- if(Object.values(survivors.semanticHistogram).some(n=>n>Math.max(1,Math.floor(target*E.maxSemanticShare))))failures.push("Survivor semantic quota exceeded");
- if(Object.values(survivors.conceptHistogram).some(n=>n>Math.max(1,Math.floor(target*E.maxConceptShare))))failures.push("Survivor conceptual quota exceeded");
+ const one=singleObject(batch); // COORD(jaden): label quotas only when objects are mixed (a one-object run is 100% one label by design; failing it cut T.inherit to 0 by generation 5)
+ if(!one&&batch.length>1&&population.maxSemanticShare>E.maxPopulationShare)failures.push("Population semantic concentration");
+ if(!one&&Object.values(survivors.semanticHistogram).some(n=>n>Math.max(1,Math.floor(target*E.maxSemanticShare))))failures.push("Survivor semantic quota exceeded");
+ if(!one&&Object.values(survivors.conceptHistogram).some(n=>n>Math.max(1,Math.floor(target*E.maxConceptShare))))failures.push("Survivor conceptual quota exceeded");
  if(population.diversity<E.minPopulationDiversity&&batch.length>1)failures.push("Population diversity below threshold");
  if(winners.length<target)failures.push("Survivor shortfall: "+winners.length+"/"+target);
  if(survivors.diversity<E.minSurvivorDiversity&&target>1)failures.push("Survivor diversity below threshold");
@@ -221,7 +223,8 @@ function adapt(o,batch,winners,g,target,archive,prior){
  if(prior?.audit?.baseline&&prior.before&&base.score<prior.audit.baseline.score-o.ME.regressionTolerance&&(!fixedReport.pass||fixedReport.survivors.diversity<(prior.fixedDiversity?.survivors.diversity??0)-o.ME.regressionTolerance)){
   o.R=clone(prior.before.R);o.T=clone(prior.before.T);o.E=clone(prior.before.E);changes.push("Rolled back previous R/T/E changes after observed cross-iteration audit and diversity regression. Not a controlled causal comparison.");
  }else{
- if(!report.pass){o.T.inherit=Math.max(0,o.T.inherit-rate*2);o.T.mutation=cap(o.T.mutation+rate);changes.push("Diversity failure: reduced survivor inheritance and increased mutation to favor exploration. "+report.failures.join("; "))}
+ if(!report.pass&&singleObject(batch))changes.push("Diversity failure in a one-object run: inheritance kept (survivors of one template are alike by design; cutting inheritance stopped evolution by generation 5). "+report.failures.join("; ")); // COORD(jaden)
+ else if(!report.pass){o.T.inherit=Math.max(0,o.T.inherit-rate*2);o.T.mutation=cap(o.T.mutation+rate);changes.push("Diversity failure: reduced survivor inheritance and increased mutation to favor exploration. "+report.failures.join("; "))}
  if(o.E.completeness>0&&winners.length&&avg("completeness")<.60&&o.R.maxParts<o.MR.maxPartsLimit){o.R.maxParts++;o.T.detail=cap(o.T.detail+rate);changes.push("R maxParts and T detail increased because completeness was weak.")}
  if(o.E.recognizability>0&&winners.length&&avg("recognizability")<.55){o.T.mutation=cap(o.T.mutation+rate);changes.push("T mutation increased because recognition was weak.")}
  const proposal=clone(o.E);if(proposal.completeness>0)proposal.completeness=cap(proposal.completeness+rate);if(!report.pass)proposal.diversity=cap(proposal.diversity+rate);

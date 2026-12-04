@@ -1,5 +1,32 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-04 night: the loop's DONE was premature; real closed-loop test, three fixes (Jaden's supervising agent)
+- The loop wrote `recog/DONE` after iteration 9. Checked, and two of its claims were wrong:
+  `hitl_e2e.py` step 4 never showed evolution following the judge (the hidden quantity FELL over
+  generations on every seed; it won only because generation 0 was already ranked by the judge), and
+  "the lab's loop needs CLIP, which cannot run headless" is false: CLIP runs headless on manticore,
+  36 candidates in 60 s. DONE removed.
+- New `recog/hitl_live.py`: the lab's REAL Run button with the CLIP judge, through a temp rating
+  server, a simulated rater (hidden rule: prefers taller sculptures) voting live; control = same seed
+  with no rating server. Generation 1 is identical in both arms, so only selection differs.
+- What it found, and the fixes:
+  1. `rating/server.py`: picks that arrived while a refit ran were never learned until the next vote
+     (150 picks, judge counted 10). Now it refits again after each fit if picks arrived meanwhile.
+  2. `browser-engine.js` (COORD(jaden)): survivors were capped at 25% per CLIP label = ONE teapot-looking
+     survivor in a 4-survivor teapot run, selecting against recognizability and the judge. In a run of one
+     object (every candidate the same family) the label and concept caps and quota failures are skipped.
+  3. Same, for the population label-concentration failure and for the diversity-failure reaction in
+     `adapt()`: a one-object run "failed" every generation and each failure cut T.inherit by 0.16, to 0 by
+     generation 5, so no child had a parent. In one-object runs inheritance is now kept. Mixed-object runs
+     behave exactly as before.
+- Result (5 seeds, teapot, pop 24, 4 survivors, 8 generations, criterion fixed before the run): steered
+  beat control on mean tallness over generations 2..8 on **5/5 seeds, +8% to +15%** (last generation
+  +3% to +26%). Inheritance 0.65 throughout. Judge: 81-87% held-out accuracy at 150 picks, weight 0.68-0.78.
+  CLIP names 84% of steered survivors as the object vs 100% in control (the simulated rater ignores
+  recognizability; expected cost).
+- Before the fixes, 3 seeds: steered won 1/3. Logs: /tmp/hitl_live_fixed*.log on manticore.
+- Next: real human picks. The loop is stopped; restart it only with a new brief.
+
 ## 2026-12-03 iteration 9 (new loop): leaf H2, proxies vs the real votes, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change: new `recog/h2_proxies.py` (read-only; `.venv/bin/python recog/h2_proxies.py`). 66 decisive votes, all 66 have both sculptures in
