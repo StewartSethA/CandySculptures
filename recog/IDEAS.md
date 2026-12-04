@@ -111,7 +111,7 @@ first, reuse them, and find out by running them what really works.
   Read that report at the start of every iteration. A change with at least 10 votes and
   under 40% wins gets reverted even if Sol liked it; note it on its leaf. Never wait for
   votes: Jaden votes when he feels like it.
-- [ ] **H3 the judge's weight follows the evidence.** Today the learned judge's score is
+- [x] **H3 (iteration 7 kept: `judgeWeight` in human-link.js, 0.3 to 0.9 by accuracy and votes, floor-gated; hitl_e2e ALL PASS)** the judge's weight follows the evidence.** Today the learned judge's score is
   blended into the lab score with a fixed weight (`E.human`, 0.3) once it beats the lab
   score on held-out votes. Change that: among candidates that pass the recognizability
   floor, rank by the learned judge with a weight that grows with its held-out accuracy
