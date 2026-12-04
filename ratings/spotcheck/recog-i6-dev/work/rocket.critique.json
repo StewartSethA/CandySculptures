@@ -1,0 +1,170 @@
+[
+ {
+  "round": 0,
+  "guess": "Rocket ship",
+  "verdict": "named",
+  "problems": [
+   "seen: A tall white cylinder with a red cone nose, a small blue porthole disc, red blobs on the side, red fin panels near the bottom, a dark nozzle and an orange flame cone under it. It reads as a rocket."
+  ],
+  "plan": {
+   "name": "rocket",
+   "parts": [
+    {
+     "what": "fuselage",
+     "parent": -1,
+     "dims": [
+      50.0,
+      50.0,
+      170.0
+     ],
+     "shape": "cylinder",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "nose cone",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      50.0,
+      50.0,
+      70.0
+     ],
+     "shape": "cone",
+     "color": "#d62828"
+    },
+    {
+     "what": "window",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.35
+     ],
+     "dims": [
+      6.0,
+      30.0,
+      30.0
+     ],
+     "shape": "disc",
+     "color": "#4aa3df"
+    },
+    {
+     "what": "red band",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      6.0,
+      48.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#d62828"
+    },
+    {
+     "what": "fin left",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      -0.8
+     ],
+     "dims": [
+      45.0,
+      6.0,
+      60.0
+     ],
+     "shape": "sheet",
+     "color": "#d62828"
+    },
+    {
+     "what": "fin right",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      -0.8
+     ],
+     "dims": [
+      45.0,
+      6.0,
+      60.0
+     ],
+     "shape": "sheet",
+     "color": "#d62828"
+    },
+    {
+     "what": "fin front",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.85
+     ],
+     "dims": [
+      40.0,
+      6.0,
+      60.0
+     ],
+     "shape": "sheet",
+     "color": "#d62828"
+    },
+    {
+     "what": "fin back",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      -0.85
+     ],
+     "dims": [
+      40.0,
+      6.0,
+      60.0
+     ],
+     "shape": "sheet",
+     "color": "#d62828"
+    },
+    {
+     "what": "engine nozzle",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      34.0,
+      34.0,
+      30.0
+     ],
+     "shape": "cone",
+     "color": "#555555"
+    },
+    {
+     "what": "flame",
+     "parent": 8,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      26.0,
+      26.0,
+      45.0
+     ],
+     "shape": "cone",
+     "color": "#ff9f1c"
+    }
+   ]
+  }
+ }
+]

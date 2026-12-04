@@ -1,0 +1,325 @@
+[
+ {
+  "round": 0,
+  "guess": "Sailing ship (a boat with a mast, sails and a red flag)",
+  "verdict": "not named",
+  "problems": [
+   "seen: A chunky brown hull made of three barrel-like rounded pieces with a ball-shaped bow. There is one thick dark-red mast and a red blob on top. Two white rectangular sheets sit on either side of the mast, and a blue stripe runs along each side of the hull. The sails read as loose panels beside the mast, not as sails.",
+   "The hull is three fat barrel-like lumps with a round, ball-like bow. It looks like a log raft or a pile of rolls, not a sleek boat hull.",
+   "The two sails are tall rectangles standing apart from the mast, one in front and one behind. They read as billboards, not sails.",
+   "The red flag is a rounded blob on top of the mast. It does not read as a flag or pennant.",
+   "The brown hull, blue stripes and tiny rudder give a tall-ship or pirate-ship feel, not a small sailboat.",
+   "The mast is very tall compared to the hull, and the hull is blunt at both ends."
+  ],
+  "plan": {
+   "name": "sailboat",
+   "parts": [
+    {
+     "what": "hull",
+     "parent": -1,
+     "dims": [
+      160.0,
+      55.0,
+      35.0
+     ],
+     "shape": "rounded",
+     "color": "#8b4a2b"
+    },
+    {
+     "what": "bow",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      40.0,
+      40.0,
+      35.0
+     ],
+     "shape": "cone",
+     "color": "#8b4a2b"
+    },
+    {
+     "what": "mast",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      150.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "main sail",
+     "parent": 2,
+     "face": "-x",
+     "at": [
+      0,
+      0.1
+     ],
+     "dims": [
+      60.0,
+      6.0,
+      120.0
+     ],
+     "shape": "sheet",
+     "color": "#ffffff"
+    },
+    {
+     "what": "front sail",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      45.0,
+      6.0,
+      95.0
+     ],
+     "shape": "sheet",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "flag",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      22.0,
+      6.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#e02020"
+    },
+    {
+     "what": "keel stripe",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      130.0,
+      6.0,
+      10.0
+     ],
+     "shape": "sheet",
+     "color": "#2060c0"
+    },
+    {
+     "what": "keel stripe other side",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      130.0,
+      6.0,
+      10.0
+     ],
+     "shape": "sheet",
+     "color": "#2060c0"
+    },
+    {
+     "what": "rudder",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      20.0,
+      6.0,
+      30.0
+     ],
+     "shape": "sheet",
+     "color": "#5a3a20"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "You've hit your 5-hour limit \u00b7 resets 9:50pm (America/Denver) \u00b7 out of usage credits",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "sailboat",
+   "parts": [
+    {
+     "what": "hull",
+     "parent": -1,
+     "dims": [
+      170.0,
+      55.0,
+      30.0
+     ],
+     "shape": "rounded",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "bow",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      45.0,
+      40.0,
+      30.0
+     ],
+     "shape": "cone",
+     "color": "#f2f2f2"
+    },
+    {
+     "what": "deck",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      140.0,
+      45.0,
+      6.0
+     ],
+     "shape": "box",
+     "color": "#b07a45"
+    },
+    {
+     "what": "mast",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0.1,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      170.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "main sail",
+     "parent": 3,
+     "face": "-x",
+     "at": [
+      0,
+      -0.1
+     ],
+     "dims": [
+      75.0,
+      6.0,
+      125.0
+     ],
+     "shape": "sheet",
+     "color": "#ffffff"
+    },
+    {
+     "what": "jib sail",
+     "parent": 3,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      55.0,
+      6.0,
+      100.0
+     ],
+     "shape": "sheet",
+     "color": "#fafafa"
+    },
+    {
+     "what": "flag",
+     "parent": 3,
+     "face": "-x",
+     "at": [
+      0,
+      0.95
+     ],
+     "dims": [
+      32.0,
+      6.0,
+      20.0
+     ],
+     "shape": "sheet",
+     "color": "#e02020"
+    },
+    {
+     "what": "hull stripe left",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      150.0,
+      6.0,
+      12.0
+     ],
+     "shape": "sheet",
+     "color": "#2060c0"
+    },
+    {
+     "what": "hull stripe right",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      150.0,
+      6.0,
+      12.0
+     ],
+     "shape": "sheet",
+     "color": "#2060c0"
+    },
+    {
+     "what": "rudder",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      -0.3
+     ],
+     "dims": [
+      20.0,
+      6.0,
+      28.0
+     ],
+     "shape": "sheet",
+     "color": "#5a3a20"
+    }
+   ]
+  }
+ }
+]

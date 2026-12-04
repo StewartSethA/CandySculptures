@@ -1,0 +1,192 @@
+{
+ "name": "dog",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    130.0,
+    55.0,
+    50.0
+   ],
+   "shape": "rounded",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "neck",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    30.0,
+    35.0,
+    40.0
+   ],
+   "shape": "rounded",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "head",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0.3,
+    0
+   ],
+   "dims": [
+    70.0,
+    55.0,
+    50.0
+   ],
+   "shape": "rounded",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "snout",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    -0.3
+   ],
+   "dims": [
+    38.0,
+    32.0,
+    28.0
+   ],
+   "shape": "rounded",
+   "color": "#e8c9a0"
+  },
+  {
+   "what": "nose",
+   "parent": 3,
+   "face": "+x",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    18.0,
+    18.0,
+    18.0
+   ],
+   "shape": "ball",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "left ear",
+   "parent": 2,
+   "face": "+y",
+   "at": [
+    -0.3,
+    0.2
+   ],
+   "dims": [
+    24.0,
+    6.0,
+    45.0
+   ],
+   "shape": "sheet",
+   "color": "#4a2c14"
+  },
+  {
+   "what": "right ear",
+   "parent": 2,
+   "face": "-y",
+   "at": [
+    -0.3,
+    0.2
+   ],
+   "dims": [
+    24.0,
+    6.0,
+    45.0
+   ],
+   "shape": "sheet",
+   "color": "#4a2c14"
+  },
+  {
+   "what": "front left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.75,
+    0.7
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    65.0
+   ],
+   "shape": "cylinder",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "front right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.75,
+    -0.7
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    65.0
+   ],
+   "shape": "cylinder",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "back left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.75,
+    0.7
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    65.0
+   ],
+   "shape": "cylinder",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "back right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.75,
+    -0.7
+   ],
+   "dims": [
+    20.0,
+    20.0,
+    65.0
+   ],
+   "shape": "cylinder",
+   "color": "#8b5a2b"
+  },
+  {
+   "what": "tail",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    45.0,
+    12.0,
+    12.0
+   ],
+   "shape": "stick",
+   "color": "#8b5a2b"
+  }
+ ]
+}

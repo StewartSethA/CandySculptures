@@ -1,0 +1,214 @@
+[
+ {
+  "round": 0,
+  "guess": "Christmas tree (pine tree with a star-like ornament on top)",
+  "verdict": "not named",
+  "problems": [
+   "seen: A tree with a short brown trunk and three stacked green rounded tiers narrowing upward to a pointed top. A small turquoise lump sits on the tip, with a yellow ball above it. The turquoise lump and yellow ball read as a tree-topper ornament. The tree has 1 trunk, 3 tiers, 1 tip piece and 1 ball.",
+   "The yellow ball on top, with the odd turquoise tip beneath it, reads as a star or ornament. That makes it a decorated Christmas tree rather than a plain pine tree.",
+   "The tip cone rendered as a cyan lump, which looks like an unrelated object and breaks the tree silhouette.",
+   "The tiers are wide and dome-like with little taper, and there are only 3 of them. A pine needs a tall, narrow, spiky conifer silhouette with several layered tiers.",
+   "The tiers are fused into a squat mass and the trunk is hidden. Proportions are stubby, not tall and conical."
+  ],
+  "plan": {
+   "name": "pine tree",
+   "parts": [
+    {
+     "what": "trunk",
+     "parent": -1,
+     "dims": [
+      30.0,
+      30.0,
+      80.0
+     ],
+     "shape": "cylinder",
+     "color": "#6b4423"
+    },
+    {
+     "what": "bottom tier",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      150.0,
+      150.0,
+      50.0
+     ],
+     "shape": "cone",
+     "color": "#1f6b34"
+    },
+    {
+     "what": "middle tier",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      110.0,
+      110.0,
+      50.0
+     ],
+     "shape": "cone",
+     "color": "#257a3c"
+    },
+    {
+     "what": "upper tier",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      70.0,
+      70.0,
+      45.0
+     ],
+     "shape": "cone",
+     "color": "#2c8a45"
+    },
+    {
+     "what": "top tip",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      30.0,
+      35.0
+     ],
+     "shape": "cone",
+     "color": "#349a4f"
+    },
+    {
+     "what": "star",
+     "parent": 4,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      22.0,
+      22.0,
+      22.0
+     ],
+     "shape": "ball",
+     "color": "#f2c230"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "Pine tree (evergreen conifer with a blue ornament on top)",
+  "verdict": "named",
+  "problems": [
+   "seen: A tree built from four stacked green cones of decreasing size, with a short brown trunk and a small blue ball on top. The viewer called it a pine tree, so the blue ornament did not stop it from reading as one."
+  ],
+  "plan": {
+   "name": "pine tree",
+   "parts": [
+    {
+     "what": "trunk",
+     "parent": -1,
+     "dims": [
+      26.0,
+      26.0,
+      80.0
+     ],
+     "shape": "cylinder",
+     "color": "#6b4423"
+    },
+    {
+     "what": "bottom tier",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      150.0,
+      150.0,
+      55.0
+     ],
+     "shape": "cone",
+     "color": "#1d5c2e"
+    },
+    {
+     "what": "lower-middle tier",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      118.0,
+      118.0,
+      50.0
+     ],
+     "shape": "cone",
+     "color": "#226834"
+    },
+    {
+     "what": "upper-middle tier",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      86.0,
+      86.0,
+      48.0
+     ],
+     "shape": "cone",
+     "color": "#287538"
+    },
+    {
+     "what": "upper tier",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      56.0,
+      56.0,
+      46.0
+     ],
+     "shape": "cone",
+     "color": "#2e8240"
+    },
+    {
+     "what": "top spire",
+     "parent": 4,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      30.0,
+      50.0
+     ],
+     "shape": "cone",
+     "color": "#348f48"
+    }
+   ]
+  }
+ }
+]

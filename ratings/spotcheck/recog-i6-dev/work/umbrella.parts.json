@@ -1,0 +1,251 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0845660729132074,
+  "cost": 5.01,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     43.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -96
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     -164.5
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     50.800000000000004,
+     0,
+     -96
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1135574954248573,
+  "cost": 4.6899999999999995,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     46.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     0,
+     0,
+     -120
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     0,
+     -214
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     17.6,
+     0,
+     -189.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.1135574954248573,
+  "cost": 4.6899999999999995,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     46.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     0,
+     0,
+     -120
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c150",
+    "name": "Smarties giant \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     0,
+     -214
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c161",
+    "name": "Tootsie Roll lime \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     17.6,
+     0,
+     -189.5
+    ]
+   }
+  ]
+ }
+]

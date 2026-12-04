@@ -1,5 +1,32 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 6: vision self-critique in render.py (CUT OFF by the usage limit; numbers provisional)
+Written by Jaden's supervising agent from the files iteration 6 left behind; the iteration
+itself ran out of quota before logging or committing.
+- Change: `recog/render.py --rounds N` (default 2). After assembly Sonnet names the best render
+  blind; a critic that knows the name inventories the render and, when the blind answer
+  misses, revises the plan (part counts, faces, proportions, missing defining parts), which
+  is reassembled. First plan whose blind answer the critic accepts is kept, else the last.
+  `--work` now keeps `<slug>.plan0.json` (first draft), `.plan.json` (final), `.critique.json`.
+- Numbers (Sol, two-stage, 30 renders each; `recog-i6`, `recog-i6-dev`):
+  families 83% open (iteration 5: 83%), dev **73%** open (iteration 5: 60%), forced 100% both.
+  **Do not trust the comparison**: the critique pass hit the usage limit partway. 10 of the
+  30 critique logs end in a limit error (families: abstract sculpture, bridge, butterfly,
+  dog, sailboat, truck; dev: bicycle, fish, guitar, teapot), so those names kept a first or
+  half-revised plan. The critic's real effect is unmeasured: leaf M1 in `IDEAS.md`.
+- What Sol said on the misses: coffee mug "lidded mug" x2, pine tree "Christmas tree" x2,
+  tower "lighthouse" x2 (all scoring or near misses), bicycle "exercise bike" x2, teapot
+  "blue submarine" x2, one dog "horse", abstract sculpture "nothing recognizable".
+- Afterwards (supervisor, same evening):
+  - The loop then burned iterations 7 to 40 in 40 minutes on limit errors, because
+    `loop.sh` did not recognise "You've hit your 5-hour limit". Fixed: a limit hit naps 15
+    minutes and repeats the same iteration; three fast failures stop the loop.
+  - Twelve "held-out 0%" lines were removed from VALIDATION.log: they scored stub plans
+    rendered while the planner was refused. `render.py` now exits 75 ("QUOTA") instead of
+    treating a limit message as a plan or a guess, and the validator logs nothing then.
+  - The iterating agent is now Sonnet, and `recog/IDEAS.md` holds the tree of things to try.
+- Next: leaf M1 (clean critic on/off measurement), then follow `IDEAS.md`'s order of play.
+
 ## 2026-12-03 iteration 5: big round parts (no grids of round things, axial orientation, round candies, dome mesh)
 - Sync: nothing new on `main` from Seth. VALIDATION.log unchanged (last: held-out 47% FAIL).
 - Change (all aimed at iteration 4's finding that round/tapered bulk parts became grids of small copies):

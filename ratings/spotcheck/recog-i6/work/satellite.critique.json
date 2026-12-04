@@ -1,0 +1,154 @@
+[
+ {
+  "round": 0,
+  "guess": "Satellite (a spacecraft with solar panels and an antenna)",
+  "verdict": "named",
+  "problems": [
+   "seen: A gold cube-shaped bus with two large flat blue solar panels, one on each side. A white dome dish sits on top with a thin rod rising from it. A thin pinkish rod hangs below the bus. A dark cylindrical sensor points out of the front."
+  ],
+  "plan": {
+   "name": "satellite",
+   "parts": [
+    {
+     "what": "main bus body",
+     "parent": -1,
+     "dims": [
+      90.0,
+      90.0,
+      90.0
+     ],
+     "shape": "box",
+     "color": "#d4a62a"
+    },
+    {
+     "what": "left solar boom",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      50.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "right solar boom",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      50.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "left solar panel",
+     "parent": 1,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      100.0,
+      6.0,
+      200.0
+     ],
+     "shape": "sheet",
+     "color": "#1f3a8a"
+    },
+    {
+     "what": "right solar panel",
+     "parent": 2,
+     "face": "-y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      100.0,
+      6.0,
+      200.0
+     ],
+     "shape": "sheet",
+     "color": "#1f3a8a"
+    },
+    {
+     "what": "antenna dish",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      48.0,
+      48.0,
+      24.0
+     ],
+     "shape": "cone",
+     "color": "#e8e8e8"
+    },
+    {
+     "what": "antenna mast",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      60.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "front sensor",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      40.0,
+      40.0
+     ],
+     "shape": "cylinder",
+     "color": "#303030"
+    },
+    {
+     "what": "top antenna rod",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      8.0,
+      8.0,
+      70.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    }
+   ]
+  }
+ }
+]

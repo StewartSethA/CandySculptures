@@ -1,0 +1,160 @@
+{
+ "name": "fish",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    150.0,
+    40.0,
+    70.0
+   ],
+   "shape": "rounded",
+   "color": "#f28c28"
+  },
+  {
+   "what": "head snout",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    36.0,
+    50.0
+   ],
+   "shape": "rounded",
+   "color": "#f28c28"
+  },
+  {
+   "what": "tail stalk",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    20.0,
+    30.0
+   ],
+   "shape": "rounded",
+   "color": "#f28c28"
+  },
+  {
+   "what": "upper tail fin",
+   "parent": 1,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#d9541e"
+  },
+  {
+   "what": "tail fin",
+   "parent": 2,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    6.0,
+    10.0,
+    70.0
+   ],
+   "shape": "sheet",
+   "color": "#d9541e"
+  },
+  {
+   "what": "dorsal fin",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    70.0,
+    6.0,
+    35.0
+   ],
+   "shape": "sheet",
+   "color": "#d9541e"
+  },
+  {
+   "what": "belly fin",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.1,
+    0
+   ],
+   "dims": [
+    40.0,
+    6.0,
+    28.0
+   ],
+   "shape": "sheet",
+   "color": "#d9541e"
+  },
+  {
+   "what": "left eye",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.7,
+    0.35
+   ],
+   "dims": [
+    22.0,
+    6.0,
+    22.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "right eye",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.7,
+    0.35
+   ],
+   "dims": [
+    22.0,
+    6.0,
+    22.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "left side fin",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.1,
+    -0.3
+   ],
+   "dims": [
+    35.0,
+    6.0,
+    25.0
+   ],
+   "shape": "sheet",
+   "color": "#d9541e"
+  }
+ ]
+}

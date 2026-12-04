@@ -1,0 +1,128 @@
+{
+ "name": "abstract sculpture",
+ "parts": [
+  {
+   "what": "base slab",
+   "parent": -1,
+   "dims": [
+    150.0,
+    100.0,
+    25.0
+   ],
+   "shape": "box",
+   "color": "#2b2b2b"
+  },
+  {
+   "what": "tall red pillar",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.5,
+    -0.3
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    130.0
+   ],
+   "shape": "box",
+   "color": "#d62828"
+  },
+  {
+   "what": "blue ball",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    50.0,
+    50.0,
+    50.0
+   ],
+   "shape": "ball",
+   "color": "#1d4ed8"
+  },
+  {
+   "what": "yellow cone",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.5,
+    0.4
+   ],
+   "dims": [
+    45.0,
+    45.0,
+    90.0
+   ],
+   "shape": "cone",
+   "color": "#fcbf49"
+  },
+  {
+   "what": "green sheet",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    6.0,
+    70.0,
+    90.0
+   ],
+   "shape": "sheet",
+   "color": "#2a9d8f"
+  },
+  {
+   "what": "orange rod",
+   "parent": 3,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    100.0
+   ],
+   "shape": "stick",
+   "color": "#f77f00"
+  },
+  {
+   "what": "pink disc",
+   "parent": 5,
+   "face": "+y",
+   "at": [
+    0,
+    0.6
+   ],
+   "dims": [
+    40.0,
+    8.0,
+    40.0
+   ],
+   "shape": "disc",
+   "color": "#ff5d8f"
+  },
+  {
+   "what": "purple ring cookie",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    35.0,
+    35.0,
+    8.0
+   ],
+   "shape": "disc",
+   "color": "#7b2cbf"
+  }
+ ]
+}

@@ -1,0 +1,941 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.4471942996281202,
+  "cost": 13.78,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     -33,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     -11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     33,
+     49.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     69,
+     0,
+     50
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     108.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     108.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     111.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     111.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     74.75,
+     52.5,
+     -12
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     74.75,
+     -52.5,
+     -12
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -63.25,
+     52.5,
+     -12
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -63.25,
+     -52.5,
+     -12
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.48357536521445976,
+  "cost": 12.979999999999995,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     -33,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     -11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c232",
+    "name": "Swedish Fish red \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -46,
+     33,
+     49.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c469",
+    "name": "Jawbreaker 3-inch blue \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     69,
+     0,
+     50
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     108.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     108.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     111.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     111.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     74.75,
+     52.5,
+     -12
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     74.75,
+     -52.5,
+     -12
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -63.25,
+     52.5,
+     -12
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -63.25,
+     -52.5,
+     -12
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.5595555090324407,
+  "cost": 8.15,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     -2
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     2
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     -2
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     2
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     6
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -50,
+     -33,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -50,
+     -11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -50,
+     11,
+     49.5
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     145,
+     22,
+     75
+    ],
+    "p": [
+     -50,
+     33,
+     49.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c475",
+    "name": "Jawbreaker 3-inch purple \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     75,
+     0,
+     50
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     114.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     117.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     117.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     120.5,
+     -15,
+     65.2
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     120.5,
+     15,
+     65.2
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     81.25,
+     36,
+     -12
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     81.25,
+     -36,
+     -12
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -68.75,
+     36,
+     -12
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -68.75,
+     -36,
+     -12
+    ]
+   }
+  ]
+ }
+]

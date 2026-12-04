@@ -1,0 +1,530 @@
+[
+ {
+  "round": 0,
+  "guess": "Kick scooter (push scooter)",
+  "verdict": "not named",
+  "problems": [
+   "seen: A low red bar with four fat black discs clustered at its ends (two at the front, two at the back). Two tall silver posts rise from it. One carries a brown saddle. The other carries a long black horizontal T-bar. A grey disc with a small green block sits mid-frame. It reads as a standing kick scooter or a Segway-style cart.",
+   "Wheels are doubled left and right, so there are four fat wheels. A bicycle shows one wheel at each end in side view, so this reads as a cart or scooter.",
+   "The wheels are tiny and squat next to the long, thin red bar. The wheelbase is too long for the wheel size. A deck-like bar with wheels at its ends reads as a scooter.",
+   "The frame is a single bar with two vertical posts. There is no triangle or top tube, so it looks like a scooter deck with a handlebar stem.",
+   "The handlebar stem is tall and straight and the bar is very wide (75 mm), which looks like a scooter T-bar.",
+   "The chainring and pedal are small and sit off to one side, so they are hardly noticeable."
+  ],
+  "plan": {
+   "name": "bicycle",
+   "parts": [
+    {
+     "what": "frame bar",
+     "parent": -1,
+     "dims": [
+      150.0,
+      14.0,
+      14.0
+     ],
+     "shape": "stick",
+     "color": "#d62828"
+    },
+    {
+     "what": "front left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0.8,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "front right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0.8,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "back left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.8,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "back right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.8,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "seat post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.45,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      55.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "saddle",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      45.0,
+      22.0,
+      10.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "handlebar stem",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.8,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      65.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "handlebar",
+     "parent": 7,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      75.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "chainring",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      34.0,
+      6.0,
+      34.0
+     ],
+     "shape": "disc",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "pedal",
+     "parent": 9,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      8.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#222222"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "A small tricycle (a ride-on toy with a seat post and handlebar)",
+  "verdict": "not named",
+  "problems": [
+   "seen: A red horizontal bar with a black disc wheel at each end, a tall silver post topped by a brown saddle, a shorter silver stem with a black crossbar handlebar, and a small grey chainring with a green pedal at mid-frame. The red top tube floats beside the seat post and does not reach the stem. The two wheels are small for such a long frame, and the handlebar sits well below the saddle, so it reads as a small ride-on toy.",
+   "The frame bar is too long for the wheel size (about 158 mm wheelbase against 48 mm wheels), so the wheels look tiny and the shape reads as a low toy trike.",
+   "The red top tube is glued off-centre on the seat post and is too long, so it floats in the air and never links the saddle to the handlebar stem. No diamond frame is visible.",
+   "The handlebar stem is much shorter than the seat post, so the handlebars sit low like a toy. A bicycle has handlebars near saddle height.",
+   "The seat post is bare and tall, and the saddle is a thick block. This adds to the ride-on-toy look.",
+   "The chainring and pedal are small and hard to read, but they are fine as a detail."
+  ],
+  "plan": {
+   "name": "bicycle",
+   "parts": [
+    {
+     "what": "frame bar",
+     "parent": -1,
+     "dims": [
+      110.0,
+      14.0,
+      14.0
+     ],
+     "shape": "stick",
+     "color": "#d62828"
+    },
+    {
+     "what": "front wheel",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "back wheel",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      48.0,
+      8.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "seat post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.45,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      55.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "saddle",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      45.0,
+      22.0,
+      10.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "handlebar stem",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.9,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      45.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "handlebar",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      60.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "top tube",
+     "parent": 3,
+     "face": "+x",
+     "at": [
+      0,
+      0.4
+     ],
+     "dims": [
+      64.0,
+      10.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#d62828"
+    },
+    {
+     "what": "chainring",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.3,
+      0
+     ],
+     "dims": [
+      34.0,
+      6.0,
+      34.0
+     ],
+     "shape": "disc",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "pedal",
+     "parent": 8,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      8.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#222222"
+    }
+   ]
+  }
+ },
+ {
+  "round": 2,
+  "guess": "You've hit your 5-hour limit \u00b7 resets 9:50pm (America/Denver) \u00b7 out of usage credits",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "bicycle",
+   "parts": [
+    {
+     "what": "frame bar",
+     "parent": -1,
+     "dims": [
+      80.0,
+      14.0,
+      14.0
+     ],
+     "shape": "stick",
+     "color": "#d62828"
+    },
+    {
+     "what": "front wheel",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      48.0,
+      6.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "back wheel",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      48.0,
+      6.0,
+      48.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "seat post",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.45,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      50.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "saddle",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      40.0,
+      18.0,
+      8.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "handlebar stem",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.9,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      55.0
+     ],
+     "shape": "stick",
+     "color": "#c0c0c0"
+    },
+    {
+     "what": "handlebar",
+     "parent": 5,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      60.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#222222"
+    },
+    {
+     "what": "top tube",
+     "parent": 3,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      44.0,
+      10.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#d62828"
+    },
+    {
+     "what": "chainring",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.3,
+      0
+     ],
+     "dims": [
+      34.0,
+      6.0,
+      34.0
+     ],
+     "shape": "disc",
+     "color": "#9a9a9a"
+    },
+    {
+     "what": "pedal",
+     "parent": 8,
+     "face": "+y",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      8.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#222222"
+    }
+   ]
+  }
+ }
+]

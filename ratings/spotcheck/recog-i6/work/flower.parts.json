@@ -1,0 +1,641 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8668646004616105,
+  "cost": 11.774999999999999,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c521",
+    "name": "Candy melts molded dome brown \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     100,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -100,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     0,
+     -383.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     0,
+     -305.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     0,
+     -227.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     0,
+     -149.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     0,
+     -71.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     13.5,
+     -300.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     13.5,
+     -271.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     18.5,
+     -300.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     18.5,
+     -271.5
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -18.5,
+     -183.5
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -18.5,
+     -154.5
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -13.5,
+     -183.5
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -13.5,
+     -154.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8811351316164583,
+  "cost": 7.465000000000002,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c522",
+    "name": "Candy melts molded dome brown small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     67.5,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -67.5,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     -269
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     -169
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     -69
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     13,
+     -214
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     18,
+     -214
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -18,
+     -124
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -13,
+     -124
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8814154763186817,
+  "cost": 7.25,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c522",
+    "name": "Candy melts molded dome brown small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     67.5,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -67.5,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -209.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -82.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     7.5,
+     -184.1
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     12.5,
+     -184.1
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -12.5,
+     -107.9
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -7.5,
+     -107.9
+    ]
+   }
+  ]
+ }
+]

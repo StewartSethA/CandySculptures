@@ -1,0 +1,170 @@
+[
+ {
+  "round": 0,
+  "guess": "Castle tower with a red conical roof and a flag on top",
+  "verdict": "named",
+  "problems": [
+   "seen: A tall, pale grey-beige square tower on a green square base. A thin grey battlement ring sits on top, with a red cone roof above it. A tan pole rises from the cone and carries a small yellow flag. There are two dark oval windows on each visible face, and a dark door at the bottom of the front face in the right view."
+  ],
+  "plan": {
+   "name": "tower",
+   "parts": [
+    {
+     "what": "tower shaft",
+     "parent": -1,
+     "dims": [
+      70.0,
+      70.0,
+      150.0
+     ],
+     "shape": "box",
+     "color": "#b0b0b8"
+    },
+    {
+     "what": "battlement platform",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      90.0,
+      90.0,
+      20.0
+     ],
+     "shape": "box",
+     "color": "#8e8e98"
+    },
+    {
+     "what": "conical roof",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      80.0,
+      80.0,
+      75.0
+     ],
+     "shape": "cone",
+     "color": "#c8312b"
+    },
+    {
+     "what": "flag pole",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      70.0
+     ],
+     "shape": "stick",
+     "color": "#e8e0c8"
+    },
+    {
+     "what": "flag",
+     "parent": 3,
+     "face": "+y",
+     "at": [
+      0,
+      0.6
+     ],
+     "dims": [
+      32.0,
+      6.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#f2c230"
+    },
+    {
+     "what": "door",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.7
+     ],
+     "dims": [
+      6.0,
+      28.0,
+      45.0
+     ],
+     "shape": "rounded",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "front window",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.35
+     ],
+     "dims": [
+      6.0,
+      20.0,
+      28.0
+     ],
+     "shape": "sheet",
+     "color": "#2a2f4a"
+    },
+    {
+     "what": "left window",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0,
+      0.35
+     ],
+     "dims": [
+      20.0,
+      6.0,
+      28.0
+     ],
+     "shape": "sheet",
+     "color": "#2a2f4a"
+    },
+    {
+     "what": "right window",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0,
+      0.35
+     ],
+     "dims": [
+      20.0,
+      6.0,
+      28.0
+     ],
+     "shape": "sheet",
+     "color": "#2a2f4a"
+    },
+    {
+     "what": "base",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      100.0,
+      100.0,
+      15.0
+     ],
+     "shape": "box",
+     "color": "#7a7a84"
+    }
+   ]
+  }
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "round": 0,
+  "guess": "Giraffe",
+  "verdict": "named",
+  "problems": [
+   "seen: A giraffe made of orange-gold rounded pieces: an oval body, two stacked vertical neck segments, a small head with a dark-brown horn pair, and a snout and ears. It stands on four tall yellow legs and has a dark brown tail stub. The long neck and tall legs give it the giraffe silhouette."
+  ],
+  "plan": {
+   "name": "giraffe",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      110.0,
+      50.0,
+      60.0
+     ],
+     "shape": "rounded",
+     "color": "#e0a040"
+    },
+    {
+     "what": "neck",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.7,
+      0
+     ],
+     "dims": [
+      25.0,
+      25.0,
+      120.0
+     ],
+     "shape": "rounded",
+     "color": "#e0a040"
+    },
+    {
+     "what": "head",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0.4,
+      0
+     ],
+     "dims": [
+      50.0,
+      30.0,
+      28.0
+     ],
+     "shape": "rounded",
+     "color": "#e0a040"
+    },
+    {
+     "what": "snout",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      -0.2
+     ],
+     "dims": [
+      22.0,
+      24.0,
+      20.0
+     ],
+     "shape": "rounded",
+     "color": "#c88a3a"
+    },
+    {
+     "what": "left horn",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      -0.2,
+      0.5
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      25.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "right horn",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      -0.2,
+      -0.5
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      25.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "left ear",
+     "parent": 2,
+     "face": "+y",
+     "at": [
+      -0.7,
+      0.3
+     ],
+     "dims": [
+      22.0,
+      6.0,
+      14.0
+     ],
+     "shape": "sheet",
+     "color": "#c88a3a"
+    },
+    {
+     "what": "right ear",
+     "parent": 2,
+     "face": "-y",
+     "at": [
+      -0.7,
+      0.3
+     ],
+     "dims": [
+      22.0,
+      6.0,
+      14.0
+     ],
+     "shape": "sheet",
+     "color": "#c88a3a"
+    },
+    {
+     "what": "front left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      0.7
+     ],
+     "dims": [
+      14.0,
+      14.0,
+      110.0
+     ],
+     "shape": "stick",
+     "color": "#e0a040"
+    },
+    {
+     "what": "front right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      -0.7
+     ],
+     "dims": [
+      14.0,
+      14.0,
+      110.0
+     ],
+     "shape": "stick",
+     "color": "#e0a040"
+    },
+    {
+     "what": "back left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      0.7
+     ],
+     "dims": [
+      14.0,
+      14.0,
+      110.0
+     ],
+     "shape": "stick",
+     "color": "#e0a040"
+    },
+    {
+     "what": "back right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      -0.7
+     ],
+     "dims": [
+      14.0,
+      14.0,
+      110.0
+     ],
+     "shape": "stick",
+     "color": "#e0a040"
+    },
+    {
+     "what": "tail",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      8.0,
+      8.0,
+      50.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    }
+   ]
+  }
+ }
+]

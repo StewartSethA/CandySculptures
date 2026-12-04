@@ -1,0 +1,1226 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6607257674858011,
+  "cost": 24.879999999999974,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -120,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     120,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     95,
+     90,
+     90
+    ],
+    "p": [
+     227.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     104,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     130,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     95,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     185,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     95,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     -185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     -95,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     -185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     -95,
+     -30
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -153,
+     0,
+     95
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -153,
+     95,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -153,
+     -95,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     2.599999999999998,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     12.599999999999998,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     22.599999999999998,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     32.599999999999994,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     42.599999999999994,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     52.599999999999994,
+     158,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     2.599999999999998,
+     -122,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     12.599999999999998,
+     -122,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     22.599999999999998,
+     -122,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     32.599999999999994,
+     -122,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     42.599999999999994,
+     -122,
+     -51.5
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     40,
+     31
+    ],
+    "p": [
+     52.599999999999994,
+     -122,
+     -51.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7061470511153219,
+  "cost": 23.44999999999998,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     -120,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     120,
+     100,
+     100
+    ],
+    "p": [
+     120,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c479",
+    "name": "Hershey's Kisses giant red foil \u2014 single giant kiss",
+    "d": [
+     95,
+     90,
+     90
+    ],
+    "p": [
+     227.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     104,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     130,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     95,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     185,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     95,
+     -30
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     -185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     -22,
+     -95,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     -185,
+     -30
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c016",
+    "name": "Kit Kat dark chocolate \u2014 standard",
+    "d": [
+     62,
+     90,
+     12
+    ],
+    "p": [
+     40,
+     -95,
+     -30
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c020",
+    "name": "Kit Kat duos mint dark \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -153,
+     0,
+     95
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -153,
+     72.5,
+     0
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -153,
+     117.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -153,
+     -117.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     -153,
+     -72.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     13.599999999999998,
+     158,
+     -52
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     41.599999999999994,
+     158,
+     -52
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     13.599999999999998,
+     -122,
+     -52
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     41.599999999999994,
+     -122,
+     -52
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7931436857675273,
+  "cost": 7.614999999999998,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     60,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     100,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     139,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     65,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "cockpit window",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     26,
+     46,
+     19
+    ],
+    "p": [
+     91,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "left wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -179,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -117,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "right wing",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     62,
+     12
+    ],
+    "p": [
+     6,
+     -55,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "vertical tail fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -102,
+     0,
+     69
+    ]
+   },
+   {
+    "what": "left tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     49.5,
+     0
+    ]
+   },
+   {
+    "what": "right tail stabilizer",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -102,
+     -49.5,
+     0
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -0.5,
+     135.6,
+     -40.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     9.5,
+     135.6,
+     -40.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     19.5,
+     135.6,
+     -40.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     29.5,
+     135.6,
+     -40.4
+    ]
+   },
+   {
+    "what": "left engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     39.5,
+     135.6,
+     -40.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -0.5,
+     -98.4,
+     -40.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     9.5,
+     -98.4,
+     -40.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     19.5,
+     -98.4,
+     -40.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     29.5,
+     -98.4,
+     -40.4
+    ]
+   },
+   {
+    "what": "right engine",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     39.5,
+     -98.4,
+     -40.4
+    ]
+   }
+  ]
+ }
+]

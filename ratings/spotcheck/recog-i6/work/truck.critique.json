@@ -1,0 +1,326 @@
+[
+ {
+  "round": 0,
+  "guess": "A red toy tractor (or truck) with a blue engine hood, a pink exhaust pipe, and black wheels.",
+  "verdict": "not named",
+  "problems": [
+   "seen: A red box-shaped block at the back and a large blue rounded blob at the front, with two light-grey discs on the blue blob that look like headlights. A thin light-blue slab sticks out at the very front. A pink and grey post stands on top of the red block. There are 6 black wheels, 3 per side: front, middle and rear. The overall look is a toy tractor with a round engine hood.",
+   "The cab is a big rounded blue ball, so it reads as a tractor engine hood and not as a truck cab.",
+   "The hood sheet and windshield sheet look like grey headlights and a blue bumper, which adds to the tractor look.",
+   "The tall pink exhaust post on top of the red box looks like a tractor smokestack.",
+   "There are 6 wheels (3 per side), which is wrong for a simple pickup or box truck. Two axles with 4 wheels are expected.",
+   "The red box sits directly on the wheels with no chassis and no cab/bed height contrast, so the silhouette is not the classic truck shape of a short cab in front of a tall cargo box.",
+   "The wheels bunch up around the cab, and the front wheels are hidden by the blob."
+  ],
+  "plan": {
+   "name": "truck",
+   "parts": [
+    {
+     "what": "cargo box",
+     "parent": -1,
+     "dims": [
+      150.0,
+      70.0,
+      80.0
+     ],
+     "shape": "box",
+     "color": "#d9262c"
+    },
+    {
+     "what": "cab",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.6
+     ],
+     "dims": [
+      60.0,
+      70.0,
+      70.0
+     ],
+     "shape": "rounded",
+     "color": "#2b5fb8"
+    },
+    {
+     "what": "windshield",
+     "parent": 1,
+     "face": "+x",
+     "at": [
+      0,
+      0.4
+     ],
+     "dims": [
+      6.0,
+      56.0,
+      28.0
+     ],
+     "shape": "sheet",
+     "color": "#9fd8f0"
+    },
+    {
+     "what": "hood",
+     "parent": 1,
+     "face": "+x",
+     "at": [
+      0,
+      -0.8
+     ],
+     "dims": [
+      6.0,
+      70.0,
+      22.0
+     ],
+     "shape": "sheet",
+     "color": "#2b5fb8"
+    },
+    {
+     "what": "front left wheel",
+     "parent": 1,
+     "face": "+y",
+     "at": [
+      0.4,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "front right wheel",
+     "parent": 1,
+     "face": "-y",
+     "at": [
+      0.4,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.6,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.6,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear mid left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.1,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear mid right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.1,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "exhaust stack",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      -0.6,
+      0.8
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      50.0
+     ],
+     "shape": "stick",
+     "color": "#999999"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "Red toy truck with a blue cab.",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "truck",
+   "parts": [
+    {
+     "what": "chassis",
+     "parent": -1,
+     "dims": [
+      190.0,
+      60.0,
+      20.0
+     ],
+     "shape": "box",
+     "color": "#444444"
+    },
+    {
+     "what": "cargo box",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.4,
+      0
+     ],
+     "dims": [
+      110.0,
+      70.0,
+      70.0
+     ],
+     "shape": "box",
+     "color": "#d9262c"
+    },
+    {
+     "what": "cab",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.6,
+      0
+     ],
+     "dims": [
+      55.0,
+      64.0,
+      55.0
+     ],
+     "shape": "rounded",
+     "color": "#2b5fb8"
+    },
+    {
+     "what": "windshield",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      0.4
+     ],
+     "dims": [
+      6.0,
+      50.0,
+      24.0
+     ],
+     "shape": "sheet",
+     "color": "#9fd8f0"
+    },
+    {
+     "what": "front left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      0.65,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "front right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      0.65,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear left wheel",
+     "parent": 0,
+     "face": "+y",
+     "at": [
+      -0.55,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    },
+    {
+     "what": "rear right wheel",
+     "parent": 0,
+     "face": "-y",
+     "at": [
+      -0.55,
+      -1
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#222222"
+    }
+   ]
+  }
+ }
+]

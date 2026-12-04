@@ -1,0 +1,261 @@
+[
+ {
+  "round": 0,
+  "guess": "Person holding a flag or sign (a figure with a blue head, red body and green arm, standing on a base)",
+  "verdict": "not named",
+  "problems": [
+   "seen: A dark slab carries a stack of a yellow block, a red column with a blue ball on top, a green sheet on the side, and an orange rod with a pink disc. The viewer read it as a figure: the blue ball is a head on a red body, the green sheet is an arm, and the rod with the pink disc is a flag or sign. A purple ring and a yellow cone sit on the base.",
+   "A ball sitting on top of a tall column reads as a head on a torso",
+   "The green sheet on the front face of the column reads as an arm",
+   "A thin rod with a disc on it reads as a flag or sign",
+   "Vertical, symmetrical stacking suggests a standing person",
+   "The cone and the dark ring on the base are small stray parts that add no clear composition"
+  ],
+  "plan": {
+   "name": "abstract sculpture",
+   "parts": [
+    {
+     "what": "base slab",
+     "parent": -1,
+     "dims": [
+      150.0,
+      100.0,
+      25.0
+     ],
+     "shape": "box",
+     "color": "#2b2b2b"
+    },
+    {
+     "what": "tall red pillar",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.5,
+      -0.3
+     ],
+     "dims": [
+      35.0,
+      35.0,
+      130.0
+     ],
+     "shape": "box",
+     "color": "#d62828"
+    },
+    {
+     "what": "blue ball",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      50.0,
+      50.0,
+      50.0
+     ],
+     "shape": "ball",
+     "color": "#1d4ed8"
+    },
+    {
+     "what": "yellow cone",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0.5,
+      0.4
+     ],
+     "dims": [
+      45.0,
+      45.0,
+      90.0
+     ],
+     "shape": "cone",
+     "color": "#fcbf49"
+    },
+    {
+     "what": "green sheet",
+     "parent": 1,
+     "face": "+x",
+     "at": [
+      0,
+      0.2
+     ],
+     "dims": [
+      6.0,
+      70.0,
+      90.0
+     ],
+     "shape": "sheet",
+     "color": "#2a9d8f"
+    },
+    {
+     "what": "orange rod",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      100.0
+     ],
+     "shape": "stick",
+     "color": "#f77f00"
+    },
+    {
+     "what": "pink disc",
+     "parent": 5,
+     "face": "+y",
+     "at": [
+      0,
+      0.6
+     ],
+     "dims": [
+      40.0,
+      8.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#ff5d8f"
+    },
+    {
+     "what": "purple ring cookie",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.5
+     ],
+     "dims": [
+      35.0,
+      35.0,
+      8.0
+     ],
+     "shape": "disc",
+     "color": "#7b2cbf"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "You've hit your 5-hour limit \u00b7 resets 9:50pm (America/Denver) \u00b7 out of usage credits",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "abstract sculpture",
+   "parts": [
+    {
+     "what": "base slab",
+     "parent": -1,
+     "dims": [
+      160.0,
+      100.0,
+      20.0
+     ],
+     "shape": "box",
+     "color": "#2b2b2b"
+    },
+    {
+     "what": "yellow block",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      -0.4,
+      0
+     ],
+     "dims": [
+      80.0,
+      60.0,
+      45.0
+     ],
+     "shape": "box",
+     "color": "#fcbf49"
+    },
+    {
+     "what": "green cap sheet",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      80.0,
+      60.0,
+      6.0
+     ],
+     "shape": "sheet",
+     "color": "#2a9d8f"
+    },
+    {
+     "what": "red cylinder",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      -0.5,
+      -0.3
+     ],
+     "dims": [
+      35.0,
+      35.0,
+      60.0
+     ],
+     "shape": "cylinder",
+     "color": "#d62828"
+    },
+    {
+     "what": "orange tall rod",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0.7,
+      0.5
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      120.0
+     ],
+     "shape": "stick",
+     "color": "#f77f00"
+    },
+    {
+     "what": "purple ring cookie",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      35.0,
+      35.0,
+      8.0
+     ],
+     "shape": "disc",
+     "color": "#7b2cbf"
+    },
+    {
+     "what": "blue ball",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      1,
+      -0.8
+     ],
+     "dims": [
+      55.0,
+      55.0,
+      55.0
+     ],
+     "shape": "ball",
+     "color": "#1d4ed8"
+    }
+   ]
+  }
+ }
+]

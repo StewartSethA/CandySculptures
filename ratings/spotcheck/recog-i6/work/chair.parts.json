@@ -1,0 +1,881 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7557534058574737,
+  "cost": 5.89,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -49.3,
+     58,
+     113.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -49.3,
+     -58,
+     113.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     -13.5,
+     153.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     28.5,
+     153.5
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -49.3,
+     58,
+     219.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7557534058574737,
+  "cost": 5.89,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     -29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     58,
+     145,
+     9
+    ],
+    "p": [
+     29,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     58,
+     -60
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -46.400000000000006,
+     -58,
+     -60
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -49.3,
+     58,
+     113.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c407",
+    "name": "Snyder's milk chocolate dipped pretzel rod \u2014 single rod",
+    "d": [
+     17,
+     17,
+     200
+    ],
+    "p": [
+     -49.3,
+     -58,
+     113.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     -13.5,
+     153.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c009",
+    "name": "Hershey's Symphony milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     42,
+     83
+    ],
+    "p": [
+     -49.3,
+     28.5,
+     153.5
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     14,
+     36,
+     12
+    ],
+    "p": [
+     -49.3,
+     58,
+     219.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.77090358637107,
+  "cost": 27.930000000000014,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     -47.5,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     -47.5,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     47.5,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "seat",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     47.5,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     76,
+     92,
+     -157.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     76,
+     92,
+     -64.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     76,
+     -92,
+     -157.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     76,
+     -92,
+     -64.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -76,
+     92,
+     -157.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -76,
+     92,
+     -64.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -76,
+     -92,
+     -157.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -76,
+     -92,
+     -64.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     92,
+     64.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     92,
+     157.5
+    ]
+   },
+   {
+    "what": "left back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     92,
+     250.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     -92,
+     64.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     -92,
+     157.5
+    ]
+   },
+   {
+    "what": "right back post",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -80.75,
+     -92,
+     250.5
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -84.75,
+     19.5,
+     182.3
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -84.75,
+     19.5,
+     244.3
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -80.75,
+     19.5,
+     182.3
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -80.75,
+     19.5,
+     244.3
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -76.75,
+     19.5,
+     182.3
+    ]
+   },
+   {
+    "what": "backrest panel",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     4,
+     125,
+     62
+    ],
+    "p": [
+     -76.75,
+     19.5,
+     244.3
+    ]
+   },
+   {
+    "what": "top rail",
+    "item": "c035",
+    "name": "Snickers original \u2014 fun size",
+    "d": [
+     22,
+     54,
+     19
+    ],
+    "p": [
+     -80.75,
+     92,
+     306.5
+    ]
+   }
+  ]
+ }
+]

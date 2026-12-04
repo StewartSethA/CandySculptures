@@ -1,0 +1,278 @@
+[
+ {
+  "round": 0,
+  "guess": "A stick figure or snowman-like person: a black head with white eyes on a thin brown body, standing on two orange round pieces.",
+  "verdict": "not named",
+  "problems": [
+   "seen: Viewed edge-on, the sculpture is a tall vertical stack. At the bottom are two orange rounded lumps, one above the other, with a small dark disc and a thin dark bar at the lower left. Above them are three brown segments forming a thin column. At the top is a black blob with two small white balls. I count 2 orange lumps, 3 brown segments, 1 black head and 2 white balls.",
+   "The body is only 30 mm wide in y and 90 mm deep in x. From the front you see its narrow edge, not the broad guitar face. It reads as two stacked orange balls, like a snowman base.",
+   "The sound hole and bridge sit on the edge face, so they look like stray dark bits. The soundboard never shows as a face.",
+   "The neck is 14 mm in x and 22 mm in y, so it looks like a thick column. Its stick shape renders as three stacked brown blobs.",
+   "The black headstock with a white ball on each side reads as a head with eyes, which gives the stick-figure and snowman reading.",
+   "The upper bout and lower bout are stacked as two near-equal lumps with no waist. The result is a snowman profile, not a figure-eight guitar body.",
+   "The pegs are on the side faces of the headstock. They read as eyes."
+  ],
+  "plan": {
+   "name": "guitar",
+   "parts": [
+    {
+     "what": "lower body",
+     "parent": -1,
+     "dims": [
+      90.0,
+      30.0,
+      110.0
+     ],
+     "shape": "rounded",
+     "color": "#c8702a"
+    },
+    {
+     "what": "upper bout",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      70.0,
+      30.0,
+      70.0
+     ],
+     "shape": "rounded",
+     "color": "#c8702a"
+    },
+    {
+     "what": "sound hole",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.1
+     ],
+     "dims": [
+      6.0,
+      40.0,
+      40.0
+     ],
+     "shape": "disc",
+     "color": "#2a1a10"
+    },
+    {
+     "what": "bridge",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.6
+     ],
+     "dims": [
+      6.0,
+      50.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#3a2418"
+    },
+    {
+     "what": "neck",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      14.0,
+      22.0,
+      160.0
+     ],
+     "shape": "stick",
+     "color": "#5a3a20"
+    },
+    {
+     "what": "headstock",
+     "parent": 4,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      20.0,
+      30.0,
+      40.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "tuning peg left",
+     "parent": 5,
+     "face": "+y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      10.0
+     ],
+     "shape": "ball",
+     "color": "#d8d8d8"
+    },
+    {
+     "what": "tuning peg right",
+     "parent": 5,
+     "face": "-y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      10.0,
+      10.0,
+      10.0
+     ],
+     "shape": "ball",
+     "color": "#d8d8d8"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "Shamisen (Japanese three-stringed lute)",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "guitar",
+   "parts": [
+    {
+     "what": "lower bout",
+     "parent": -1,
+     "dims": [
+      30.0,
+      120.0,
+      100.0
+     ],
+     "shape": "rounded",
+     "color": "#c8702a"
+    },
+    {
+     "what": "upper bout",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      30.0,
+      85.0,
+      65.0
+     ],
+     "shape": "rounded",
+     "color": "#c8702a"
+    },
+    {
+     "what": "sound hole",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.15
+     ],
+     "dims": [
+      6.0,
+      42.0,
+      42.0
+     ],
+     "shape": "disc",
+     "color": "#1a100a"
+    },
+    {
+     "what": "bridge",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      -0.6
+     ],
+     "dims": [
+      6.0,
+      60.0,
+      10.0
+     ],
+     "shape": "box",
+     "color": "#3a2418"
+    },
+    {
+     "what": "neck",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      12.0,
+      16.0,
+      170.0
+     ],
+     "shape": "stick",
+     "color": "#6a4426"
+    },
+    {
+     "what": "headstock",
+     "parent": 4,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      10.0,
+      28.0,
+      45.0
+     ],
+     "shape": "rounded",
+     "color": "#3a2418"
+    },
+    {
+     "what": "tuning peg left",
+     "parent": 5,
+     "face": "+y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "shape": "cylinder",
+     "color": "#d8d8d8"
+    },
+    {
+     "what": "tuning peg right",
+     "parent": 5,
+     "face": "-y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "shape": "cylinder",
+     "color": "#d8d8d8"
+    }
+   ]
+  }
+ }
+]

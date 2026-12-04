@@ -1,0 +1,406 @@
+[
+ {
+  "round": 0,
+  "guess": "Cartoon mouse (or cow-like animal) on four legs with a stick tail, with a yellow body, orange snout, and black ears.",
+  "verdict": "not named",
+  "problems": [
+   "seen: A yellow rounded body on four cylinder legs, with an orange blob in front, a tiny head, and round black blobs for ears and nose. A thin stick tail floats off the back. It looks like a cartoon mouse or cow, not a dog.",
+   "The head is tiny and mostly hidden. The orange neck blob is bigger than the head, so the front reads as a mouse or cow face rather than a dog head.",
+   "The ears render as round black balls sticking up and out, which reads as mouse ears. A dog's ears should be brown and flop down the sides of the head.",
+   "The snout is small and sits low and off to one side. It is hard to see and gives no clear dog muzzle. The nose ball is almost as big as the snout.",
+   "The colours are wrong for a dog. The body reads as mustard yellow, the neck as orange and the ears as black, so the parts look like different animals.",
+   "The tail is a thin stick high on the back that looks detached from the body, so it does not read as a dog's tail.",
+   "The body is a fat rounded ellipsoid on long thin legs, which looks like a cow or mouse. A dog needs a more compact body and sturdier legs."
+  ],
+  "plan": {
+   "name": "dog",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      140.0,
+      60.0,
+      55.0
+     ],
+     "shape": "rounded",
+     "color": "#c68642"
+    },
+    {
+     "what": "neck",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      30.0,
+      35.0,
+      45.0
+     ],
+     "shape": "rounded",
+     "color": "#c68642"
+    },
+    {
+     "what": "head",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0.3,
+      0
+     ],
+     "dims": [
+      60.0,
+      50.0,
+      45.0
+     ],
+     "shape": "rounded",
+     "color": "#c68642"
+    },
+    {
+     "what": "snout",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      -0.4
+     ],
+     "dims": [
+      32.0,
+      28.0,
+      25.0
+     ],
+     "shape": "rounded",
+     "color": "#e8c9a0"
+    },
+    {
+     "what": "nose",
+     "parent": 3,
+     "face": "+x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      22.0,
+      22.0,
+      22.0
+     ],
+     "shape": "ball",
+     "color": "#1a1a1a"
+    },
+    {
+     "what": "left ear",
+     "parent": 2,
+     "face": "+y",
+     "at": [
+      -0.4,
+      0.3
+     ],
+     "dims": [
+      25.0,
+      6.0,
+      40.0
+     ],
+     "shape": "sheet",
+     "color": "#6b3e1e"
+    },
+    {
+     "what": "right ear",
+     "parent": 2,
+     "face": "-y",
+     "at": [
+      -0.4,
+      0.3
+     ],
+     "dims": [
+      25.0,
+      6.0,
+      40.0
+     ],
+     "shape": "sheet",
+     "color": "#6b3e1e"
+    },
+    {
+     "what": "front left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      0.7
+     ],
+     "dims": [
+      18.0,
+      18.0,
+      75.0
+     ],
+     "shape": "cylinder",
+     "color": "#c68642"
+    },
+    {
+     "what": "front right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      -0.7
+     ],
+     "dims": [
+      18.0,
+      18.0,
+      75.0
+     ],
+     "shape": "cylinder",
+     "color": "#c68642"
+    },
+    {
+     "what": "back left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      0.7
+     ],
+     "dims": [
+      18.0,
+      18.0,
+      75.0
+     ],
+     "shape": "cylinder",
+     "color": "#c68642"
+    },
+    {
+     "what": "back right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      -0.7
+     ],
+     "dims": [
+      18.0,
+      18.0,
+      75.0
+     ],
+     "shape": "cylinder",
+     "color": "#c68642"
+    },
+    {
+     "what": "tail",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0.8
+     ],
+     "dims": [
+      50.0,
+      10.0,
+      10.0
+     ],
+     "shape": "stick",
+     "color": "#c68642"
+    }
+   ]
+  }
+ },
+ {
+  "round": 1,
+  "guess": "You've hit your 5-hour limit \u00b7 resets 9:50pm (America/Denver) \u00b7 out of usage credits",
+  "verdict": "error: 'NoneType' object has no attribute 'group'",
+  "problems": [],
+  "plan": {
+   "name": "dog",
+   "parts": [
+    {
+     "what": "body",
+     "parent": -1,
+     "dims": [
+      130.0,
+      55.0,
+      50.0
+     ],
+     "shape": "rounded",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "neck",
+     "parent": 0,
+     "face": "+x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      30.0,
+      35.0,
+      40.0
+     ],
+     "shape": "rounded",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "head",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0.3,
+      0
+     ],
+     "dims": [
+      70.0,
+      55.0,
+      50.0
+     ],
+     "shape": "rounded",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "snout",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      -0.3
+     ],
+     "dims": [
+      38.0,
+      32.0,
+      28.0
+     ],
+     "shape": "rounded",
+     "color": "#e8c9a0"
+    },
+    {
+     "what": "nose",
+     "parent": 3,
+     "face": "+x",
+     "at": [
+      0,
+      0.5
+     ],
+     "dims": [
+      18.0,
+      18.0,
+      18.0
+     ],
+     "shape": "ball",
+     "color": "#1a1a1a"
+    },
+    {
+     "what": "left ear",
+     "parent": 2,
+     "face": "+y",
+     "at": [
+      -0.3,
+      0.2
+     ],
+     "dims": [
+      24.0,
+      6.0,
+      45.0
+     ],
+     "shape": "sheet",
+     "color": "#4a2c14"
+    },
+    {
+     "what": "right ear",
+     "parent": 2,
+     "face": "-y",
+     "at": [
+      -0.3,
+      0.2
+     ],
+     "dims": [
+      24.0,
+      6.0,
+      45.0
+     ],
+     "shape": "sheet",
+     "color": "#4a2c14"
+    },
+    {
+     "what": "front left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      0.7
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      65.0
+     ],
+     "shape": "cylinder",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "front right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      0.75,
+      -0.7
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      65.0
+     ],
+     "shape": "cylinder",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "back left leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      0.7
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      65.0
+     ],
+     "shape": "cylinder",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "back right leg",
+     "parent": 0,
+     "face": "-z",
+     "at": [
+      -0.75,
+      -0.7
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      65.0
+     ],
+     "shape": "cylinder",
+     "color": "#8b5a2b"
+    },
+    {
+     "what": "tail",
+     "parent": 0,
+     "face": "-x",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      45.0,
+      12.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#8b5a2b"
+    }
+   ]
+  }
+ }
+]

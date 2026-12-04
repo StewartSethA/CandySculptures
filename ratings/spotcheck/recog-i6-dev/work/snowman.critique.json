@@ -1,0 +1,186 @@
+[
+ {
+  "round": 0,
+  "guess": "Snowman with a top hat, carrot nose, and stick arms",
+  "verdict": "named",
+  "problems": [
+   "seen: A snowman made of three stacked white balls (large bottom, medium middle, small head). The head has a tall black top hat, an orange carrot nose pointing forward, and two black eyes. Two brown stick arms stick out from the sides of the middle ball. The red scarf is not visible."
+  ],
+  "plan": {
+   "name": "snowman",
+   "parts": [
+    {
+     "what": "bottom snowball",
+     "parent": -1,
+     "dims": [
+      110.0,
+      110.0,
+      100.0
+     ],
+     "shape": "ball",
+     "color": "#f8f8f8"
+    },
+    {
+     "what": "middle snowball",
+     "parent": 0,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      80.0,
+      80.0,
+      70.0
+     ],
+     "shape": "ball",
+     "color": "#f8f8f8"
+    },
+    {
+     "what": "head",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      58.0,
+      58.0,
+      55.0
+     ],
+     "shape": "ball",
+     "color": "#ffffff"
+    },
+    {
+     "what": "top hat brim",
+     "parent": 2,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      60.0,
+      60.0,
+      6.0
+     ],
+     "shape": "disc",
+     "color": "#111111"
+    },
+    {
+     "what": "top hat crown",
+     "parent": 3,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      36.0,
+      36.0,
+      40.0
+     ],
+     "shape": "cylinder",
+     "color": "#111111"
+    },
+    {
+     "what": "carrot nose",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      40.0,
+      12.0,
+      12.0
+     ],
+     "shape": "cone",
+     "color": "#ff7a1a"
+    },
+    {
+     "what": "left eye",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      -0.5,
+      0.4
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "shape": "ball",
+     "color": "#111111"
+    },
+    {
+     "what": "right eye",
+     "parent": 2,
+     "face": "+x",
+     "at": [
+      -0.5,
+      -0.4
+     ],
+     "dims": [
+      20.0,
+      20.0,
+      20.0
+     ],
+     "shape": "ball",
+     "color": "#111111"
+    },
+    {
+     "what": "left stick arm",
+     "parent": 1,
+     "face": "+y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      12.0,
+      90.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#6b4423"
+    },
+    {
+     "what": "right stick arm",
+     "parent": 1,
+     "face": "-y",
+     "at": [
+      0,
+      0.3
+     ],
+     "dims": [
+      12.0,
+      90.0,
+      12.0
+     ],
+     "shape": "stick",
+     "color": "#6b4423"
+    },
+    {
+     "what": "scarf",
+     "parent": 1,
+     "face": "+z",
+     "at": [
+      0,
+      0
+     ],
+     "dims": [
+      70.0,
+      70.0,
+      10.0
+     ],
+     "shape": "disc",
+     "color": "#d11a2a"
+    }
+   ]
+  }
+ }
+]
