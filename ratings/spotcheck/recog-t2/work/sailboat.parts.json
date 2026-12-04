@@ -1,0 +1,806 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2061248954769246,
+  "cost": 5.27,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     -47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     44,
+     35,
+     31
+    ],
+    "p": [
+     117,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     -41.5,
+     0,
+     14
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     83,
+     42,
+     8
+    ],
+    "p": [
+     41.5,
+     0,
+     14
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c410",
+    "name": "Bob's candy cane \u2014 single cane",
+    "d": [
+     12,
+     12,
+     150
+    ],
+    "p": [
+     8.3,
+     0,
+     93
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -70.2,
+     0,
+     85.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -41.2,
+     0,
+     85.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -12.200000000000003,
+     0,
+     85.5
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     150,
+     6,
+     100
+    ],
+    "p": [
+     89.3,
+     0,
+     78
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c295",
+    "name": "Now and Later cherry \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     -9.7,
+     0,
+     164.25
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     29,
+     3
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     32,
+     3
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     140,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -32.5,
+     3
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -110,
+     0,
+     -3
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2233632243695907,
+  "cost": 3.309999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c324",
+    "name": "Baby Ruth original \u2014 standard",
+    "d": [
+     95,
+     33,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c335",
+    "name": "Hershey's Kisses Hugs \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     59.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c287",
+    "name": "Laffy Taffy sour apple \u2014 mini",
+    "d": [
+     54,
+     20,
+     7
+    ],
+    "p": [
+     -27,
+     -10,
+     14.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c287",
+    "name": "Laffy Taffy sour apple \u2014 mini",
+    "d": [
+     54,
+     20,
+     7
+    ],
+    "p": [
+     -27,
+     10,
+     14.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c287",
+    "name": "Laffy Taffy sour apple \u2014 mini",
+    "d": [
+     54,
+     20,
+     7
+    ],
+    "p": [
+     27,
+     -10,
+     14.5
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c287",
+    "name": "Laffy Taffy sour apple \u2014 mini",
+    "d": [
+     54,
+     20,
+     7
+    ],
+    "p": [
+     27,
+     10,
+     14.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c392",
+    "name": "Pocky chocolate \u2014 single stick",
+    "d": [
+     5,
+     5,
+     135
+    ],
+    "p": [
+     5.4,
+     0,
+     85.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -40.6,
+     0,
+     78.75
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     5,
+     114
+    ],
+    "p": [
+     -11.600000000000001,
+     0,
+     78.75
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     -1.5,
+     42
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     -1.5,
+     72
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     -1.5,
+     102
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     1.5,
+     42
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     1.5,
+     72
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c449",
+    "name": "Necco lime wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     22.9,
+     1.5,
+     102
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c293",
+    "name": "Now and Later apple \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     -9.100000000000001,
+     0,
+     149.625
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     21.5,
+     3.3
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -21.5,
+     3.3
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -62.5,
+     0,
+     -3.3000000000000007
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2720089759328939,
+  "cost": 4.494999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "hull",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -48,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "hull",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     48,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bow",
+    "item": "c336",
+    "name": "Hershey's Kisses cookies and creme \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     84,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "deck",
+    "item": "c429",
+    "name": "Airheads orange \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     0,
+     0,
+     22.5
+    ]
+   },
+   {
+    "what": "mast",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5.7,
+     0,
+     88.5
+    ]
+   },
+   {
+    "what": "main sail",
+    "item": "c437",
+    "name": "Peppermint bark white chocolate peppermint \u2014 slab",
+    "d": [
+     150,
+     6,
+     100
+    ],
+    "p": [
+     -74.30000000000001,
+     0,
+     82.15
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     -1.5,
+     45.8
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     -1.5,
+     75.8
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     -1.5,
+     105.8
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     1.5,
+     45.8
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     1.5,
+     75.8
+    ]
+   },
+   {
+    "what": "jib sail",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     25.7,
+     1.5,
+     105.8
+    ]
+   },
+   {
+    "what": "flag",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     9,
+     24
+    ],
+    "p": [
+     -11.3,
+     0,
+     148.825
+    ]
+   },
+   {
+    "what": "hull stripe left",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     29,
+     6
+    ]
+   },
+   {
+    "what": "hull stripe right",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -29,
+     6
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     -87,
+     -1.5,
+     -6
+    ]
+   },
+   {
+    "what": "rudder",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     -87,
+     1.5,
+     -6
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,896 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9991185061205906,
+  "cost": 5.545,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     -4
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     -62.5,
+     0,
+     4
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     -4
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     62,
+     4
+    ],
+    "p": [
+     62.5,
+     0,
+     4
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     69.75,
+     -20,
+     -31.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     69.75,
+     0,
+     -31.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     69.75,
+     20,
+     -31.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     92.75,
+     -20,
+     -31.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     92.75,
+     0,
+     -31.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     92.75,
+     20,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -92.75,
+     -20,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -92.75,
+     0,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -92.75,
+     20,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -69.75,
+     -20,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -69.75,
+     0,
+     -31.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -69.75,
+     20,
+     -31.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     27.02,
+     18.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     30.02,
+     18.5
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -30.02,
+     18.5
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     200,
+     3,
+     25
+    ],
+    "p": [
+     0,
+     -27.02,
+     18.5
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     125,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     125,
+     0,
+     28.5
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -125,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -125,
+     0,
+     28.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0214308907428926,
+  "cost": 5.0249999999999995,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "road deck",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     84.75,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     84.75,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     103.75,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     103.75,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     -103.75,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     -103.75,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     -84.75,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     19,
+     54,
+     24
+    ],
+    "p": [
+     -84.75,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -57,
+     26.68,
+     19
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     57,
+     26.68,
+     19
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -57,
+     -26.68,
+     19
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     57,
+     -26.68,
+     19
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     145,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     145,
+     0,
+     27
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -145,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c353",
+    "name": "PEZ lemon \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -145,
+     0,
+     27
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0366297276530894,
+  "cost": 4.685,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "road deck",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     -72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "road deck",
+    "item": "c006",
+    "name": "Hershey's Cookies 'n' Creme \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     72.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     94.25,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "front pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     94.25,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -94.25,
+     0,
+     -40.5
+    ]
+   },
+   {
+    "what": "back pier",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -94.25,
+     0,
+     -16.5
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -57,
+     26.68,
+     19
+    ]
+   },
+   {
+    "what": "left railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     57,
+     26.68,
+     19
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     -57,
+     -26.68,
+     19
+    ]
+   },
+   {
+    "what": "right railing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     57,
+     -26.68,
+     19
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     145,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "front end post",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     145,
+     0,
+     27
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -145,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "back end post",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     14,
+     59,
+     15
+    ],
+    "p": [
+     -145,
+     0,
+     27
+    ]
+   }
+  ]
+ }
+]

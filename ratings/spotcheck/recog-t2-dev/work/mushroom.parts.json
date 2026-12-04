@@ -1,0 +1,431 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9294477485261254,
+  "cost": 2.9300000000000006,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     41.5,
+     0,
+     62.8
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     -41.5,
+     0,
+     62.8
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     41.5,
+     62.8
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -41.5,
+     62.8
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     23,
+     23,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     82
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -46
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9294477485261254,
+  "cost": 2.9300000000000006,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     59
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     41.5,
+     0,
+     62.8
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     -41.5,
+     0,
+     62.8
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     41.5,
+     62.8
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -41.5,
+     62.8
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c145",
+    "name": "Life Savers wintergreen \u2014 single wrapped",
+    "d": [
+     23,
+     23,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     82
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -46
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9675457318391549,
+  "cost": 5.2,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -25
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     82.5
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     75,
+     0,
+     89
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -75,
+     0,
+     89
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     75,
+     89
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     -75,
+     89
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     129
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     32,
+     32,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     -64
+    ]
+   }
+  ]
+ }
+]

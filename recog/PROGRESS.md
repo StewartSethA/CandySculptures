@@ -1,5 +1,29 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 3 (new loop): leaf T2, the lab generates from templates, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change (`browser-engine.js`, four COORD(jaden) touches): loads `template-engine.js` and every non-`weak`
+  template in `assets/templates/` at start; `categories` (the family picker) = grammars + templates; `generate()`
+  starts with `if(templates.has(family))` and builds with `templateEngine.assemble` (seed from the lab's rng, so
+  runs are reproducible), returning a normal lab candidate (+ `template:true, err, scale`); template candidates'
+  `x.image` uses the template engine's montage (the lab's own 0.65/2.25 views are the mirrored old ones).
+  `window.candyLab` is now always set (was `?recog` only) and exposes `results`. `?notemplates` turns the whole
+  thing off (old grammar path, checked: still generates). **Default behaviour change for the Pages demo: all 15
+  original families now build from templates** (they all have one).
+- `recog/render.py` now drives the lab's own Generate button (prompt=name, judge=preview, population 48, read
+  `candyLab.results`, best 3 by parts dropped then mismatch). `--templates DIR` (held-out validator) serves a copy
+  of the repo with that DIR as `assets/templates` plus a generated index.json. Still no model call anywhere.
+- Tests: headless `browser.html` with and without `?notemplates`: runs, 10 candidates, no console errors (one
+  404 for a favicon-like resource, same both ways). 'teapot, sailboat' prompt gives only template candidates.
+- Numbers (Sol two-stage, 30 renders each; `ratings/spotcheck/recog-t2`, `recog-t2-dev`): families **80%** open /
+  100% forced; dev **67%** open / 87% forced. T0 was 80% / 80% (60 renders, 48 named); now 44/60 (73%). That is
+  4 renders, inside Sol's noise (assembly is unchanged; only the variant draw differs: random seeds, 48 of them,
+  instead of seeds 0..23). Open misses (0/2 each): tower, abstract sculpture, butterfly; dev: pine tree, bicycle, teapot, fish, coffee mug (some are scoring misses, M3). Kept because T2 is plumbing, not a shape change.
+- Not done: the live lab with CLIP/VLM judging on a real GPU browser (cannot run headless here); the rating game
+  gets these through `human-link.js` unchanged but is untested (T4). Evolution (`parent`) ignores the parent for
+  template candidates: that is T3.
+- Next: T3 (template-aware mutation so evolution keeps the object), then T4, HE.
+
 ## 2026-12-03 iteration 2 (new loop): leaf T1, template engine as a lab module, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change: `git mv recog/assemble.js template-engine.js` (repo root). It defines `window.templateEngine`

@@ -1,0 +1,881 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9729009260214037,
+  "cost": 5.429999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     -35,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     35,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c375",
+    "name": "Ferrero Rocher dark Rondnoir \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     85.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c072",
+    "name": "M&M's pretzel \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     60.150000000000006,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c072",
+    "name": "M&M's pretzel \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     75.15,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c072",
+    "name": "M&M's pretzel \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     90.15,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c072",
+    "name": "M&M's pretzel \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     105.15,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c072",
+    "name": "M&M's pretzel \u2014 fun size",
+    "d": [
+     15,
+     60,
+     47
+    ],
+    "p": [
+     120.15,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c377",
+    "name": "Lindt Lindor dark \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     142.15,
+     0,
+     44.45
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     169.15,
+     0,
+     51.7
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     78.9,
+     34,
+     41.2
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     78.9,
+     34,
+     71.2
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     78.9,
+     -34,
+     41.2
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     78.9,
+     -34,
+     71.2
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     52.5,
+     17.5,
+     -71.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     52.5,
+     -17.5,
+     -71.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -52.5,
+     17.5,
+     -71.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -52.5,
+     -17.5,
+     -71.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     36,
+     12,
+     14
+    ],
+    "p": [
+     -88,
+     0,
+     7.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9737014883231736,
+  "cost": 5.335000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     70,
+     50
+    ],
+    "p": [
+     -50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     70,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     70,
+     50
+    ],
+    "p": [
+     50,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     28,
+     57,
+     15
+    ],
+    "p": [
+     89,
+     0,
+     -2.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     28,
+     57,
+     15
+    ],
+    "p": [
+     89,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     28,
+     57,
+     15
+    ],
+    "p": [
+     89,
+     0,
+     27.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c477",
+    "name": "Jawbreaker 3-inch brown \u2014 single ball",
+    "d": [
+     76,
+     76,
+     76
+    ],
+    "p": [
+     93.2,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     146.7,
+     0,
+     61.6
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     174.7,
+     0,
+     69.35
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     81.8,
+     42,
+     80.6
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     81.8,
+     -42,
+     80.6
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     56.25,
+     24.5,
+     -75
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     56.25,
+     -24.5,
+     -75
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -56.25,
+     24.5,
+     -75
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -56.25,
+     -24.5,
+     -75
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     64,
+     12,
+     24
+    ],
+    "p": [
+     -107,
+     0,
+     7.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0541148861381209,
+  "cost": 5.0950000000000015,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c050",
+    "name": "Twix cookie dough \u2014 standard",
+    "d": [
+     100,
+     39,
+     18
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     64.5,
+     0,
+     4.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     49.849999999999994,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     68.85,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c041",
+    "name": "Snickers white chocolate \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     87.85,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c378",
+    "name": "Lindt Lindor white \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     111.85,
+     0,
+     26.7
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     138.85,
+     0,
+     33.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     60.3,
+     31,
+     32.2
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     60.3,
+     -31,
+     32.2
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     13.649999999999999,
+     -46.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     13.649999999999999,
+     -31.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     13.649999999999999,
+     -16.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     -13.649999999999999,
+     -46.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     -13.649999999999999,
+     -31.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     37.5,
+     -13.649999999999999,
+     -16.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     13.649999999999999,
+     -46.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     13.649999999999999,
+     -31.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     13.649999999999999,
+     -16.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     -13.649999999999999,
+     -46.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     -13.649999999999999,
+     -31.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     20,
+     15
+    ],
+    "p": [
+     -37.5,
+     -13.649999999999999,
+     -16.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     36,
+     12,
+     14
+    ],
+    "p": [
+     -68,
+     0,
+     2.6999999999999993
+    ]
+   }
+  ]
+ }
+]

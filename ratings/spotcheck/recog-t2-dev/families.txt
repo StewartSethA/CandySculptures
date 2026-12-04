@@ -1,0 +1,15 @@
+giraffe
+rocket
+helicopter
+bicycle
+piano
+umbrella
+mushroom
+fish
+pine tree
+teapot
+coffee mug
+guitar
+snowman
+bed
+desk lamp

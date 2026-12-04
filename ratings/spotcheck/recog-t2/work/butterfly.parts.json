@@ -1,0 +1,866 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9615751708555816,
+  "cost": 4.190000000000001,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     -46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c056",
+    "name": "Milky Way Midnight \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     115.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     201.5,
+     12.9,
+     16.75
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     201.5,
+     -12.899999999999999,
+     16.75
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     34,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     72,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -72,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -34,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     37.2,
+     89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     37.2,
+     -89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -55.8,
+     78.6,
+     10.5
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -55.8,
+     -78.6,
+     10.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.993007985837814,
+  "cost": 5.250000000000001,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     -46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c054",
+    "name": "Milky Way original \u2014 standard",
+    "d": [
+     93,
+     30,
+     23
+    ],
+    "p": [
+     46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c510",
+    "name": "Candy melts molded dome black small \u2014 small dome",
+    "d": [
+     38,
+     75,
+     75
+    ],
+    "p": [
+     112,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     194.5,
+     22.5,
+     18.75
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     194.5,
+     -22.5,
+     18.75
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     34,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     72,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -110,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -72,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c309",
+    "name": "Fruit by the Foot strawberry \u2014 single wrapped",
+    "d": [
+     106,
+     38,
+     11
+    ],
+    "p": [
+     37.2,
+     -34,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -74.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c308",
+    "name": "Fruit by the Foot berry tie-dye \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     -36.8,
+     -68,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     37.2,
+     89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     37.2,
+     -89.1,
+     10.5
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -55.8,
+     78.6,
+     10.5
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -55.8,
+     -78.6,
+     10.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.03890527818705,
+  "cost": 4.174999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     54,
+     22,
+     19
+    ],
+    "p": [
+     -54,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     54,
+     22,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     54,
+     22,
+     19
+    ],
+    "p": [
+     54,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     93.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     169.5,
+     7.5,
+     6.25
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     169.5,
+     -7.5,
+     6.25
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c310",
+    "name": "Fruit by the Foot variety \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     13.399999999999999,
+     64,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing",
+    "item": "c310",
+    "name": "Fruit by the Foot variety \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     51.4,
+     64,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c310",
+    "name": "Fruit by the Foot variety \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     13.399999999999999,
+     -64,
+     0
+    ]
+   },
+   {
+    "what": "right upper wing",
+    "item": "c310",
+    "name": "Fruit by the Foot variety \u2014 single wrapped",
+    "d": [
+     38,
+     106,
+     11
+    ],
+    "p": [
+     51.4,
+     -64,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     28,
+     95,
+     8
+    ],
+    "p": [
+     -62.599999999999994,
+     58.5,
+     0
+    ]
+   },
+   {
+    "what": "left lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     28,
+     95,
+     8
+    ],
+    "p": [
+     -34.599999999999994,
+     58.5,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     28,
+     95,
+     8
+    ],
+    "p": [
+     -62.599999999999994,
+     -58.5,
+     0
+    ]
+   },
+   {
+    "what": "right lower wing",
+    "item": "c282",
+    "name": "Laffy Taffy banana \u2014 standard",
+    "d": [
+     28,
+     95,
+     8
+    ],
+    "p": [
+     -34.599999999999994,
+     -58.5,
+     0
+    ]
+   },
+   {
+    "what": "left upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     40,
+     10
+    ],
+    "p": [
+     32.4,
+     79.9,
+     10.5
+    ]
+   },
+   {
+    "what": "right upper wing spot",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     40,
+     10
+    ],
+    "p": [
+     32.4,
+     -79.9,
+     10.5
+    ]
+   },
+   {
+    "what": "left lower wing spot",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -48.6,
+     68,
+     8.5
+    ]
+   },
+   {
+    "what": "right lower wing spot",
+    "item": "c344",
+    "name": "Brach's starlight peppermint \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     9
+    ],
+    "p": [
+     -48.6,
+     -68,
+     8.5
+    ]
+   }
+  ]
+ }
+]

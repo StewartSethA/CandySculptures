@@ -1,0 +1,626 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.086972457349867,
+  "cost": 2.42,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -60
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     29,
+     0,
+     28
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     29,
+     0,
+     -16
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     29,
+     -64
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     -29,
+     -64
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     46.5,
+     0,
+     -68
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c015",
+    "name": "Kit Kat dark chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -46.5,
+     0,
+     -68
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     35,
+     44,
+     31
+    ],
+    "p": [
+     0,
+     0,
+     -95.5
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c463",
+    "name": "Brach's gumdrops orange \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -121
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0917081656868242,
+  "cost": 3.615000000000001,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -40
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     40
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c495",
+    "name": "Candy melts molded dome red small \u2014 small dome",
+    "d": [
+     75,
+     75,
+     38
+    ],
+    "p": [
+     0,
+     0,
+     79
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     28,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     27,
+     0,
+     -18
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     27,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     27,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     29,
+     -48
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     -29,
+     -48
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     46.5,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -46.5,
+     0,
+     -51
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c338",
+    "name": "Hershey's Kisses caramel \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     -72.5
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c463",
+    "name": "Brach's gumdrops orange \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -95
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0929629049750802,
+  "cost": 2.4800000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -60
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     60
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     140
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     28,
+     0,
+     28
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     29,
+     0,
+     -16
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     29,
+     -64
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     -29,
+     -64
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     46.5,
+     0,
+     -68
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -46.5,
+     0,
+     -68
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     24,
+     22,
+     24
+    ],
+    "p": [
+     0,
+     0,
+     -92
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c319",
+    "name": "PayDay chocolatey \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     0,
+     0,
+     -132
+    ]
+   }
+  ]
+ }
+]

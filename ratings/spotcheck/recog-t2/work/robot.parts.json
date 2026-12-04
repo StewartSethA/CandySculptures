@@ -1,0 +1,986 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.301039160709771,
+  "cost": 5.525000000000001,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     -30,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     -10,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     10,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     20,
+     95
+    ],
+    "p": [
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c021",
+    "name": "Kit Kat duos mocha chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     32.5,
+     0,
+     9.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     -20,
+     73
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     20,
+     73
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     -20,
+     73
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c061",
+    "name": "3 Musketeers birthday cake \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     20,
+     73
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     29,
+     0,
+     85.75
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c110",
+    "name": "Starburst FaveREDS \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     29,
+     0,
+     60.25
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     15,
+     120.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -15,
+     120.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c362",
+    "name": "Push Pop blue raspberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     52.5,
+     14.25
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c362",
+    "name": "Push Pop blue raspberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -52.5,
+     14.25
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     0,
+     20,
+     -73
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     0,
+     -20,
+     -73
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     22,
+     15
+    ],
+    "p": [
+     -6.399999999999999,
+     20,
+     -106
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c349",
+    "name": "Brach's caramel squares \u2014 single wrapped",
+    "d": [
+     22,
+     22,
+     15
+    ],
+    "p": [
+     15.600000000000001,
+     20,
+     -106
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     4.6000000000000005,
+     -20,
+     -108.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.4030370573215816,
+  "cost": 5.489999999999998,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -50
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -30
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     55,
+     95,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     50
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     32.5,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     -20,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     0,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     20,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c446",
+    "name": "Chocolate coins gold foil large \u2014 single coin",
+    "d": [
+     4,
+     38,
+     38
+    ],
+    "p": [
+     32,
+     0,
+     101.25
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     0,
+     23.75,
+     185
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c397",
+    "name": "Sour Punch straws blue raspberry \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     0,
+     -23.75,
+     185
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     60,
+     18
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -60,
+     18
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     0,
+     17.75,
+     -92
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     0,
+     29.75,
+     -92
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     0,
+     -29.75,
+     -92
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     0,
+     -17.75,
+     -92
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c302",
+    "name": "Now and Later strawberry \u2014 small pack",
+    "d": [
+     64,
+     24,
+     12
+    ],
+    "p": [
+     4.800000000000001,
+     23.75,
+     -130
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     4.800000000000001,
+     -23.75,
+     -125.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 2,
+  "err": 1.460601951974097,
+  "cost": 5.48,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     -12,
+     0,
+     -32
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     -12,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     -12,
+     0,
+     32
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     12,
+     0,
+     -32
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     12,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     24,
+     90,
+     32
+    ],
+    "p": [
+     12,
+     0,
+     32
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     29,
+     0,
+     9.600000000000001
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     -20,
+     73.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     0,
+     73.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     -11.5,
+     20,
+     73.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     -20,
+     73.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     0,
+     73.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c059",
+    "name": "3 Musketeers original \u2014 fun size",
+    "d": [
+     23,
+     20,
+     51
+    ],
+    "p": [
+     11.5,
+     20,
+     73.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c345",
+    "name": "Brach's butterscotch \u2014 single wrapped",
+    "d": [
+     9,
+     24,
+     24
+    ],
+    "p": [
+     27.5,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c345",
+    "name": "Brach's butterscotch \u2014 single wrapped",
+    "d": [
+     9,
+     24,
+     24
+    ],
+    "p": [
+     27.5,
+     0,
+     60.75
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     15,
+     121
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -15,
+     121
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c362",
+    "name": "Push Pop blue raspberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     57.5,
+     14.399999999999999
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c362",
+    "name": "Push Pop blue raspberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -57.5,
+     14.399999999999999
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c304",
+    "name": "Now and Later watermelon \u2014 small pack",
+    "d": [
+     24,
+     12,
+     64
+    ],
+    "p": [
+     0,
+     22.5,
+     -80
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c451",
+    "name": "Jet-Puffed marshmallow \u2014 single regular",
+    "d": [
+     28,
+     32,
+     32
+    ],
+    "p": [
+     0,
+     -22.5,
+     -64
+    ]
+   }
+  ]
+ }
+]

@@ -21,7 +21,9 @@ const grammars={
  "abstract sculpture":[[-1,0,0,0,"flat"],[0,2,1,0,"tall"],[1,0,1,.4,"long"],[1,0,-1,-.4,"long"],[2,2,1,0,"small"]]
 };
 if(new URLSearchParams(location.search).has("blueprints"))Object.assign(grammars,(await import("./blueprints.js")).blueprints); // COORD(jaden): opt-in richer templates (?blueprints), see AGENTS.md
-const categories=Object.keys(grammars);
+const templates=new Map(); // COORD(jaden): static part-plan templates (assets/templates, template-engine.js); a family with one is built from it, no model call. ?notemplates turns this off.
+if(!new URLSearchParams(location.search).has("notemplates"))try{await new Promise((ok,no)=>{const s=document.createElement("script");s.src="template-engine.js";s.onload=ok;s.onerror=()=>no(Error("template-engine.js"));document.head.append(s)});for(const t of (await (await fetch("assets/templates/index.json")).json()).templates){const plan=await (await fetch("assets/templates/"+t.file)).json();if(!plan.weak)templates.set(plan.name,plan)}}catch(e){console.warn("templates off:",e.message);templates.clear()}
+const categories=[...new Set([...Object.keys(grammars),...templates.keys()])]; // COORD(jaden): template-only families join the picker
 const vocabulary=[...categories,"boat","car","train","bird","fish","cat","horse","helicopter","rocket","ship","tree","person","animal","building","pile of candy","unrecognizable object"];
 let inventory=[], selected=new Set(), results=[], audit=[], active=false, stop=false, page=60, rand=Math.random, clip=null, vlm=null, backend="";
 const pick=a=>a[Math.floor(rand()*a.length)];
@@ -89,6 +91,7 @@ function recordMaterials(parts,ctx){for(const p of parts){const k=materialKey(p.
 function collision(a,b){return a.p.every((x,i)=>Math.abs(x-b.p[i])<(a.d[i]+b.d[i])/2-1e-6)}
 function cost(parts,R){return parts.reduce((s,p)=>s+p.item.unit_cost_usd,0)+Math.max(0,parts.length-1)*R.glueCost}
 function generate(family,pool,R,T,budget,parent,ctx=materialContext(pool)){
+ if(templates.has(family)){const seed=Math.floor(rand()*1e9),r=templateEngine.assemble(templates.get(family),seed,budget);if(!r.parts.length)return null;return {family,parts:r.parts,failed:r.dropped,cost:r.cost,minutes:2+1.25*(r.parts.length-1)+.35*r.parts.filter(p=>p.axis===2&&p.sign<0).length,template:true,err:r.err,scale:r.scale}} // COORD(jaden): build from the static template (no model call); T3 will add template-aware mutation
  const parts=[], map=new Map(), template=grammars[family].map(x=>[...x]);let failed=0;
  if(rand()<T.detail)template.push([0,2,1,rand()*1.6-.8,"small"]);
  if(rand()<T.detail)template.push([0,0,-1,0,"small"]);
@@ -244,7 +247,7 @@ $("start").onclick=async()=>{if(active)return;active=true;stop=false;$("start").
 
  results=[];audit=[];page=60;$("generation").innerHTML='<option value="all">All iterations</option>';$("filter").value="all";$("audit").textContent="";$("export").disabled=false;rand=rng(+$("seed").value);let parents=[],archive=[];gallery(true);displayDiversity();$("progress").max=N*G;$("progress").value=0;
  for(let g=1;g<=G&&!stop;g++){const batch=[],seen=new Set(),familyCounts={},materialUse=materialContext(pool);let attempts=0;$("generation").insertAdjacentHTML("beforeend",'<option value="'+g+'">Iteration '+g+'</option>');
- while(batch.length<N&&!stop&&attempts++<N*250){const {parent,family}=chooseFamily(families,parents,familyCounts,N,RTE.T,RTE.E,RTE.MT);const x=generate(family,pool,RTE.R,RTE.T,B,parent,materialUse);if(!x)continue;const sig=signature(x);if(seen.has(sig))continue;seen.add(sig);recordMaterials(x.parts,materialUse);familyCounts[family]=(familyCounts[family]||0)+1;x.id="G"+g+"-"+String(batch.length+1).padStart(3,"0");x.generation=g;x.image=montage(x.parts);x.silhouette=silhouette(x.parts);setStatus("Iteration "+g+"/"+G+" · evaluating "+(batch.length+1)+"/"+N+" ("+mode+")");
+ while(batch.length<N&&!stop&&attempts++<N*250){const {parent,family}=chooseFamily(families,parents,familyCounts,N,RTE.T,RTE.E,RTE.MT);const x=generate(family,pool,RTE.R,RTE.T,B,parent,materialUse);if(!x)continue;const sig=signature(x);if(seen.has(sig))continue;seen.add(sig);recordMaterials(x.parts,materialUse);familyCounts[family]=(familyCounts[family]||0)+1;x.id="G"+g+"-"+String(batch.length+1).padStart(3,"0");x.generation=g;x.image=x.template?templateEngine.montage(x.parts):montage(x.parts);x.silhouette=silhouette(x.parts);setStatus("Iteration "+g+"/"+G+" · evaluating "+(batch.length+1)+"/"+N+" ("+mode+")");
  x.visual=await blindJudge(x.image,mode);if(x.visual)x.visual.fidelity=fidelity(x.visual.guess,x.family);x.score=x.visual?quality(x.visual,RTE.E):null;
  await humanLink.submit(x,RTE.E); // COORD(jaden): live link to the human rating server; does nothing unless one is running (see human-link.js)
  x.winner=false;x.selectionStatus=mode==="preview"?"unjudged":"pending";batch.push(x);results.push(x);$("progress").value=results.length;if(batch.length%10===0)gallery();await new Promise(resolve=>setTimeout(resolve,0))}
@@ -255,4 +258,4 @@ $("start").onclick=async()=>{if(active)return;active=true;stop=false;$("start").
  }catch(e){setStatus("Run error: "+e.message);gallery()}finally{active=false;$("start").disabled=false;$("stop").disabled=true;for(const id of [...qualityKeys.map(k=>"weight-"+k),"qualityLow","qualityOff","qualityOpen","rules","resetRules"])$(id).disabled=false}
 };
 fetch("assets/candy/catalog.json?v="+encodeURIComponent(ASSET_VERSION),{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("Catalog HTTP "+r.status);return r.json()}).then(x=>{if(x.version!==ASSET_VERSION||!x.items.every(i=>i.geometry_version===2&&i.morphology?.kind&&i.morphology?.mesh))throw Error("Outdated candy catalog. Reload the latest deployment.");inventory=x.items;selected=new Set(inventory.map(x=>x.id));showMorphologies();showInventory();$("start").disabled=false;setStatus(inventory.length+" modeled candy assets ready · "+new Set(inventory.map(i=>i.morphology.kind)).size+" forms · renderer v4.")}).catch(e=>setStatus(e.message));
-if(new URLSearchParams(location.search).has("recog"))window.candyLab={render,partMesh,morphology,oriented,collision,cost,defaults,get inventory(){return inventory}}; // COORD(jaden): opt-in (?recog) read-only handle for headless renders by recog/render.py; see AGENTS.md
+window.candyLab={get results(){return results},render,partMesh,morphology,oriented,collision,cost,defaults,get inventory(){return inventory}}; // COORD(jaden): opt-in (?recog) read-only handle for headless renders by recog/render.py; see AGENTS.md

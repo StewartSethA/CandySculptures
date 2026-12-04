@@ -1,0 +1,746 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9368493242630205,
+  "cost": 3.7300000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c100",
+    "name": "Skittles sour \u2014 standard",
+    "d": [
+     110,
+     67,
+     19
+    ],
+    "p": [
+     -55,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c100",
+    "name": "Skittles sour \u2014 standard",
+    "d": [
+     110,
+     67,
+     19
+    ],
+    "p": [
+     55,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -30,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -11,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     8,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     137,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     178.5,
+     0,
+     -5.75
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     -124.5,
+     0,
+     9
+    ]
+   },
+   {
+    "what": "rear wing post",
+    "item": "c153",
+    "name": "Tootsie Roll vanilla \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     -104.5,
+     0,
+     27.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     66,
+     38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     66,
+     -38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -71.5,
+     38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -71.5,
+     -38.5,
+     -5.699999999999999
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9563820689800293,
+  "cost": 3.1200000000000006,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -31.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -11.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c055",
+    "name": "Milky Way Midnight \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     8.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c031",
+    "name": "Reese's Big Cup pretzels \u2014 single cup",
+    "d": [
+     54,
+     54,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     183.5,
+     0,
+     -5.75
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     -30,
+     9.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     -30,
+     12.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     0,
+     9.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     30,
+     9.5
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c450",
+    "name": "Necco wintergreen wafer \u2014 single wafer",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -130,
+     30,
+     12.5
+    ]
+   },
+   {
+    "what": "rear wing post",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -109.25,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     69,
+     42.5,
+     -6.600000000000001
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     69,
+     -42.5,
+     -6.600000000000001
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -74.75,
+     42.5,
+     -6.600000000000001
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -74.75,
+     -42.5,
+     -6.600000000000001
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9714672649586431,
+  "cost": 4.465,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "chassis",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     110,
+     67,
+     19
+    ],
+    "p": [
+     -55,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     110,
+     67,
+     19
+    ],
+    "p": [
+     55,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c057",
+    "name": "Milky Way Simply Caramel \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -31,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c057",
+    "name": "Milky Way Simply Caramel \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -11,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "cockpit",
+    "item": "c057",
+    "name": "Milky Way Simply Caramel \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     9,
+     0,
+     20.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c025",
+    "name": "Reese's dark chocolate \u2014 single cup",
+    "d": [
+     46,
+     46,
+     16
+    ],
+    "p": [
+     133,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front wing",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     170.5,
+     0,
+     -4
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     -30,
+     8
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     -30,
+     11
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     0,
+     8
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     0,
+     11
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     30,
+     8
+    ]
+   },
+   {
+    "what": "rear wing",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     30,
+     3
+    ],
+    "p": [
+     -125,
+     30,
+     11
+    ]
+   },
+   {
+    "what": "rear wing post",
+    "item": "c157",
+    "name": "Tootsie Roll orange \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     -104.5,
+     0,
+     27.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     66,
+     38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     66,
+     -38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -71.5,
+     38.5,
+     -5.699999999999999
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -71.5,
+     -38.5,
+     -5.699999999999999
+    ]
+   }
+  ]
+ }
+]
