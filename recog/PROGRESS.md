@@ -1,5 +1,15 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 8 (new loop): leaf H4, the game asks about pairs the judge is unsure of, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change (`rating/server.py`, `State.pair`, Jaden's file): when the learned judge is active, 80% of pairs (was 50%) draw the
+  opponent from the 5 candidates (was 15) whose judge score is nearest the anchor's, i.e. predicted win probability nearest 50%.
+  Still same-family only (T4). Before the judge exists: unchanged (50%, nearest Elo).
+- Test: `recog/hitl_e2e.py` ALL PASS (judge 75% held-out, 92% on fresh, +132% vs control). No Sol run (no shape change).
+  Not measured: whether uncertain-pair picks speed up the judge's learning with real votes; the real server needs a restart
+  (`bash /tmp/serve.sh`) to use it.
+- Next: H2 (proxies vs the 66+ real votes), then H1, then T-done check / A leaves.
+
 ## 2026-12-03 iteration 7 (new loop): leaf H3, the judge's weight follows the evidence, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change (`human-link.js`, Jaden's file only): new exported `judgeWeight(status, E)`. Weight = 0.3 + 0.7 x evidence x votes,
