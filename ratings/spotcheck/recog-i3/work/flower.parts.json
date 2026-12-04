@@ -1,0 +1,1256 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8487054732488366,
+  "cost": 9.655000000000001,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -33,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -33,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -11,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -11,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     11,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     11,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     33,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     33,
+     10
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     74,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -74,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     -5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     -5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     -5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     -5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     5,
+     -90
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     12.5,
+     -202
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     17.5,
+     -202
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -17.5,
+     -118
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -12.5,
+     -118
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8487054732488366,
+  "cost": 9.655000000000001,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -33,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -33,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -11,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     -11,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     11,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     11,
+     10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     33,
+     -10
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     93,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     33,
+     10
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -76.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     74,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -74,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     -5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     -5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -5,
+     5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     -5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     -5,
+     -90
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     5,
+     -230
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c398",
+    "name": "Sour Punch straws green apple \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     5,
+     5,
+     -90
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     12.5,
+     -202
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     17.5,
+     -202
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -17.5,
+     -118
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -12.5,
+     -118
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9273191697808945,
+  "cost": 11.125,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     -46,
+     -27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     -46,
+     27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     -23,
+     -27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     -23,
+     27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     0,
+     -27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     0,
+     27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     23,
+     -27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     23,
+     27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     46,
+     -27,
+     0
+    ]
+   },
+   {
+    "what": "flower center",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     23,
+     54,
+     54
+    ],
+    "p": [
+     46,
+     27,
+     0
+    ]
+   },
+   {
+    "what": "petal front",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     87.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal back",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -87.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "petal left",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     84,
+     0
+    ]
+   },
+   {
+    "what": "petal right",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     0,
+     -84,
+     0
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     -5,
+     -344.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     -5,
+     -217.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     -5,
+     -90.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     5,
+     -344.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     5,
+     -217.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     5,
+     -90.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     -5,
+     -344.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     -5,
+     -217.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     -5,
+     -90.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     5,
+     -344.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     5,
+     -217.5
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c386",
+    "name": "Old-fashioned candy sticks lime \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     5,
+     -90.5
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     12.5,
+     -289.15
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     12.5,
+     -260.15
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     17.5,
+     -289.15
+    ]
+   },
+   {
+    "what": "left leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     17.5,
+     -260.15
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -17.5,
+     -174.85
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -17.5,
+     -145.85
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -12.5,
+     -174.85
+    ]
+   },
+   {
+    "what": "right leaf",
+    "item": "c428",
+    "name": "Airheads watermelon \u2014 unwrapped bar",
+    "d": [
+     114,
+     5,
+     29
+    ],
+    "p": [
+     0,
+     -12.5,
+     -145.85
+    ]
+   }
+  ]
+ }
+]

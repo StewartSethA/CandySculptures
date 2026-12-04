@@ -8,6 +8,9 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   `recog/render.py OUTDIR NAME...` turns any noun into candy renders: a Sonnet planner writes a part
   plan (sizes in mm, faces, colours), `recog/assemble.js` picks the closest catalog candies and places
   them, the lab's renderer draws them. `recog/spot.py` builds blind spot-check sets from it.
+  Since iteration 3 a part can be a composite (grid of up to 12 copies of one candy) when no single candy
+  is big enough; `recog/solcheck.sh` is two-stage (open answers before Sol sees the families list).
+  Latest own spot-check (Sol): 83% open / 100% forced on the 15 families.
 
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 

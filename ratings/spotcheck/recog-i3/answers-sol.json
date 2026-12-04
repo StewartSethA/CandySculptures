@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "airplane",
+  "pick": "airplane"
+ },
+ "02": {
+  "open": "castle tower",
+  "pick": "tower"
+ },
+ "03": {
+  "open": "red house",
+  "pick": "house"
+ },
+ "04": {
+  "open": "satellite",
+  "pick": "satellite"
+ },
+ "05": {
+  "open": "humanoid robot",
+  "pick": "robot"
+ },
+ "06": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "07": {
+  "open": "race car",
+  "pick": "race car"
+ },
+ "08": {
+  "open": "wooden chair",
+  "pick": "chair"
+ },
+ "09": {
+  "open": "person sweeping with a broom",
+  "pick": "abstract sculpture"
+ },
+ "10": {
+  "open": "wheeled cart",
+  "pick": "bridge"
+ },
+ "11": {
+  "open": "tan dog",
+  "pick": "dog"
+ },
+ "12": {
+  "open": "flowering tree",
+  "pick": "flower"
+ },
+ "13": {
+  "open": "yellow dog",
+  "pick": "dog"
+ },
+ "14": {
+  "open": "airplane",
+  "pick": "airplane"
+ },
+ "15": {
+  "open": "house",
+  "pick": "house"
+ },
+ "16": {
+  "open": "humanoid robot",
+  "pick": "robot"
+ },
+ "17": {
+  "open": "semi-trailer truck",
+  "pick": "truck"
+ },
+ "18": {
+  "open": "race car",
+  "pick": "race car"
+ },
+ "19": {
+  "open": "green tower",
+  "pick": "tower"
+ },
+ "20": {
+  "open": "semi-trailer truck",
+  "pick": "truck"
+ },
+ "21": {
+  "open": "steam locomotive",
+  "pick": "locomotive"
+ },
+ "22": {
+  "open": "person sweeping with a broom",
+  "pick": "abstract sculpture"
+ },
+ "23": {
+  "open": "bridge",
+  "pick": "bridge"
+ },
+ "24": {
+  "open": "satellite",
+  "pick": "satellite"
+ },
+ "25": {
+  "open": "steam locomotive",
+  "pick": "locomotive"
+ },
+ "26": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "27": {
+  "open": "basketball hoop with ball",
+  "pick": "butterfly"
+ },
+ "28": {
+  "open": "flowering tree",
+  "pick": "flower"
+ },
+ "29": {
+  "open": "basketball hoop",
+  "pick": "butterfly"
+ },
+ "30": {
+  "open": "wooden chair",
+  "pick": "chair"
+ }
+}

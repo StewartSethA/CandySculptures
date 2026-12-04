@@ -1,5 +1,36 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 3: composite parts (a part can be a small grid of one candy)
+- Sync: nothing new on `main` from Seth. VALIDATION.log still empty (validator runs after this iteration).
+- Change (`recog/assemble.js` only): every candy is tried in all 6 orientations, alone or as a composite,
+  a grid of up to 12 identical copies (counts per axis = round(wanted / candy), +.06 error per extra copy,
+  +.5 for round shapes, budget-checked). Bulky parts no candy matches now come out at the right size:
+  house walls 140x110x80 went from one flat 150x105x25 Goldbears bag to a stack of red blocks; tower
+  shaft, robot torso, cargo boxes likewise. Children glue to the composite's bounding box. Chair and robot
+  no longer drop parts. Same plans as iteration 2 (cached), so only the assembler changed.
+- Judge fix (`recog/solcheck.sh`): the one-call protocol let Sol read families.txt before writing its open
+  answers. In the first run here (also blocked from writing: opencode auto-rejects writes outside its cwd)
+  every "open" answer was a family name, even for edge-on butterflies; kept only as
+  `recog-i3/sol-picks-not-blind.json`. Now two stages: stage 1 sees ONLY the PNGs and writes open.json,
+  stage 2 gets families.txt and writes picks; opencode runs with cwd = the temp dir.
+- Numbers (Sol, two-stage, 30 renders, 15 names, same plans):
+  - iteration 2 renders re-judged (`recog-i2/rejudge-2stage-sol.json`): **53% open / 80% forced**
+    (one-stage said 60 / 73). House "motorboat", tower "Japanese hanging lantern", locomotive "wagon
+    carrying balls", bridge "wagon", dog "reindeer", butterfly "old-fashioned camera".
+  - iteration 3 (`recog-i3`): **83% open / 100% forced**. Named: airplane, tower ("castle tower"), house
+    ("red house"), satellite, robot, sailboat, race car, chair, dog, flower ("flowering tree"), truck,
+    locomotive ("steam locomotive"), bridge 1 of 2 ("wheeled cart"). Worst: butterfly 0/2 ("basketball
+    hoop"), abstract sculpture 0/2 (by definition; "person sweeping with a broom"), bridge 1/2.
+- Learned: candy size coverage, not the plans, was the bulk-object bottleneck; composites fixed 4 of the
+  6 open misses with no planner change. Butterfly fails on the CAMERA: its wings are x-z sheets on the
+  +-y faces and both 3/4 views (az .65, 2.25) see them nearly edge-on, stacked. Cost rose for bulky things
+  (tower $27 of the $30 budget). Open-answer scoring is substring-of-family, so "flowering tree" counts.
+- Next: (a) choose the two views per sculpture, e.g. among ~8 azimuths/elevations pick the pair with the
+  largest projected silhouette area (fixes flat things seen edge-on: butterfly, flags, signs, any held-out
+  flat object); (b) slide a colliding part along its face instead of dropping it (house still drops a roof
+  slope); (c) pitched roofs/slopes: a stair of decreasing sheets as a composite variant. Check the first
+  VALIDATION.log line: a big gap below 83% means the planner, not the assembler, is the held-out problem.
+
 ## 2026-12-03 iteration 2: thin building candies + planner told to use them
 - Sync: nothing new on `main` from Seth. VALIDATION.log still empty (validator first runs after iteration 3).
 - Judge: iteration 1 was scored by Sonnet checkers; Sol is the judge of record, so re-scored iteration 1's

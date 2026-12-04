@@ -1,11 +1,25 @@
 #!/usr/bin/env bash
 # Blind Sol spot-check (opencode, OpenAI subscription) on manticore.
 #   bash recog/solcheck.sh ratings/spotcheck/NAME [checker-name]
-# Copies only the PNGs + families.txt to a temp dir (never key.json), has Sol answer
-# open-then-pick, writes NAME/answers-<checker>.json, then runs spotcheck.py score.
+# Two stages so the open answers really are blind: stage 1 sees ONLY the PNGs and writes
+# open.json; stage 2 then gets families.txt and writes picks. (One combined stage let Sol read
+# the list before committing to open answers, iteration 3.) opencode runs with cwd = the temp
+# dir, since it auto-rejects writes outside its project dir. Never sees key.json.
+# Writes NAME/answers-<checker>.json, then runs spotcheck.py score.
 set -eu
 dir=$(realpath "$1"); who=${2:-sol}; OC=${OC:-~/.opencode/bin/opencode}; SOL=${SOL:-openai/gpt-5.6-sol}
-tmp=$(mktemp -d); cp "$dir"/*.png "$tmp"/; cp "$dir"/families.txt "$tmp"/hidden-families.txt
-timeout 1800 "$OC" run -m "$SOL" "You are a blind judge. Folder $tmp has PNG renders of small sculptures made of candy pieces, each meant to depict something. Look at every PNG with your read tool, briefly, as a person glancing would. Step 1: for each, write in a few words what it depicts with no hints (open), or 'nothing recognizable'. Only after ALL open answers are decided, read $tmp/hidden-families.txt and pick the single best entry for each (pick). Read no other files. Write $tmp/answers.json as {\"01\": {\"open\": \"...\", \"pick\": \"...\"}, ...} using the PNG file names without .png as keys. Reply done." < /dev/null > "$tmp/sol.log" 2>&1 || true
-cp "$tmp/answers.json" "$dir/answers-$who.json"
-cd ~/CandySculptures && .venv/bin/python rating/spotcheck.py score "$dir"
+REPO=$(cd "$(dirname "$0")/.." && pwd); PY=${PY:-$REPO/.venv/bin/python}
+tmp=$(mktemp -d); cp "$dir"/*.png "$tmp"/
+cd "$tmp"
+timeout 1800 "$OC" run -m "$SOL" "You are a blind judge. This folder has PNG renders of small sculptures made of candy pieces, each meant to depict something. Look at every PNG with your read tool, briefly, as a person glancing would. For each, write in a few words what it depicts, as specifically as you can, or 'nothing recognizable'. Read no other files. Write open.json in this folder as {\"01\": \"...\", \"02\": \"...\", ...} using the PNG file names without .png as keys. Reply done." < /dev/null > "$tmp/sol-open.log" 2>&1 || true
+[ -s open.json ] || { echo "stage 1 wrote no open.json; see $tmp/sol-open.log" >&2; exit 1; }
+cp "$dir"/families.txt "$tmp"/families.txt
+timeout 1800 "$OC" run -m "$SOL" "This folder has PNG renders of candy sculptures and open.json, a judge's free-text guess of what each depicts. Read families.txt (the list of possible subjects). For each PNG, pick the single best entry from families.txt for what it depicts (look at the PNG again if unsure). Do not change open.json. Write picks.json in this folder as {\"01\": \"<entry>\", ...}. Reply done." < /dev/null > "$tmp/sol-pick.log" 2>&1 || true
+[ -s picks.json ] || { echo "stage 2 wrote no picks.json; see $tmp/sol-pick.log" >&2; exit 1; }
+"$PY" - "$tmp" "$dir/answers-$who.json" <<'PY'
+import json, sys
+t, out = sys.argv[1], sys.argv[2]
+o, p = json.load(open(f"{t}/open.json")), json.load(open(f"{t}/picks.json"))
+json.dump({k: {"open": o[k], "pick": p.get(k, "")} for k in sorted(o)}, open(out, "w"), indent=1)
+PY
+cd "$REPO" && "$PY" rating/spotcheck.py score "$dir"
