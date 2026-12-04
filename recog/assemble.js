@@ -31,6 +31,7 @@
       cone: m === "cone" ? 0 : m === "frustum" || m === "gem" ? .4 : 1,
       lollipop: m === "lollipop" ? 0 : 1,
       stick: m === "lollipop" ? .4 : (d[1] < .3 * d[0] ? 0 : .7),
+      sheet: m === "box" && d[2] < .15 * d[1] ? 0 : d[2] < .3 * d[1] ? .4 : 1,
     }[shape];
     return ok ?? 0;
   }
