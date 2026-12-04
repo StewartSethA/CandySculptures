@@ -1,5 +1,19 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 9 (new loop): leaf H2, proxies vs the real votes, zero Claude calls
+- Sync: nothing new on `main` from Seth.
+- Change: new `recog/h2_proxies.py` (read-only; `.venv/bin/python recog/h2_proxies.py`). 66 decisive votes, all 66 have both sculptures in
+  the pool; only 2 of 66 pair the same family (they predate T4).
+- Result: **cannot tell yet.** (a) The lab's score and CLIP recognizability are NOT stored in `pool.jsonl`, so they cannot be checked
+  against these votes at all (the votes came from the pre-template game). (b) The learned judge, 5-fold held-out over 20 reshuffles:
+  mean 0.56 (0.48 to 0.62), binomial 95% interval 0.44 to 0.67: indistinguishable from chance, far from the 0.75 seen in the simulated
+  rater (HE), so with real votes it sits at the 0.55 bar and should not steer. (c) Best single geometry feature: symmetry_y 0.63
+  (0.51 to 0.74), picked from 18 so luck alone gives about that. Nothing else beats 0.60.
+- Learned: to make H2 answerable, the pool needs the lab score and CLIP fidelity per candidate. Not done (would touch `human-link.js`
+  payload and `rating/server.py`; small, Jaden's files): next leaf-sized change, then re-run this script once template-era votes exist.
+- DONE check: T leaves done, own spot-checks 80% / 67% open, last VALIDATION.log line PASS (83%), so `recog/DONE` is written.
+  Open: H1, H2 data, A/B/C/D leaves; the loop can be restarted by deleting `recog/DONE`.
+
 ## 2026-12-03 iteration 8 (new loop): leaf H4, the game asks about pairs the judge is unsure of, zero Claude calls
 - Sync: nothing new on `main` from Seth.
 - Change (`rating/server.py`, `State.pair`, Jaden's file): when the learned judge is active, 80% of pairs (was 50%) draw the

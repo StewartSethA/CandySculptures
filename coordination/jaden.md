@@ -103,3 +103,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
 - 2026-12-03 (recog iter 5): `rating/server.py` `State.pair` now pairs two candidates of the same intended family (T4). Restart the server to pick it up.
 
 - 2026-12-03 iter 8: `rating/server.py` `State.pair` now asks 80% near-50% pairs once the judge is active (H4). Restart server to apply.
+
+## 2026-12-03 recog iteration 9
+- Added `recog/h2_proxies.py` (read-only). On the 66 real votes the learned judge is at chance (0.56, interval 0.44 to 0.67) and the lab
+  score/CLIP cannot be checked (not stored in the pool). Shared files touched: none.
