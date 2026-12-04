@@ -1,0 +1,971 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9706425346590881,
+  "cost": 26.849999999999987,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -30,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -18,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     -6,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     18,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     12,
+     230
+    ],
+    "p": [
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     -25,
+     -25,
+     175
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     -25,
+     25,
+     175
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     25,
+     -25,
+     175
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     25,
+     25,
+     175
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     53.5,
+     0,
+     40.25
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     52.5,
+     -22.5,
+     -23
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     52.5,
+     22.5,
+     -23
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     42,
+     -123
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     42,
+     -61
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -42,
+     -123
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     0,
+     -42,
+     -61
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     70,
+     0,
+     -123.25
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     70,
+     0,
+     -72.25
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     115,
+     0,
+     -123.25
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     115,
+     0,
+     -72.25
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -115,
+     0,
+     -123.25
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -115,
+     0,
+     -72.25
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -70,
+     0,
+     -123.25
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -70,
+     0,
+     -72.25
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -140
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     -225
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.026999868426723,
+  "cost": 26.914999999999996,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     -30,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     -18,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     -6,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     6,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     18,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c435",
+    "name": "Hershey's cookies 'n' creme giant bar \u2014 unwrapped giant bar",
+    "d": [
+     12,
+     95,
+     230
+    ],
+    "p": [
+     30,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     19,
+     67,
+     110
+    ],
+    "p": [
+     -28.5,
+     0,
+     170
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     19,
+     67,
+     110
+    ],
+    "p": [
+     -9.5,
+     0,
+     170
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     19,
+     67,
+     110
+    ],
+    "p": [
+     9.5,
+     0,
+     170
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     19,
+     67,
+     110
+    ],
+    "p": [
+     28.5,
+     0,
+     170
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     12,
+     55,
+     55
+    ],
+    "p": [
+     42,
+     0,
+     40.25
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     40.5,
+     0,
+     -23
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     0,
+     53.5,
+     -92
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     0,
+     -53.5,
+     -92
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     67,
+     0,
+     -97.75
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     62,
+     12,
+     90
+    ],
+    "p": [
+     -67,
+     0,
+     -97.75
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     70,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -140
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     0,
+     0,
+     -198.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0456026121972084,
+  "cost": 2.955,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     0,
+     -48
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "fuselage",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     0,
+     48
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     45,
+     51
+    ],
+    "p": [
+     -15,
+     0,
+     97.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     45,
+     51
+    ],
+    "p": [
+     -5,
+     0,
+     97.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     45,
+     51
+    ],
+    "p": [
+     5,
+     0,
+     97.5
+    ]
+   },
+   {
+    "what": "nose cone",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     45,
+     51
+    ],
+    "p": [
+     15,
+     0,
+     97.5
+    ]
+   },
+   {
+    "what": "window",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     24,
+     0,
+     25.2
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     23,
+     0,
+     -20.4
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     23,
+     0,
+     -14.399999999999999
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     23,
+     0,
+     -8.399999999999999
+    ]
+   },
+   {
+    "what": "fin left",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     29,
+     -57.599999999999994
+    ]
+   },
+   {
+    "what": "fin right",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     0,
+     -29,
+     -57.599999999999994
+    ]
+   },
+   {
+    "what": "fin front",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     42.5,
+     0,
+     -61.19999999999999
+    ]
+   },
+   {
+    "what": "fin back",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     10,
+     51
+    ],
+    "p": [
+     -42.5,
+     0,
+     -61.19999999999999
+    ]
+   },
+   {
+    "what": "engine nozzle",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     24,
+     24,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -83
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c463",
+    "name": "Brach's gumdrops orange \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -124
+    ]
+   },
+   {
+    "what": "flame",
+    "item": "c463",
+    "name": "Brach's gumdrops orange \u2014 single drop",
+    "d": [
+     22,
+     22,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -104
+    ]
+   }
+  ]
+ }
+]

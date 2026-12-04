@@ -1,0 +1,160 @@
+{
+ "name": "butterfly",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    25.0,
+    18.0,
+    120.0
+   ],
+   "shape": "rounded",
+   "color": "#3a2418"
+  },
+  {
+   "what": "head",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    28.0
+   ],
+   "shape": "ball",
+   "color": "#3a2418"
+  },
+  {
+   "what": "left antenna",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0.5
+   ],
+   "dims": [
+    8.0,
+    8.0,
+    60.0
+   ],
+   "shape": "stick",
+   "color": "#222222"
+  },
+  {
+   "what": "right antenna",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    -0.5
+   ],
+   "dims": [
+    8.0,
+    8.0,
+    60.0
+   ],
+   "shape": "stick",
+   "color": "#222222"
+  },
+  {
+   "what": "left upper wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.55
+   ],
+   "dims": [
+    90.0,
+    6.0,
+    70.0
+   ],
+   "shape": "sheet",
+   "color": "#ff7a00"
+  },
+  {
+   "what": "right upper wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0.55
+   ],
+   "dims": [
+    90.0,
+    6.0,
+    70.0
+   ],
+   "shape": "sheet",
+   "color": "#ff7a00"
+  },
+  {
+   "what": "left lower wing",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    70.0,
+    6.0,
+    55.0
+   ],
+   "shape": "sheet",
+   "color": "#ffc21a"
+  },
+  {
+   "what": "right lower wing",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    -0.6
+   ],
+   "dims": [
+    70.0,
+    6.0,
+    55.0
+   ],
+   "shape": "sheet",
+   "color": "#ffc21a"
+  },
+  {
+   "what": "left wing spot",
+   "parent": 4,
+   "face": "+y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "right wing spot",
+   "parent": 5,
+   "face": "-y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  }
+ ]
+}

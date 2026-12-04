@@ -116,7 +116,10 @@
     }
     return { parts, groups: groups.length, dropped, scale, err: groups.length ? err / groups.length : 9, cost: L.cost(parts, L.defaults.R) };
   }
-  function montage(parts, size = 384, views = [[.65, .43], [2.25, .43]]) {
+  // Two front 3/4 views from above: the camera sits at -(sin az, cos az) horizontally, so az in
+  // (pi, 2pi) sees the plan's front (+x). (Before iteration 4 the lab renderer painted far faces
+  // over near ones, so the old .65 / 2.25 views looked like mirrored front views from below.)
+  function montage(parts, size = 384, views = [[Math.PI + .65, .5], [Math.PI + 2.25, .08]]) {
     const c = document.createElement("canvas"); c.width = size * views.length; c.height = size; const x = c.getContext("2d");
     views.forEach(([az, el], i) => x.drawImage(window.candyLab.render(parts, az, el, size), i * size, 0));
     return c.toDataURL("image/png");

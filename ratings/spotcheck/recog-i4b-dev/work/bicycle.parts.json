@@ -1,0 +1,566 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6928828399832202,
+  "cost": 1.9800000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     175,
+     14,
+     14
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "back left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "back right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -39.375,
+     0,
+     70.5
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -39.375,
+     0,
+     144
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     70,
+     0,
+     70.5
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     70,
+     0,
+     139
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     0,
+     21,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7654560701877664,
+  "cost": 2.7199999999999998,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     175,
+     14,
+     14
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "back left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "back right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -39.375,
+     0,
+     29
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     -39.375,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -39.375,
+     0,
+     105
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     70,
+     0,
+     29
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     70,
+     0,
+     73
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     70,
+     0,
+     100
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     0,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     36,
+     12,
+     14
+    ],
+    "p": [
+     0,
+     23,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7662531591879179,
+  "cost": 2.3049999999999997,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "frame bar",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     175,
+     14,
+     14
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "back left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     12,
+     0
+    ]
+   },
+   {
+    "what": "back right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -70,
+     -12,
+     0
+    ]
+   },
+   {
+    "what": "seat post",
+    "item": "c351",
+    "name": "PEZ cherry \u2014 refill roll",
+    "d": [
+     14,
+     15,
+     59
+    ],
+    "p": [
+     -39.375,
+     0,
+     36.5
+    ]
+   },
+   {
+    "what": "saddle",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     53,
+     22,
+     20
+    ],
+    "p": [
+     -39.375,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "handlebar stem",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     70,
+     0,
+     70.5
+    ]
+   },
+   {
+    "what": "handlebar",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     127,
+     10
+    ],
+    "p": [
+     70,
+     0,
+     139
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     8.5,
+     0
+    ]
+   },
+   {
+    "what": "chainring",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     30,
+     3,
+     30
+    ],
+    "p": [
+     0,
+     11.5,
+     0
+    ]
+   },
+   {
+    "what": "pedal",
+    "item": "c153",
+    "name": "Tootsie Roll vanilla \u2014 mini roll",
+    "d": [
+     36,
+     14,
+     12
+    ],
+    "p": [
+     0,
+     20,
+     0
+    ]
+   }
+  ]
+ }
+]

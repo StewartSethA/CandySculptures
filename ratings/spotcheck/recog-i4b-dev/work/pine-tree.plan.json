@@ -1,0 +1,96 @@
+{
+ "name": "pine tree",
+ "parts": [
+  {
+   "what": "trunk",
+   "parent": -1,
+   "dims": [
+    30.0,
+    30.0,
+    80.0
+   ],
+   "shape": "cylinder",
+   "color": "#6b4423"
+  },
+  {
+   "what": "bottom tier",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    150.0,
+    150.0,
+    50.0
+   ],
+   "shape": "cone",
+   "color": "#1f6b34"
+  },
+  {
+   "what": "middle tier",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    110.0,
+    110.0,
+    50.0
+   ],
+   "shape": "cone",
+   "color": "#257a3c"
+  },
+  {
+   "what": "upper tier",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    70.0,
+    70.0,
+    45.0
+   ],
+   "shape": "cone",
+   "color": "#2c8a45"
+  },
+  {
+   "what": "top tip",
+   "parent": 3,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    35.0
+   ],
+   "shape": "cone",
+   "color": "#349a4f"
+  },
+  {
+   "what": "star",
+   "parent": 4,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    22.0,
+    22.0,
+    22.0
+   ],
+   "shape": "ball",
+   "color": "#f2c230"
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "name": "helicopter",
+ "parts": [
+  {
+   "what": "cabin",
+   "parent": -1,
+   "dims": [
+    110.0,
+    60.0,
+    65.0
+   ],
+   "shape": "rounded",
+   "color": "#d62828"
+  },
+  {
+   "what": "windshield",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.35
+   ],
+   "dims": [
+    6.0,
+    48.0,
+    30.0
+   ],
+   "shape": "sheet",
+   "color": "#8ecae6"
+  },
+  {
+   "what": "tail boom",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0.4
+   ],
+   "dims": [
+    120.0,
+    18.0,
+    18.0
+   ],
+   "shape": "cylinder",
+   "color": "#d62828"
+  },
+  {
+   "what": "tail fin",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0.9,
+    0
+   ],
+   "dims": [
+    25.0,
+    6.0,
+    40.0
+   ],
+   "shape": "sheet",
+   "color": "#f4d35e"
+  },
+  {
+   "what": "tail rotor",
+   "parent": 2,
+   "face": "+y",
+   "at": [
+    0.9,
+    0.3
+   ],
+   "dims": [
+    30.0,
+    6.0,
+    30.0
+   ],
+   "shape": "disc",
+   "color": "#333333"
+  },
+  {
+   "what": "rotor mast",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    30.0
+   ],
+   "shape": "stick",
+   "color": "#555555"
+  },
+  {
+   "what": "main rotor blade A",
+   "parent": 5,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    220.0,
+    20.0,
+    6.0
+   ],
+   "shape": "sheet",
+   "color": "#333333"
+  },
+  {
+   "what": "left skid",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    0.7
+   ],
+   "dims": [
+    130.0,
+    10.0,
+    10.0
+   ],
+   "shape": "stick",
+   "color": "#555555"
+  },
+  {
+   "what": "right skid",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    -0.7
+   ],
+   "dims": [
+    130.0,
+    10.0,
+    10.0
+   ],
+   "shape": "stick",
+   "color": "#555555"
+  },
+  {
+   "what": "left skid strut front",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.5,
+    0.7
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#555555"
+  },
+  {
+   "what": "left skid strut back",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.5,
+    0.7
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    20.0
+   ],
+   "shape": "cylinder",
+   "color": "#555555"
+  }
+ ]
+}

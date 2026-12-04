@@ -1,0 +1,2201 @@
+[
+ {
+  "dropped": 1,
+  "err": 1.788128133152404,
+  "cost": 29.630000000000017,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     -30,
+     210
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     -30,
+     270
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     30,
+     210
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     30,
+     270
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     -30,
+     210
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     -30,
+     270
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     30,
+     210
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     30,
+     270
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     -45,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     0,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     45,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     -45,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     45,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     -45,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     0,
+     305
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     45,
+     305
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     -20,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     0,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     20,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -20,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     20,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     -20,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     0,
+     356.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     20,
+     356.5
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c115",
+    "name": "Starburst tropical \u2014 standard roll",
+    "d": [
+     68,
+     22,
+     16
+    ],
+    "p": [
+     94,
+     0,
+     240
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     75.5,
+     -30,
+     264
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     75.5,
+     -30,
+     216
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     121.5,
+     143.25
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     214.5,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     -214.5,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     -121.5,
+     143.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.8627286222964095,
+  "cost": 24.410000000000004,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c206",
+    "name": "Haribo Happy Cola \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     70
+    ],
+    "p": [
+     -25,
+     -25,
+     215
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     70
+    ],
+    "p": [
+     -25,
+     25,
+     215
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     70
+    ],
+    "p": [
+     25,
+     -25,
+     215
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     70
+    ],
+    "p": [
+     25,
+     25,
+     215
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     95,
+     230,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     256
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     -20,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     0,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     20,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -20,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     20,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     -20,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     0,
+     308.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     20,
+     308.5
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c029",
+    "name": "Reese's Big Cup \u2014 single cup",
+    "d": [
+     54,
+     23,
+     54
+    ],
+    "p": [
+     77,
+     0,
+     215
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     64.5,
+     -25,
+     229
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     64.5,
+     -25,
+     201
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     121.5,
+     143.25
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     214.5,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     -214.5,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c162",
+    "name": "Tootsie Roll lime \u2014 large roll",
+    "d": [
+     22,
+     93,
+     20
+    ],
+    "p": [
+     0,
+     -121.5,
+     143.25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 1.864527702621929,
+  "cost": 22.289999999999996,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     -52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -62.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     12.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "bottom snowball",
+    "item": "c204",
+    "name": "Haribo Twin Snakes \u2014 standard pouch",
+    "d": [
+     105,
+     150,
+     25
+    ],
+    "p": [
+     52.5,
+     0,
+     62.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     37.5,
+     127.5
+    ]
+   },
+   {
+    "what": "middle snowball",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     62.5,
+     127.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     -24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     -24,
+     252
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -40,
+     24,
+     252
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     -24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     -24,
+     252
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     0,
+     24,
+     252
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     -24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     -24,
+     252
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     24,
+     204
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     40,
+     24,
+     252
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     -45,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     0,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -45,
+     45,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     -45,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     45,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     -45,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     0,
+     281
+    ]
+   },
+   {
+    "what": "top hat brim",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     45,
+     45,
+     281
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     -20,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     0,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -22,
+     20,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -20,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     20,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     -20,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     0,
+     332.5
+    ]
+   },
+   {
+    "what": "top hat crown",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     22,
+     20,
+     332.5
+    ]
+   },
+   {
+    "what": "carrot nose",
+    "item": "c115",
+    "name": "Starburst tropical \u2014 standard roll",
+    "d": [
+     68,
+     22,
+     16
+    ],
+    "p": [
+     94,
+     0,
+     228
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     74.5,
+     -24,
+     247.2
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c376",
+    "name": "Lindt Lindor milk \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     74.5,
+     -24,
+     208.8
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     100,
+     21
+    ],
+    "p": [
+     0,
+     125,
+     143.25
+    ]
+   },
+   {
+    "what": "left stick arm",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     100,
+     21
+    ],
+    "p": [
+     0,
+     225,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     100,
+     21
+    ],
+    "p": [
+     0,
+     -225,
+     143.25
+    ]
+   },
+   {
+    "what": "right stick arm",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     100,
+     21
+    ],
+    "p": [
+     0,
+     -125,
+     143.25
+    ]
+   }
+  ]
+ }
+]

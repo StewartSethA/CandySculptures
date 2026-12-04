@@ -1,0 +1,1091 @@
+[
+ {
+  "dropped": 1,
+  "err": 0.8555516442436865,
+  "cost": 5.994999999999998,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     -19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     -19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     0,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     0,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     -19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     -19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     0,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     0,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     19,
+     26
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     131.5,
+     0,
+     -21.5
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     67,
+     43
+    ],
+    "p": [
+     131.5,
+     0,
+     21.5
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -132,
+     -8,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -132,
+     8,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -162.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c425",
+    "name": "Airheads cherry \u2014 unwrapped bar",
+    "d": [
+     5,
+     29,
+     114
+    ],
+    "p": [
+     -157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -25.5,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     25.5,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -10.899999999999999,
+     0,
+     -74.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     76.3,
+     33.5,
+     18.2
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     76.3,
+     -33.5,
+     18.2
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     10.9,
+     33.5,
+     -15.600000000000001
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.8850112998991491,
+  "cost": 5.949999999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     -19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     -19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     0,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     0,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     -54.5,
+     19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     -19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     -19,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     0,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     0,
+     26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     19,
+     -26
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     109,
+     19,
+     52
+    ],
+    "p": [
+     54.5,
+     19,
+     26
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     135,
+     -19,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     135,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c028",
+    "name": "Reese's white creme \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     135,
+     19,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -132,
+     -8,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c023",
+    "name": "Reese's milk chocolate \u2014 single cup",
+    "d": [
+     46,
+     16,
+     46
+    ],
+    "p": [
+     -132,
+     8,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -160,
+     -5,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c384",
+    "name": "Old-fashioned candy sticks cherry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -160,
+     5,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -25.5,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     25.5,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c019",
+    "name": "Kit Kat duos mint dark \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     -10.899999999999999,
+     0,
+     -74.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     76.3,
+     33.5,
+     18.2
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     76.3,
+     -33.5,
+     18.2
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     10.9,
+     33.5,
+     -15.600000000000001
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 1,
+  "err": 0.8940473596244236,
+  "cost": 8.085,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     -75,
+     -25,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     -75,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     -75,
+     25,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     75,
+     -25,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     75,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     75,
+     25,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     176,
+     -28.5,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     176,
+     -9.5,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     176,
+     9.5,
+     0
+    ]
+   },
+   {
+    "what": "head snout",
+    "item": "c024",
+    "name": "Reese's milk chocolate \u2014 two-cup pack",
+    "d": [
+     52,
+     19,
+     109
+    ],
+    "p": [
+     176,
+     28.5,
+     0
+    ]
+   },
+   {
+    "what": "tail stalk",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     43,
+     45
+    ],
+    "p": [
+     -183.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -227.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -224.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -221.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c421",
+    "name": "Sour Punch strawberry belt \u2014 single belt",
+    "d": [
+     3,
+     25,
+     200
+    ],
+    "p": [
+     -218.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     -4,
+     83.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     0,
+     83.5
+    ]
+   },
+   {
+    "what": "dorsal fin",
+    "item": "c438",
+    "name": "Honey Maid graham cracker \u2014 full sheet",
+    "d": [
+     125,
+     4,
+     62
+    ],
+    "p": [
+     0,
+     4,
+     83.5
+    ]
+   },
+   {
+    "what": "belly fin",
+    "item": "c014",
+    "name": "Kit Kat milk chocolate \u2014 standard",
+    "d": [
+     90,
+     12,
+     62
+    ],
+    "p": [
+     -15,
+     0,
+     -83.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     105,
+     42.5,
+     18.375
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     10,
+     31
+    ],
+    "p": [
+     105,
+     -42.5,
+     18.375
+    ]
+   },
+   {
+    "what": "left side fin",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     10,
+     45
+    ],
+    "p": [
+     15,
+     42.5,
+     -15.75
+    ]
+   }
+  ]
+ }
+]

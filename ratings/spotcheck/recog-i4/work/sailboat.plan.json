@@ -1,0 +1,144 @@
+{
+ "name": "sailboat",
+ "parts": [
+  {
+   "what": "hull",
+   "parent": -1,
+   "dims": [
+    160.0,
+    55.0,
+    35.0
+   ],
+   "shape": "rounded",
+   "color": "#8b4a2b"
+  },
+  {
+   "what": "bow",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    40.0,
+    40.0,
+    35.0
+   ],
+   "shape": "cone",
+   "color": "#8b4a2b"
+  },
+  {
+   "what": "mast",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    150.0
+   ],
+   "shape": "stick",
+   "color": "#5a3a20"
+  },
+  {
+   "what": "main sail",
+   "parent": 2,
+   "face": "-x",
+   "at": [
+    0,
+    0.1
+   ],
+   "dims": [
+    60.0,
+    6.0,
+    120.0
+   ],
+   "shape": "sheet",
+   "color": "#ffffff"
+  },
+  {
+   "what": "front sail",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    -0.2
+   ],
+   "dims": [
+    45.0,
+    6.0,
+    95.0
+   ],
+   "shape": "sheet",
+   "color": "#f2f2f2"
+  },
+  {
+   "what": "flag",
+   "parent": 2,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    22.0,
+    6.0,
+    22.0
+   ],
+   "shape": "sheet",
+   "color": "#e02020"
+  },
+  {
+   "what": "keel stripe",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    130.0,
+    6.0,
+    10.0
+   ],
+   "shape": "sheet",
+   "color": "#2060c0"
+  },
+  {
+   "what": "keel stripe other side",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    130.0,
+    6.0,
+    10.0
+   ],
+   "shape": "sheet",
+   "color": "#2060c0"
+  },
+  {
+   "what": "rudder",
+   "parent": 0,
+   "face": "-x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    20.0,
+    6.0,
+    30.0
+   ],
+   "shape": "sheet",
+   "color": "#5a3a20"
+  }
+ ]
+}

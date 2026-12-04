@@ -1,0 +1,125 @@
+{
+ "export": "recog/render.py",
+ "key": {
+  "01": {
+   "id": "bicycle-2",
+   "family": "bicycle"
+  },
+  "02": {
+   "id": "snowman-1",
+   "family": "snowman"
+  },
+  "03": {
+   "id": "mushroom-1",
+   "family": "mushroom"
+  },
+  "04": {
+   "id": "pine-tree-2",
+   "family": "pine tree"
+  },
+  "05": {
+   "id": "umbrella-2",
+   "family": "umbrella"
+  },
+  "06": {
+   "id": "teapot-1",
+   "family": "teapot"
+  },
+  "07": {
+   "id": "guitar-2",
+   "family": "guitar"
+  },
+  "08": {
+   "id": "giraffe-1",
+   "family": "giraffe"
+  },
+  "09": {
+   "id": "helicopter-2",
+   "family": "helicopter"
+  },
+  "10": {
+   "id": "fish-1",
+   "family": "fish"
+  },
+  "11": {
+   "id": "coffee-mug-1",
+   "family": "coffee mug"
+  },
+  "12": {
+   "id": "piano-2",
+   "family": "piano"
+  },
+  "13": {
+   "id": "coffee-mug-2",
+   "family": "coffee mug"
+  },
+  "14": {
+   "id": "bicycle-1",
+   "family": "bicycle"
+  },
+  "15": {
+   "id": "mushroom-2",
+   "family": "mushroom"
+  },
+  "16": {
+   "id": "umbrella-1",
+   "family": "umbrella"
+  },
+  "17": {
+   "id": "bed-2",
+   "family": "bed"
+  },
+  "18": {
+   "id": "guitar-1",
+   "family": "guitar"
+  },
+  "19": {
+   "id": "snowman-2",
+   "family": "snowman"
+  },
+  "20": {
+   "id": "bed-1",
+   "family": "bed"
+  },
+  "21": {
+   "id": "desk-lamp-2",
+   "family": "desk lamp"
+  },
+  "22": {
+   "id": "helicopter-1",
+   "family": "helicopter"
+  },
+  "23": {
+   "id": "fish-2",
+   "family": "fish"
+  },
+  "24": {
+   "id": "pine-tree-1",
+   "family": "pine tree"
+  },
+  "25": {
+   "id": "desk-lamp-1",
+   "family": "desk lamp"
+  },
+  "26": {
+   "id": "teapot-2",
+   "family": "teapot"
+  },
+  "27": {
+   "id": "rocket-2",
+   "family": "rocket"
+  },
+  "28": {
+   "id": "piano-1",
+   "family": "piano"
+  },
+  "29": {
+   "id": "rocket-1",
+   "family": "rocket"
+  },
+  "30": {
+   "id": "giraffe-2",
+   "family": "giraffe"
+  }
+ }
+}

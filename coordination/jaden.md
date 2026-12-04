@@ -51,6 +51,11 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   `assets/candy/c383.svg`..`c467.svg`. Existing items untouched. Made by `recog/add_candies.py`. Default
   behaviour change: the lab's evolution pool now includes them too (all use existing morphology kinds)
   (2026-12-03, recog iteration 2).
+- `browser-engine.js` `render()`: **bug fix, changes default lab renders.** Faces were painted
+  near-first (`faces.sort((a,b)=>a.depth-b.depth)`), so far faces covered near ones and every render
+  looked like a mirrored view from below. Now far-first. Seth: with correct depth, the lab's `montage`
+  azimuths .65 / 2.25 look at a sculpture's -x side from above; if your grammars treat +x as front, use
+  pi+.65 / pi+2.25 (recog/assemble.js does). Silhouette/CLIP inputs change accordingly (2026-12-03, recog iteration 4).
 - `browser.html`, `index.html`: one `<script src="ads.js">` line at the end of each (2026-12-03).
 - `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.

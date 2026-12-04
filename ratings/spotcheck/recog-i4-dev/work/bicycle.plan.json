@@ -1,0 +1,176 @@
+{
+ "name": "bicycle",
+ "parts": [
+  {
+   "what": "frame bar",
+   "parent": -1,
+   "dims": [
+    150.0,
+    14.0,
+    14.0
+   ],
+   "shape": "stick",
+   "color": "#d62828"
+  },
+  {
+   "what": "front left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0.8,
+    0
+   ],
+   "dims": [
+    48.0,
+    8.0,
+    48.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "front right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    0.8,
+    0
+   ],
+   "dims": [
+    48.0,
+    8.0,
+    48.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "back left wheel",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    -0.8,
+    0
+   ],
+   "dims": [
+    48.0,
+    8.0,
+    48.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "back right wheel",
+   "parent": 0,
+   "face": "-y",
+   "at": [
+    -0.8,
+    0
+   ],
+   "dims": [
+    48.0,
+    8.0,
+    48.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "seat post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.45,
+    0
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    55.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "saddle",
+   "parent": 5,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    45.0,
+    22.0,
+    10.0
+   ],
+   "shape": "rounded",
+   "color": "#3a2418"
+  },
+  {
+   "what": "handlebar stem",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.8,
+    0
+   ],
+   "dims": [
+    10.0,
+    10.0,
+    65.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "handlebar",
+   "parent": 7,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    10.0,
+    75.0,
+    10.0
+   ],
+   "shape": "stick",
+   "color": "#222222"
+  },
+  {
+   "what": "chainring",
+   "parent": 0,
+   "face": "+y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    34.0,
+    6.0,
+    34.0
+   ],
+   "shape": "disc",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "pedal",
+   "parent": 9,
+   "face": "+y",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    8.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#222222"
+  }
+ ]
+}

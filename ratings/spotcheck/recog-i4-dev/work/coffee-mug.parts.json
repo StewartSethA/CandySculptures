@@ -1,0 +1,926 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.0578274012381452,
+  "cost": 3.045000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     40
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -22.5,
+     -22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -22.5,
+     22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     22.5,
+     -22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     22.5,
+     22.5,
+     65
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     0,
+     55.5,
+     36
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     0,
+     55.5,
+     -36
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     14,
+     59
+    ],
+    "p": [
+     0,
+     70,
+     36
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     52.5,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0634306372663993,
+  "cost": 2.5000000000000004,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     -24,
+     -24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     -24,
+     24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     24,
+     -24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     -20,
+     24,
+     24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     -24,
+     -24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     -24,
+     24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     24,
+     -24
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     40,
+     48,
+     48
+    ],
+    "p": [
+     20,
+     24,
+     24
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     -15,
+     -15,
+     52
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     -15,
+     15,
+     52
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     15,
+     -15,
+     52
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     15,
+     15,
+     52
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     54.5,
+     28.799999999999997
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     54.5,
+     -28.799999999999997
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     67.5,
+     28.799999999999997
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     43,
+     0,
+     -9
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     43,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     43,
+     0,
+     3
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     6,
+     62,
+     6
+    ],
+    "p": [
+     43,
+     0,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0773431274823593,
+  "cost": 3.4200000000000004,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     -24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     -24,
+     24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     -24,
+     40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     -40
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     0
+    ]
+   },
+   {
+    "what": "mug body",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     24,
+     24,
+     40
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -22.5,
+     -22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -22.5,
+     22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     22.5,
+     -22.5,
+     65
+    ]
+   },
+   {
+    "what": "coffee surface",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     22.5,
+     22.5,
+     65
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c354",
+    "name": "PEZ orange \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     0,
+     55.5,
+     36
+    ]
+   },
+   {
+    "what": "handle bottom bar",
+    "item": "c354",
+    "name": "PEZ orange \u2014 refill roll",
+    "d": [
+     59,
+     15,
+     14
+    ],
+    "p": [
+     0,
+     55.5,
+     -36
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     69.5,
+     14
+    ]
+   },
+   {
+    "what": "handle outer bar",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     69.5,
+     58
+    ]
+   },
+   {
+    "what": "red band",
+    "item": "c306",
+    "name": "Fruit Roll-Ups tropical tie-dye \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     52.5,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+]

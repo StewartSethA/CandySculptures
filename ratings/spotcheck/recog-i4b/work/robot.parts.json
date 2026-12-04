@@ -1,0 +1,1451 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9810955590369451,
+  "cost": 24.19499999999999,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     -42,
+     -38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     -42,
+     38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     -14,
+     -38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     -14,
+     38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     14,
+     -38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     14,
+     38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     42,
+     -38,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c365",
+    "name": "Pocky chocolate \u2014 standard box",
+    "d": [
+     28,
+     76,
+     160
+    ],
+    "p": [
+     42,
+     38,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     60.5,
+     0,
+     -1.5
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c305",
+    "name": "Fruit Roll-Ups strawberry \u2014 single wrapped",
+    "d": [
+     9,
+     98,
+     35
+    ],
+    "p": [
+     60.5,
+     0,
+     33.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     90
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     110
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     130
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     150
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     170
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     90
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     110
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     130
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     150
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     170
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     52.5,
+     0,
+     155
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     52.5,
+     0,
+     105
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     27.5,
+     202
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     27.5,
+     246
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -27.5,
+     202
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -27.5,
+     246
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     88.5,
+     -20.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     88.5,
+     68.5
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -88.5,
+     -20.5
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c361",
+    "name": "Push Pop strawberry \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -88.5,
+     68.5
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     20,
+     -137.5
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     29,
+     -137.5
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     38,
+     -137.5
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     47,
+     -137.5
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     56,
+     -137.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -56,
+     -137.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -47,
+     -137.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -38,
+     -137.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -29,
+     -137.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     43,
+     9,
+     115
+    ],
+    "p": [
+     0,
+     -20,
+     -137.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     8.600000000000001,
+     38,
+     -220.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     8.600000000000001,
+     38,
+     -203.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     8.600000000000001,
+     -38,
+     -220.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     8.600000000000001,
+     -38,
+     -203.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9830994389565479,
+  "cost": 9.525000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     75,
+     32,
+     145
+    ],
+    "p": [
+     0,
+     -32,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     75,
+     32,
+     145
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c256",
+    "name": "Whoppers malted milk \u2014 theater box",
+    "d": [
+     75,
+     32,
+     145
+    ],
+    "p": [
+     0,
+     32,
+     0
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     42.5,
+     0,
+     14.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     108.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     132.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     108.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c062",
+    "name": "3 Musketeers birthday cake \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     132.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     33.5,
+     0,
+     126.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     36.5,
+     0,
+     126.5
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     33.5,
+     0,
+     90.5
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     36.5,
+     0,
+     90.5
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     22.5,
+     166.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     -22.5,
+     166.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     60.5,
+     21.75
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c363",
+    "name": "Push Pop watermelon \u2014 standard tube",
+    "d": [
+     25,
+     25,
+     89
+    ],
+    "p": [
+     0,
+     -60.5,
+     21.75
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     24,
+     -117.5
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     -24,
+     -117.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     24,
+     -177.5
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     24,
+     -167.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     -24,
+     -177.5
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c017",
+    "name": "Kit Kat white creme \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     -24,
+     -167.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0197832815567445,
+  "cost": 8.65,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     -48
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     -24
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     24
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     -16,
+     0,
+     48
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     -48
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     -24
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     24
+    ]
+   },
+   {
+    "what": "torso",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     90,
+     24
+    ],
+    "p": [
+     16,
+     0,
+     48
+    ]
+   },
+   {
+    "what": "chest panel",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     10,
+     51,
+     45
+    ],
+    "p": [
+     37,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     -20,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     0,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     20,
+     95,
+     55
+    ],
+    "p": [
+     20,
+     0,
+     87.5
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     31.5,
+     0,
+     101.25
+    ]
+   },
+   {
+    "what": "left eye",
+    "item": "c448",
+    "name": "Necco lemon wafer \u2014 single wafer",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     34.5,
+     0,
+     101.25
+    ]
+   },
+   {
+    "what": "right eye",
+    "item": "c462",
+    "name": "Brach's gumdrops lemon \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     40,
+     0,
+     73.75
+    ]
+   },
+   {
+    "what": "left antenna",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     23.75,
+     178.5
+    ]
+   },
+   {
+    "what": "right antenna",
+    "item": "c387",
+    "name": "Old-fashioned candy sticks blue raspberry \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     -23.75,
+     178.5
+    ]
+   },
+   {
+    "what": "left arm",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     56,
+     18
+    ]
+   },
+   {
+    "what": "right arm",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     22,
+     22,
+     78
+    ],
+    "p": [
+     0,
+     -56,
+     18
+    ]
+   },
+   {
+    "what": "left leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     22.5,
+     -105
+    ]
+   },
+   {
+    "what": "right leg",
+    "item": "c060",
+    "name": "3 Musketeers original \u2014 standard",
+    "d": [
+     32,
+     24,
+     90
+    ],
+    "p": [
+     0,
+     -22.5,
+     -105
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     22.5,
+     -165
+    ]
+   },
+   {
+    "what": "left foot",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     22.5,
+     -155
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     -22.5,
+     -165
+    ]
+   },
+   {
+    "what": "right foot",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     51,
+     45,
+     10
+    ],
+    "p": [
+     6.399999999999999,
+     -22.5,
+     -155
+    ]
+   }
+  ]
+ }
+]

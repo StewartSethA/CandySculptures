@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "red bicycle",
+  "pick": "bicycle"
+ },
+ "02": {
+  "open": "toy soldier with top hat",
+  "pick": "snowman"
+ },
+ "03": {
+  "open": "coin-operated binocular viewer",
+  "pick": "mushroom"
+ },
+ "04": {
+  "open": "tiered tree with perched bird",
+  "pick": "pine tree"
+ },
+ "05": {
+  "open": "red barbecue grill",
+  "pick": "umbrella"
+ },
+ "06": {
+  "open": "grape-shaped toy tank",
+  "pick": "teapot"
+ },
+ "07": {
+  "open": "guitar",
+  "pick": "guitar"
+ },
+ "08": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "09": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "10": {
+  "open": "orange propeller airplane",
+  "pick": "fish"
+ },
+ "11": {
+  "open": "four-cylinder jetpack",
+  "pick": "coffee mug"
+ },
+ "12": {
+  "open": "grand piano with bench",
+  "pick": "piano"
+ },
+ "13": {
+  "open": "sushi rolls with chopsticks",
+  "pick": "coffee mug"
+ },
+ "14": {
+  "open": "red bicycle",
+  "pick": "bicycle"
+ },
+ "15": {
+  "open": "coin-operated binocular viewer",
+  "pick": "mushroom"
+ },
+ "16": {
+  "open": "red barbecue grill",
+  "pick": "umbrella"
+ },
+ "17": {
+  "open": "single bed",
+  "pick": "bed"
+ },
+ "18": {
+  "open": "guitar",
+  "pick": "guitar"
+ },
+ "19": {
+  "open": "toy soldier with top hat",
+  "pick": "snowman"
+ },
+ "20": {
+  "open": "single bed",
+  "pick": "bed"
+ },
+ "21": {
+  "open": "basketball hoop",
+  "pick": "desk lamp"
+ },
+ "22": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "23": {
+  "open": "orange propeller airplane",
+  "pick": "fish"
+ },
+ "24": {
+  "open": "tree with perched bird",
+  "pick": "pine tree"
+ },
+ "25": {
+  "open": "basketball hoop",
+  "pick": "desk lamp"
+ },
+ "26": {
+  "open": "purple toy tank",
+  "pick": "teapot"
+ },
+ "27": {
+  "open": "rocket",
+  "pick": "rocket"
+ },
+ "28": {
+  "open": "grand piano with bench",
+  "pick": "piano"
+ },
+ "29": {
+  "open": "rocket",
+  "pick": "rocket"
+ },
+ "30": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ }
+}

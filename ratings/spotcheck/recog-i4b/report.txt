@@ -1,0 +1,17 @@
+family             n   pick   open
+airplane           2   100%   100%
+tower              2   100%   100%
+house              2   100%   100%
+satellite          2   100%   100%
+robot              2   100%   100%
+sailboat           2   100%   100%
+race car           2   100%   100%
+chair              2   100%   100%
+bridge             2   100%   100%
+dog                2   100%   100%
+flower             2   100%   100%
+truck              2   100%   100%
+locomotive         2   100%   100%
+abstract sculpture   2   100%     0%
+butterfly          2   100%     0%
+ALL               30   100%    87%   (forced-choice chance 7%; pass = open > 50%)
