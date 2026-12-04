@@ -1,0 +1,491 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9532620697738556,
+  "cost": 5.585000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c480",
+    "name": "Hollow chocolate egg blue foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     44,
+     31,
+     35
+    ],
+    "p": [
+     92,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     124,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     144,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -103,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -81,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -119,
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0380398499573906,
+  "cost": 6.250000000000002,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c490",
+    "name": "Hollow chocolate egg pink foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     74.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     44,
+     31,
+     35
+    ],
+    "p": [
+     92,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     118,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     126,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     134,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     142,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     150,
+     0,
+     -4.75
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -103,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -81,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c399",
+    "name": "Sour Punch straws lemonade \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -119,
+     0,
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.078579325818376,
+  "cost": 5.575,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c480",
+    "name": "Hollow chocolate egg blue foil large \u2014 single egg",
+    "d": [
+     100,
+     140,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     55
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     72.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     62.5,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     97,
+     0,
+     -6.4
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -113.5,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -182,
+     0,
+     25
+    ]
+   }
+  ]
+ }
+]

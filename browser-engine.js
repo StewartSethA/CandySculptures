@@ -120,6 +120,7 @@ function partMesh(part){
  else if(m==="frustum")lathe(a,[[-h,.72],[h,1]]);
  else if(m==="cone")lathe(a,[[-h,1],[h,.06]]);
  else if(m==="ellipsoid"){let ax=order[0],q=d[ax]/2;lathe(ax,Array.from({length:9},(_,i)=>{let t=-Math.PI/2+i*Math.PI/8;return [Math.sin(t)*q,Math.cos(t)]}))}
+ else if(m==="dome")lathe(a,Array.from({length:6},(_,i)=>{let t=i*Math.PI/10;return [-h+2*h*Math.sin(t),Math.max(.04,Math.cos(t))]})); // COORD(jaden): half-ball, flat side at -a, bulging toward +a (shortest axis); recog iteration 5 catalog domes
  else if(m==="lollipop"){let ax=order[0],q=d[ax]/2,r=Math.min(d[order[1]],d[order[2]])/2,off=[0,0,0];off[ax]=q-r;lathe(ax,Array.from({length:7},(_,i)=>{let t=-Math.PI/2+i*Math.PI/6;return [Math.sin(t)*r,Math.cos(t)]}),off);lathe(ax,[[-q,.16],[q-r,.16]])}
  else if(m==="gem")lathe(a,[[-h,.45],[-h*.15,.85],[h*.4,1],[h,.32]],undefined,8);
  else lathe(a,[[-h,.82],[-h*.68,1],[h*.68,1],[h,.82]],undefined,12,true);return result

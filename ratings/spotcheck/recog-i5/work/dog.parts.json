@@ -1,0 +1,866 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6548164503614834,
+  "cost": 6.685000000000001,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c484",
+    "name": "Hollow chocolate egg gold foil large \u2014 single egg",
+    "d": [
+     140,
+     100,
+     100
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     91.5,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     97.95,
+     0,
+     80
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     146.95,
+     0,
+     71.4
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     174.95,
+     0,
+     79.15
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     84.55,
+     26.5,
+     71.45
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     84.55,
+     26.5,
+     101.45
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     84.55,
+     -26.5,
+     71.45
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     84.55,
+     -26.5,
+     101.45
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     35,
+     -100
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     52.5,
+     -35,
+     -100
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     35,
+     -100
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -52.5,
+     -35,
+     -100
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c409",
+    "name": "Pirouline vanilla wafer roll \u2014 single roll",
+    "d": [
+     120,
+     13,
+     13
+    ],
+    "p": [
+     -130,
+     0,
+     40
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7186822185715428,
+  "cost": 6.7500000000000036,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -52.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -31.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -10.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     10.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     31.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     52.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     84.5,
+     0,
+     21.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     60.95,
+     0,
+     68.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     75.95,
+     0,
+     68.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     90.95,
+     0,
+     68.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     105.95,
+     0,
+     68.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c049",
+    "name": "Twix cookie dough \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     120.95,
+     0,
+     68.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c377",
+    "name": "Lindt Lindor dark \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     142.95,
+     0,
+     63.15
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     169.95,
+     0,
+     70.4
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     75.95,
+     32.5,
+     57.95
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     75.95,
+     32.5,
+     87.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     75.95,
+     -32.5,
+     57.95
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     75.95,
+     -32.5,
+     87.95
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     47.25,
+     26.95,
+     -92.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     47.25,
+     -26.950000000000003,
+     -92.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -47.25,
+     26.95,
+     -92.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -47.25,
+     -26.950000000000003,
+     -92.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -113,
+     0,
+     34
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -93,
+     0,
+     34
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c329",
+    "name": "Rolo caramel milk chocolate \u2014 single wrapped",
+    "d": [
+     20,
+     15,
+     20
+    ],
+    "p": [
+     -73,
+     0,
+     34
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7198497136805493,
+  "cost": 5.650000000000002,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -52.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -31.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     -10.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     10.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     31.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c205",
+    "name": "Haribo Happy Cola \u2014 mini pouch",
+    "d": [
+     21,
+     77,
+     85
+    ],
+    "p": [
+     52.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     84.5,
+     0,
+     21.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     90.95,
+     0,
+     76.25
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c377",
+    "name": "Lindt Lindor dark \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     138.95,
+     0,
+     67.65
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     165.95,
+     0,
+     74.9
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     77.55,
+     26.5,
+     82.7
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     77.55,
+     -26.5,
+     82.7
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     47.25,
+     26.95,
+     -92.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     47.25,
+     -26.950000000000003,
+     -92.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -47.25,
+     26.95,
+     -92.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -47.25,
+     -26.950000000000003,
+     -92.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     59,
+     14,
+     15
+    ],
+    "p": [
+     -92.5,
+     0,
+     34
+    ]
+   }
+  ]
+ }
+]

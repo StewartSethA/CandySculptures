@@ -1,0 +1,176 @@
+{
+ "name": "bridge",
+ "parts": [
+  {
+   "what": "deck",
+   "parent": -1,
+   "dims": [
+    220.0,
+    60.0,
+    10.0
+   ],
+   "shape": "box",
+   "color": "#555555"
+  },
+  {
+   "what": "front pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    30.0,
+    40.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "back pier",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.6,
+    0
+   ],
+   "dims": [
+    30.0,
+    40.0,
+    60.0
+   ],
+   "shape": "box",
+   "color": "#9a9a9a"
+  },
+  {
+   "what": "front left tower post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    0.8
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    100.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "front right tower post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    -0.8
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    100.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "back left tower post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    0.8
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    100.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "back right tower post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.6,
+    -0.8
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    100.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "left top beam",
+   "parent": 3,
+   "face": "-x",
+   "at": [
+    0,
+    0.85
+   ],
+   "dims": [
+    120.0,
+    12.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "right top beam",
+   "parent": 4,
+   "face": "-x",
+   "at": [
+    0,
+    0.85
+   ],
+   "dims": [
+    120.0,
+    12.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "front cross beam",
+   "parent": 3,
+   "face": "-y",
+   "at": [
+    0,
+    0.85
+   ],
+   "dims": [
+    12.0,
+    36.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  },
+  {
+   "what": "back cross beam",
+   "parent": 5,
+   "face": "-y",
+   "at": [
+    0,
+    0.85
+   ],
+   "dims": [
+    12.0,
+    36.0,
+    12.0
+   ],
+   "shape": "box",
+   "color": "#d6322a"
+  }
+ ]
+}

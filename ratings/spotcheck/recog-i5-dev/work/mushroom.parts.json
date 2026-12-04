@@ -1,0 +1,401 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7236366082008814,
+  "cost": 5.65,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -25
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     82.5
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     75,
+     0,
+     89
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -75,
+     0,
+     89
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     75,
+     89
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     -75,
+     89
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     120
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -60
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.7239444972996362,
+  "cost": 10.225000000000005,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     92.5
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     75,
+     0,
+     99
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -75,
+     0,
+     99
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     75,
+     99
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     -75,
+     99
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     130
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -70
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8560188432363407,
+  "cost": 10.165000000000003,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c508",
+    "name": "Candy tub white canister \u2014 single tub",
+    "d": [
+     100,
+     100,
+     120
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c494",
+    "name": "Candy melts molded dome red \u2014 large dome",
+    "d": [
+     140,
+     140,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     92.5
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     75,
+     0,
+     99
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -75,
+     0,
+     99
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     75,
+     99
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     -75,
+     99
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     130
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -70
+    ]
+   }
+  ]
+ }
+]

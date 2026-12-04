@@ -10,7 +10,9 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   them, the lab's renderer draws them. `recog/spot.py` builds blind spot-check sets from it.
   Since iteration 3 a part can be a composite (grid of up to 12 copies of one candy) when no single candy
   is big enough; `recog/solcheck.sh` is two-stage (open answers before Sol sees the families list).
-  Latest own spot-check (Sol): 83% open / 100% forced on the 15 families.
+  Since iteration 5 round parts never become grids (balls, cones, domes: one candy; cylinders, rounded
+  bodies, sticks: one column), cones/cylinders/discs/domes stand on their odd axis, and the catalog has
+  big round pieces in many colours (see below).
 
 - Human-in-the-loop judging, see "Being built right now" in `AGENTS.md`: live link from the lab to the rating server, a learned judge trained on the votes, its score fed back into E, and uncertainty-driven pair choice.
 
@@ -56,6 +58,12 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   looked like a mirrored view from below. Now far-first. Seth: with correct depth, the lab's `montage`
   azimuths .65 / 2.25 look at a sculpture's -x side from above; if your grammars treat +x as front, use
   pi+.65 / pi+2.25 (recog/assemble.js does). Silhouette/CLIP inputs change accordingly (2026-12-03, recog iteration 4).
+- `assets/candy/catalog.json`: APPENDED 56 big round pieces c468-c523 (3-inch jawbreakers 76 mm, large
+  foil chocolate eggs 140x100x100, giant foil Kisses 95x90x90, candy-melt domes 140x140x65 and 75x75x38,
+  candy tubs 120x100x100), each in 8-10 colours, plus their SVGs; existing items untouched; made by
+  `recog/add_candies.py`. Default behaviour change: the lab's pool includes them (2026-12-03, recog iteration 5).
+- `browser-engine.js` `partMesh()`: new mesh `dome` (half ball, flat side down along the shortest axis),
+  one line marked `COORD(jaden)`, used only by the new dome candies (2026-12-03, recog iteration 5).
 - `browser.html`, `index.html`: one `<script src="ads.js">` line at the end of each (2026-12-03).
 - `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.

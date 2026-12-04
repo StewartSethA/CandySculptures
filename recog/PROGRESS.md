@@ -1,5 +1,45 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 5: big round parts (no grids of round things, axial orientation, round candies, dome mesh)
+- Sync: nothing new on `main` from Seth. VALIDATION.log unchanged (last: held-out 47% FAIL).
+- Change (all aimed at iteration 4's finding that round/tapered bulk parts became grids of small copies):
+  1. `recog/assemble.js`: round parts never form grids. Ball/cone/disc/dome parts: one candy. Cylinder,
+     rounded and stick parts: at most one column along their main axis. Cone, dome, ellipsoid, lollipop and
+     gem candies never repeat at all. Box/sheet parts pay much more for pointy or round meshes (box: cylinder
+     1.6, cone/dome/ellipsoid/... 2.5) so big round candies do not leak into walls.
+  2. Axial parts (cone, cylinder, disc, dome) have their axis on their ODD dimension (a 150x150x50 tree tier
+     is a squat upright cone; an 85x85x100 mug stands up), and an axial candy must put its own lathe axis
+     there (cone/tube/egg: longest side; disc/dome/frustum: shortest).
+  3. Catalog: APPENDED 56 big round pieces c468-c523 via `recog/add_candies.py`: 3-inch jawbreakers 76 mm,
+     large foil chocolate eggs 140x100x100, giant foil Kisses 95x90x90, candy-melt domes 140x140x65 and
+     75x75x38, candy tubs 120x100x100, each in 8-10 colours. (Largest ball was 60 mm, largest cylinder 48.)
+  4. Seth's `partMesh()`: new `dome` mesh (half ball, flat side down), one COORD(jaden) line. Lab loads
+     with 523 candies, no errors.
+  Planner unchanged; same cached plans as iteration 4, so only the assembler/catalog differ.
+- Numbers (Sol, two-stage, 30 renders each):
+  | set | iteration 4 (`recog-i4b*`) | iteration 5 (`recog-i5*`) |
+  |---|---|---|
+  | 15 dev objects | 53% | **60%** open / 100% forced |
+  | 15 families | 87% | **83%** open / 100% forced |
+  Dev gained mushroom ("red spotted mushroom", cap is now one red dome), desk lamp ("red desk lamp", dome
+  shade); pine tree now reads "decorated Christmas tree" (scored a MISS by substring, but it is the object:
+  three green Kisses stacked). Lost guitar ("cello": the body bouts became two big orange balls). Families
+  lost one bridge render ("table"); house still "small house" after fixing a regression where white tubs
+  became walls. Worst: dev bicycle ("red kick scooter", the plan has FOUR wheels), coffee mug ("white
+  backpack": a tub with a flat top and stick handle), teapot ("toy cannon with flag"), fish ("submarine",
+  "propeller airplane"); families butterfly ("British guard in a tall hat"), abstract (unnameable).
+- Learned: within noise overall (1 name = 7 pts), but the round-part failures iteration 4 listed are visibly
+  fixed (teapot belly is one ball, tree is tiered cones, mushroom/umbrella/lamp have domes, snowman is white
+  balls). What is left in dev is mostly PLAN errors, not assembly: a bicycle with four wheels, a mug handle
+  of three straight sticks on the side, a fish whose body is a tube with fins at odd places, a teapot whose
+  handle is a tall pole (reads as a flag). Each of my fixes exposed the next leak (big candies fill boxes,
+  tubs lie down, domes stand on edge): eyeball a montage of all 30 renders before paying for a Sol run.
+- Next: (a) a vision critique pass in render.py: Sonnet sees the best render (2 views) plus the name and
+  revises the plan once ("four wheels on a bicycle", "handle reads as a flag pole"); this attacks the plan
+  errors that now dominate dev misses, and generalizes to held-out names. (b) Score "Christmas tree" for
+  pine tree: consider a synonym list in spotcheck.py score, or accept the undercount. (c) The validator
+  should be due: if held-out stays far below dev 60%, look at what differs (likely plan quality).
+
 ## 2026-12-03 iteration 4: renderer depth-order fix, front views; everyday-object dev set
 - Sync: nothing new on `main` from Seth. **First VALIDATION.log line: held-out 47% (17/36) FAIL**, vs our
   own 83% on the 15 families: the gap iteration 3 warned about.
