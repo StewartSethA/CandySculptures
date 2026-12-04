@@ -1,0 +1,656 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9133304502355457,
+  "cost": 8.739999999999998,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -25
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     61
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     83
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     105
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     61
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     83
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     105
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     85,
+     0,
+     89.6
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -85,
+     0,
+     89.6
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     92,
+     89.6
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     -92,
+     89.6
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     40,
+     31,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -60
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9683873578771827,
+  "cost": 8.709999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     -25
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     25
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     61
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     83
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     -43.5,
+     105
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     61
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     83
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     160,
+     87,
+     22
+    ],
+    "p": [
+     0,
+     43.5,
+     105
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     85,
+     0,
+     89.6
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     10,
+     31,
+     40
+    ],
+    "p": [
+     -85,
+     0,
+     89.6
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     92,
+     89.6
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c311",
+    "name": "York dark chocolate peppermint \u2014 mini",
+    "d": [
+     31,
+     10,
+     40
+    ],
+    "p": [
+     0,
+     -92,
+     89.6
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c445",
+    "name": "Golden Oreo golden cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     121
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     -27.5,
+     -60
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c440",
+    "name": "Rice Krispies Treats original \u2014 unwrapped bar",
+    "d": [
+     95,
+     55,
+     20
+    ],
+    "p": [
+     0,
+     27.5,
+     -60
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0104929888616283,
+  "cost": 5.505000000000002,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     -20
+    ]
+   },
+   {
+    "what": "stem",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     -30,
+     70
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     30,
+     70
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     -30,
+     70
+    ]
+   },
+   {
+    "what": "cap",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     30,
+     70
+    ]
+   },
+   {
+    "what": "spot front",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     64,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "spot back",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     -64,
+     0,
+     76
+    ]
+   },
+   {
+    "what": "spot left",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     64,
+     76
+    ]
+   },
+   {
+    "what": "spot right",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     8,
+     23
+    ],
+    "p": [
+     0,
+     -64,
+     76
+    ]
+   },
+   {
+    "what": "spot top",
+    "item": "c139",
+    "name": "Life Savers five flavors \u2014 single wrapped",
+    "d": [
+     23,
+     23,
+     8
+    ],
+    "p": [
+     0,
+     0,
+     104
+    ]
+   },
+   {
+    "what": "stem base",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -46
+    ]
+   }
+  ]
+ }
+]

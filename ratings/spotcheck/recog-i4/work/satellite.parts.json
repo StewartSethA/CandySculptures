@@ -1,0 +1,1496 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8339706690345705,
+  "cost": 11.129999999999997,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     -50,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     -25,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     25,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     50,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     92,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c350",
+    "name": "PEZ assorted fruit \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     -92,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     122.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     122.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     124.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     124.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     126.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     126.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     128.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     128.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -128.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -128.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -126.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -126.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -124.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -124.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -122.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c413",
+    "name": "Fruit Roll-Ups blue raspberry \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -122.5,
+     62.5
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c452",
+    "name": "Jet-Puffed campfire jumbo marshmallow \u2014 single jumbo",
+    "d": [
+     48,
+     48,
+     40
+    ],
+    "p": [
+     0,
+     0,
+     95
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     -141
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     -97
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     57.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     77.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     87.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     178.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8376274497573485,
+  "cost": 7.130000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     21,
+     77
+    ],
+    "p": [
+     0,
+     -31.5,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     21,
+     77
+    ],
+    "p": [
+     0,
+     -10.5,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     21,
+     77
+    ],
+    "p": [
+     0,
+     10.5,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c201",
+    "name": "Haribo Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     21,
+     77
+    ],
+    "p": [
+     0,
+     31.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     64,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     44,
+     13
+    ],
+    "p": [
+     0,
+     -64,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -37.5,
+     87.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -37.5,
+     90.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -12.5,
+     87.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -12.5,
+     90.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     12.5,
+     87.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     12.5,
+     90.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     37.5,
+     87.5,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     37.5,
+     90.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -37.5,
+     -90.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -37.5,
+     -87.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -12.5,
+     -90.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     -12.5,
+     -87.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     12.5,
+     -90.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     12.5,
+     -87.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     37.5,
+     -90.5,
+     0
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c422",
+    "name": "Sour Punch blue raspberry belt \u2014 single belt",
+    "d": [
+     25,
+     3,
+     200
+    ],
+    "p": [
+     37.5,
+     -87.5,
+     0
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -12,
+     -12,
+     51
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     -12,
+     12,
+     51
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     12,
+     -12,
+     51
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     24,
+     24,
+     25
+    ],
+    "p": [
+     12,
+     12,
+     51
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -102
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     47.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     57.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     127
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.8561871695960797,
+  "cost": 12.535,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "main bus body",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     -50,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     -25,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     25,
+     0
+    ]
+   },
+   {
+    "what": "main bus body",
+    "item": "c210",
+    "name": "Haribo Starmix \u2014 standard pouch",
+    "d": [
+     105,
+     25,
+     150
+    ],
+    "p": [
+     0,
+     50,
+     0
+    ]
+   },
+   {
+    "what": "left solar boom",
+    "item": "c352",
+    "name": "PEZ grape \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     92,
+     0
+    ]
+   },
+   {
+    "what": "right solar boom",
+    "item": "c352",
+    "name": "PEZ grape \u2014 refill roll",
+    "d": [
+     15,
+     59,
+     14
+    ],
+    "p": [
+     0,
+     -92,
+     0
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     122.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     122.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     124.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     124.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     126.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     126.5,
+     62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     128.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "left solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     128.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -128.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -128.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -126.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -126.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -124.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -124.5,
+     62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -122.5,
+     -62.5
+    ]
+   },
+   {
+    "what": "right solar panel",
+    "item": "c416",
+    "name": "Fruit Roll-Ups grape \u2014 unrolled sheet",
+    "d": [
+     125,
+     2,
+     125
+    ],
+    "p": [
+     0,
+     -122.5,
+     62.5
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     -12.5,
+     -24,
+     87
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     -12.5,
+     0,
+     87
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     -12.5,
+     24,
+     87
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     12.5,
+     -24,
+     87
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     12.5,
+     0,
+     87
+    ]
+   },
+   {
+    "what": "antenna dish",
+    "item": "c337",
+    "name": "Hershey's Kisses dark chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     12.5,
+     24,
+     87
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     -141
+    ]
+   },
+   {
+    "what": "antenna mast",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     -97
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     57.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     67.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     77.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front sensor",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     87.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "top antenna rod",
+    "item": "c383",
+    "name": "Old-fashioned candy sticks peppermint \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     162.5
+    ]
+   }
+  ]
+ }
+]

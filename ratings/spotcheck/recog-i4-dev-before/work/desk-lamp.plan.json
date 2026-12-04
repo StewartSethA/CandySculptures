@@ -1,0 +1,96 @@
+{
+ "name": "desk lamp",
+ "parts": [
+  {
+   "what": "base",
+   "parent": -1,
+   "dims": [
+    100.0,
+    100.0,
+    10.0
+   ],
+   "shape": "disc",
+   "color": "#222222"
+  },
+  {
+   "what": "post",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.4,
+    0
+   ],
+   "dims": [
+    12.0,
+    12.0,
+    150.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "elbow joint",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    26.0,
+    26.0,
+    26.0
+   ],
+   "shape": "ball",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "arm",
+   "parent": 2,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    120.0,
+    12.0,
+    12.0
+   ],
+   "shape": "stick",
+   "color": "#c0c0c0"
+  },
+  {
+   "what": "shade",
+   "parent": 3,
+   "face": "-z",
+   "at": [
+    0.8,
+    0
+   ],
+   "dims": [
+    60.0,
+    60.0,
+    45.0
+   ],
+   "shape": "cone",
+   "color": "#d62828"
+  },
+  {
+   "what": "bulb",
+   "parent": 4,
+   "face": "-z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    28.0,
+    28.0,
+    28.0
+   ],
+   "shape": "ball",
+   "color": "#ffe680"
+  }
+ ]
+}

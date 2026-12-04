@@ -1,5 +1,39 @@
 # Recognizability loop progress (newest first)
 
+## 2026-12-03 iteration 4: renderer depth-order fix, front views; everyday-object dev set
+- Sync: nothing new on `main` from Seth. **First VALIDATION.log line: held-out 47% (17/36) FAIL**, vs our
+  own 83% on the 15 families: the gap iteration 3 warned about.
+- Dev set (new, mine, NOT the held-out names, which I have not seen): 15 everyday objects, `teapot,
+  bicycle, umbrella, guitar, desk lamp, snowman, rocket, fish, pine tree, mushroom, coffee mug, bed,
+  piano, giraffe, helicopter`. Current method on it: **60% open** (`recog-i4-dev-before`), already much
+  nearer the held-out 47% than the families' 83%. Use it every iteration as the generalization proxy.
+- Found a renderer bug (Seth's `render()` in browser-engine.js): faces were sorted near-first, so far faces
+  painted over near ones. Every render so far (lab and ours) was effectively a MIRRORED view FROM BELOW
+  (you saw a box's bottom face). Fixed (`b.depth-a.depth`). With correct depth, the old az .65/2.25 views
+  look at the plan's back (-x), so `montage` now uses az pi+.65 / pi+2.25 (front 3/4).
+- Numbers (Sol, two-stage, same cached plans throughout, so only the camera/renderer differs):
+  | set | old (buggy, from below) | fixed, both el .43 | fixed, el .5 + el .08 (landed) |
+  |---|---|---|---|
+  | 15 families | 83% (`recog-i3`) | 83% (`recog-i4`) | **87%** (`recog-i4b`) |
+  | 15 dev objects | 60% (`recog-i4-dev-before`) | 47% (`recog-i4-dev`) | **53%** (`recog-i4b-dev`) |
+  Forced choice 100% everywhere. Landed views: one front 3/4 from above (el .5), one near eye level (el .08).
+- Learned: the fix is correct but is NOT a recognizability win; within noise (1 name = 7 pts). Answers flip
+  per view: umbrella/mushroom/desk lamp read from below, were lost from above, umbrella came back at eye
+  level; bicycle became "kick scooter" at eye level; "floor lamp" is scored a miss for desk lamp. So two
+  fixed views of one plan are a lottery. Dev misses that no camera fixes: fish ("propeller airplane"),
+  teapot ("toy tank": body is a grid of pink balls), coffee mug ("jetpack with four tanks": composite of
+  cylinders), mushroom ("coin binocular viewer"), pine tree ("bird in a tree"). Pattern: a big ROUND or
+  TAPERED part (mug body, teapot belly, cone canopy, tree cone, fish body) becomes a grid of small
+  copies (iteration 3's composites), which reads as several objects. Composites help boxy things only.
+- Also: `recog/solcheck.sh` now salvages Sol's JSON from the opencode log when its file write is
+  auto-rejected (happened in 2 of 5 runs here, stage 1 and stage 2).
+- Next: (a) round/tapered composites: for cone/ball/cylinder/rounded parts bigger than any candy, build a
+  stack of decreasing discs/sheets (cone, dome, tree tiers) or one large shell, never a grid of balls;
+  or forbid grids for round shapes and accept the biggest single candy. Measure on the dev set first.
+  (b) a Sonnet vision pass inside render.py that sees ~6 candidate views of the best assembly and picks
+  the 2 most recognizable (allowed: it is part of the system, not the judge), or revises the plan once.
+  (c) Seth's lab montage still uses az .65/2.25, now back views: told him in coordination/jaden.md.
+
 ## 2026-12-03 iteration 3: composite parts (a part can be a small grid of one candy)
 - Sync: nothing new on `main` from Seth. VALIDATION.log still empty (validator runs after this iteration).
 - Change (`recog/assemble.js` only): every candy is tried in all 6 orientations, alone or as a composite,

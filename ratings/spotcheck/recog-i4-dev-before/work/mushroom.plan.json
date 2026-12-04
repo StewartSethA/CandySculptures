@@ -1,0 +1,128 @@
+{
+ "name": "mushroom",
+ "parts": [
+  {
+   "what": "stem",
+   "parent": -1,
+   "dims": [
+    55.0,
+    55.0,
+    90.0
+   ],
+   "shape": "cylinder",
+   "color": "#f3ead2"
+  },
+  {
+   "what": "cap",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    130.0,
+    130.0,
+    55.0
+   ],
+   "shape": "ball",
+   "color": "#d62828"
+  },
+  {
+   "what": "spot front",
+   "parent": 1,
+   "face": "+x",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    8.0,
+    28.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "spot back",
+   "parent": 1,
+   "face": "-x",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    8.0,
+    28.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "spot left",
+   "parent": 1,
+   "face": "+y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    28.0,
+    8.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "spot right",
+   "parent": 1,
+   "face": "-y",
+   "at": [
+    0,
+    0.2
+   ],
+   "dims": [
+    28.0,
+    8.0,
+    28.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "spot top",
+   "parent": 1,
+   "face": "+z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    30.0,
+    8.0
+   ],
+   "shape": "disc",
+   "color": "#ffffff"
+  },
+  {
+   "what": "stem base",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    80.0,
+    80.0,
+    15.0
+   ],
+   "shape": "disc",
+   "color": "#e8dcb8"
+  }
+ ]
+}

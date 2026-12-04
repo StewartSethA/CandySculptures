@@ -1,0 +1,1376 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.8813476396810762,
+  "cost": 10.665000000000003,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c202",
+    "name": "Haribo Goldbears \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -33.5,
+     0,
+     126.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -33.5,
+     0,
+     169.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     -33.5,
+     0,
+     212.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     33.5,
+     0,
+     126.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     33.5,
+     0,
+     169.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     67,
+     45,
+     43
+    ],
+    "p": [
+     33.5,
+     0,
+     212.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     33
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     33
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     82.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     280.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     373.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     466.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     280.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     373.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     466.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -10,
+     0,
+     524
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -10,
+     0,
+     546
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     -10,
+     0,
+     568
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     10,
+     0,
+     524
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     10,
+     0,
+     546
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     53,
+     22
+    ],
+    "p": [
+     10,
+     0,
+     568
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     39,
+     555.9
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -39,
+     555.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9055957570954689,
+  "cost": 9.765,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c212",
+    "name": "Haribo Peaches \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c026",
+    "name": "Reese's dark chocolate \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     33
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     33
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     82.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     260.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     353.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     446.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     260.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     353.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     446.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     504
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     526
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     548
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     504
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     526
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     548
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     39.5,
+     535.9
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -39.5,
+     535.9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9134409081905608,
+  "cost": 9.845000000000002,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "lower body",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     -12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     -52.5
+    ]
+   },
+   {
+    "what": "lower body",
+    "item": "c216",
+    "name": "Haribo Frogs \u2014 standard pouch",
+    "d": [
+     150,
+     25,
+     105
+    ],
+    "p": [
+     0,
+     12.5,
+     52.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     -9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     9.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     28.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "upper bout",
+    "item": "c034",
+    "name": "Reese's Big Cup potato chips \u2014 two-cup pack",
+    "d": [
+     19,
+     52,
+     109
+    ],
+    "p": [
+     47.5,
+     0,
+     159.5
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     -22.5,
+     33
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     -12
+    ]
+   },
+   {
+    "what": "sound hole",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     80,
+     22.5,
+     33
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     77.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "bridge",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     82.5,
+     0,
+     -63
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     260.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     353.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     -10,
+     446.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     260.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     353.5
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c158",
+    "name": "Tootsie Roll orange \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     10,
+     446.5
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     504
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     526
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     -9.5,
+     0,
+     548
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     504
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     526
+    ]
+   },
+   {
+    "what": "headstock",
+    "item": "c037",
+    "name": "Snickers almond \u2014 fun size",
+    "d": [
+     19,
+     54,
+     22
+    ],
+    "p": [
+     9.5,
+     0,
+     548
+    ]
+   },
+   {
+    "what": "tuning peg left",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     39.5,
+     535.9
+    ]
+   },
+   {
+    "what": "tuning peg right",
+    "item": "c458",
+    "name": "Gumballs white \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     -39.5,
+     535.9
+    ]
+   }
+  ]
+ }
+]

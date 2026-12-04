@@ -1,0 +1,1346 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.5923650847894073,
+  "cost": 6.42,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     -67.5,
+     -21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     -67.5,
+     21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     -22.5,
+     -21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     -22.5,
+     21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     22.5,
+     -21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     22.5,
+     21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     67.5,
+     -21.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     45,
+     43,
+     67
+    ],
+    "p": [
+     67.5,
+     21.5,
+     0
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     45,
+     67
+    ],
+    "p": [
+     111.5,
+     0,
+     16.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     67,
+     45
+    ],
+    "p": [
+     96.45,
+     0,
+     72.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     67,
+     45
+    ],
+    "p": [
+     139.45,
+     0,
+     72.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     176.45,
+     0,
+     63.75
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     204.45,
+     0,
+     71.5
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     100.75,
+     37.5,
+     64.5
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     100.75,
+     37.5,
+     94.5
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     100.75,
+     -37.5,
+     64.5
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     100.75,
+     -37.5,
+     94.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     67.5,
+     30.099999999999998,
+     -83.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     67.5,
+     -30.099999999999994,
+     -83.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -67.5,
+     30.099999999999998,
+     -83.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -67.5,
+     -30.099999999999994,
+     -83.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -121,
+     -3,
+     23.8
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -121,
+     -3,
+     29.8
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -121,
+     3,
+     23.8
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -121,
+     3,
+     29.8
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6404408263284602,
+  "cost": 6.684999999999998,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     -21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     -21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     -15,
+     15.75
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     0,
+     15.75
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     15,
+     15.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     67,
+     45
+    ],
+    "p": [
+     81.7,
+     0,
+     66.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c372",
+    "name": "Kinder Joy \u2014 standard pack",
+    "d": [
+     43,
+     67,
+     45
+    ],
+    "p": [
+     124.7,
+     0,
+     66.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     155.7,
+     -11,
+     57.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     155.7,
+     0,
+     57.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     155.7,
+     11,
+     57.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     174.7,
+     -11,
+     57.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     174.7,
+     0,
+     57.75
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     174.7,
+     11,
+     57.75
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     196.7,
+     0,
+     64.75
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     86,
+     37.5,
+     73.5
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     86,
+     -37.5,
+     73.5
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     63.75,
+     26.95,
+     -81.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     63.75,
+     -26.950000000000003,
+     -81.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -63.75,
+     26.95,
+     -81.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c332",
+    "name": "Rolo dark chocolate caramel \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -63.75,
+     -26.950000000000003,
+     -81.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -116,
+     -3,
+     22.200000000000003
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -116,
+     -3,
+     28.200000000000003
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -116,
+     3,
+     22.200000000000003
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c411",
+    "name": "Bob's mini candy cane \u2014 single cane",
+    "d": [
+     62,
+     6,
+     6
+    ],
+    "p": [
+     -116,
+     3,
+     28.200000000000003
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6469417426360405,
+  "cost": 8.089999999999998,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     -21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     -42.5,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     -21
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c207",
+    "name": "Haribo Sour Goldbears \u2014 mini pouch",
+    "d": [
+     85,
+     77,
+     21
+    ],
+    "p": [
+     42.5,
+     0,
+     21
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     -15,
+     15.75
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     0,
+     15.75
+    ]
+   },
+   {
+    "what": "neck",
+    "item": "c047",
+    "name": "Twix cookies and creme \u2014 fun size",
+    "d": [
+     28,
+     15,
+     57
+    ],
+    "p": [
+     99,
+     15,
+     15.75
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     73.2,
+     0,
+     58.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     73.2,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     88.2,
+     0,
+     58.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     88.2,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     103.2,
+     0,
+     58.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     103.2,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     118.2,
+     0,
+     58.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     118.2,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     133.2,
+     0,
+     58.25
+    ]
+   },
+   {
+    "what": "head",
+    "item": "c051",
+    "name": "Twix salted caramel \u2014 fun size",
+    "d": [
+     15,
+     57,
+     28
+    ],
+    "p": [
+     133.2,
+     0,
+     86.25
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     150.2,
+     -11,
+     61.05
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     150.2,
+     0,
+     61.05
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     150.2,
+     11,
+     61.05
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     169.2,
+     -11,
+     61.05
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     169.2,
+     0,
+     61.05
+    ]
+   },
+   {
+    "what": "snout",
+    "item": "c341",
+    "name": "Werther's Original coffee \u2014 single wrapped",
+    "d": [
+     19,
+     11,
+     28
+    ],
+    "p": [
+     169.2,
+     11,
+     61.05
+    ]
+   },
+   {
+    "what": "nose",
+    "item": "c459",
+    "name": "Gumballs black \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     191.2,
+     0,
+     68.05
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     88.2,
+     32.5,
+     65.65
+    ]
+   },
+   {
+    "what": "left ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     88.2,
+     32.5,
+     95.65
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     88.2,
+     -32.5,
+     65.65
+    ]
+   },
+   {
+    "what": "right ear",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     88.2,
+     -32.5,
+     95.65
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     63.75,
+     26.95,
+     -81.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     63.75,
+     -26.950000000000003,
+     -81.5
+    ]
+   },
+   {
+    "what": "back left leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -63.75,
+     26.95,
+     -81.5
+    ]
+   },
+   {
+    "what": "back right leg",
+    "item": "c330",
+    "name": "Rolo caramel milk chocolate \u2014 roll",
+    "d": [
+     21,
+     21,
+     100
+    ],
+    "p": [
+     -63.75,
+     -26.950000000000003,
+     -81.5
+    ]
+   },
+   {
+    "what": "tail",
+    "item": "c355",
+    "name": "PEZ strawberry \u2014 refill roll",
+    "d": [
+     59,
+     14,
+     15
+    ],
+    "p": [
+     -114.5,
+     0,
+     25.200000000000003
+    ]
+   }
+  ]
+ }
+]

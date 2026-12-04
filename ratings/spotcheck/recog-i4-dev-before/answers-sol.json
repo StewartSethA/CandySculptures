@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "bicycle",
+  "pick": "bicycle"
+ },
+ "02": {
+  "open": "scarecrow with a hat",
+  "pick": "snowman"
+ },
+ "03": {
+  "open": "red mushroom",
+  "pick": "mushroom"
+ },
+ "04": {
+  "open": "bird perched on a tree",
+  "pick": "pine tree"
+ },
+ "05": {
+  "open": "red umbrella",
+  "pick": "umbrella"
+ },
+ "06": {
+  "open": "tank with cannon and tracks",
+  "pick": "teapot"
+ },
+ "07": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "08": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "09": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "10": {
+  "open": "orange race car",
+  "pick": "fish"
+ },
+ "11": {
+  "open": "nothing recognizable",
+  "pick": "coffee mug"
+ },
+ "12": {
+  "open": "desk and chair",
+  "pick": "piano"
+ },
+ "13": {
+  "open": "nothing recognizable",
+  "pick": "coffee mug"
+ },
+ "14": {
+  "open": "bicycle",
+  "pick": "bicycle"
+ },
+ "15": {
+  "open": "red mushroom",
+  "pick": "mushroom"
+ },
+ "16": {
+  "open": "red umbrella on a stand",
+  "pick": "umbrella"
+ },
+ "17": {
+  "open": "bed with blue pillow",
+  "pick": "bed"
+ },
+ "18": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "19": {
+  "open": "scarecrow with a hat",
+  "pick": "snowman"
+ },
+ "20": {
+  "open": "bed",
+  "pick": "bed"
+ },
+ "21": {
+  "open": "orange desk lamp",
+  "pick": "desk lamp"
+ },
+ "22": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "23": {
+  "open": "orange propeller airplane",
+  "pick": "fish"
+ },
+ "24": {
+  "open": "bird perched on a bare tree",
+  "pick": "pine tree"
+ },
+ "25": {
+  "open": "orange desk lamp",
+  "pick": "desk lamp"
+ },
+ "26": {
+  "open": "purple tank with cannon and tracks",
+  "pick": "teapot"
+ },
+ "27": {
+  "open": "rocket",
+  "pick": "rocket"
+ },
+ "28": {
+  "open": "desk and chair",
+  "pick": "piano"
+ },
+ "29": {
+  "open": "rocket ship",
+  "pick": "rocket"
+ },
+ "30": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ }
+}

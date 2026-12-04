@@ -1,0 +1,716 @@
+[
+ {
+  "dropped": 3,
+  "err": 0.9323829256661438,
+  "cost": 4.4350000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c106",
+    "name": "Skittles flavor mashups \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     -19,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c106",
+    "name": "Skittles flavor mashups \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c106",
+    "name": "Skittles flavor mashups \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     19,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     59,
+     -11.5,
+     11.725
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c143",
+    "name": "Life Savers peppermint \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     59,
+     11.5,
+     11.725
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c404",
+    "name": "Twizzlers strawberry twist \u2014 single twist",
+    "d": [
+     175,
+     14,
+     14
+    ],
+    "p": [
+     -142.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "tail fin",
+    "item": "c281",
+    "name": "Laffy Taffy banana \u2014 mini",
+    "d": [
+     20,
+     7,
+     54
+    ],
+    "p": [
+     -63.75,
+     0,
+     47.4
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c148",
+    "name": "Smarties tropical \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     0,
+     0,
+     55.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -57,
+     0,
+     80
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     57,
+     0,
+     80
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     19.95,
+     -38.5
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -19.95,
+     -38.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 0.725978852973757,
+  "cost": 4.710000000000001,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     -19,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c091",
+    "name": "Skittles original \u2014 standard",
+    "d": [
+     110,
+     19,
+     67
+    ],
+    "p": [
+     0,
+     19,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     56.5,
+     -15,
+     11.725
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     56.5,
+     15,
+     11.725
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     59.5,
+     -15,
+     11.725
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     59.5,
+     15,
+     11.725
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -167.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -142.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -117.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -92.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c346",
+    "name": "Brach's root beer barrels \u2014 single wrapped",
+    "d": [
+     25,
+     17,
+     17
+    ],
+    "p": [
+     -67.5,
+     0,
+     13.4
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     0,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -57,
+     0,
+     72
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     57,
+     0,
+     72
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     19.95,
+     -38.5
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -19.95,
+     -38.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 4,
+  "err": 0.7771122552446288,
+  "cost": 4.61,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cabin",
+    "item": "c067",
+    "name": "M&M's peanut \u2014 standard",
+    "d": [
+     105,
+     18,
+     65
+    ],
+    "p": [
+     0,
+     -18,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c067",
+    "name": "M&M's peanut \u2014 standard",
+    "d": [
+     105,
+     18,
+     65
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cabin",
+    "item": "c067",
+    "name": "M&M's peanut \u2014 standard",
+    "d": [
+     105,
+     18,
+     65
+    ],
+    "p": [
+     0,
+     18,
+     0
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     54,
+     -15,
+     11.375
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     54,
+     15,
+     11.375
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     57,
+     -15,
+     11.375
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     57,
+     15,
+     11.375
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     -151.5,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     -129.5,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     -107.5,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     -85.5,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "tail boom",
+    "item": "c460",
+    "name": "Brach's gumdrops cherry \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     -63.5,
+     0,
+     13
+    ]
+   },
+   {
+    "what": "rotor mast",
+    "item": "c159",
+    "name": "Tootsie Roll lemon \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     0,
+     0,
+     50.5
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     -57,
+     0,
+     71
+    ]
+   },
+   {
+    "what": "main rotor blade A",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     114,
+     29,
+     5
+    ],
+    "p": [
+     57,
+     0,
+     71
+    ]
+   },
+   {
+    "what": "left skid",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     18.9,
+     -37.5
+    ]
+   },
+   {
+    "what": "right skid",
+    "item": "c390",
+    "name": "Old-fashioned candy sticks root beer \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -18.9,
+     -37.5
+    ]
+   }
+  ]
+ }
+]

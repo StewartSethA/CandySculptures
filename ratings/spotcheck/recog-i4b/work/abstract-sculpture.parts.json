@@ -1,0 +1,776 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9673237567990199,
+  "cost": 18.455000000000005,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     12
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -74.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -74.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -40.5,
+     -14.25,
+     60
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     53,
+     84
+    ],
+    "p": [
+     -40.5,
+     -14.25,
+     144
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -57.5,
+     -14.25,
+     216
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     57.5,
+     19,
+     78
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -24,
+     -14.25,
+     91.8
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c257",
+    "name": "Junior Mints classic mint \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -24,
+     -14.25,
+     145.8
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     57.5,
+     19,
+     201.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     57.5,
+     29,
+     239.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     137.5,
+     0,
+     -9
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0123101432155128,
+  "cost": 6.6099999999999985,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -9
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     9
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -9
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     9
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     22,
+     75,
+     145
+    ],
+    "p": [
+     -47.25,
+     -17.4,
+     86
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     22,
+     75,
+     145
+    ],
+    "p": [
+     -25.25,
+     -17.4,
+     86
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -36.25,
+     -17.4,
+     188.5
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     36.25,
+     23.200000000000003,
+     73.5
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     9,
+     43,
+     115
+    ],
+    "p": [
+     -9.75,
+     -38.9,
+     100.5
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c326",
+    "name": "Crunch milk chocolate \u2014 standard",
+    "d": [
+     9,
+     43,
+     115
+    ],
+    "p": [
+     -9.75,
+     4.100000000000001,
+     100.5
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     36.25,
+     23.200000000000003,
+     197
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     36.25,
+     33.2,
+     235.1
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     95,
+     0,
+     -6.75
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.014342767864156,
+  "cost": 9.559999999999999,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     -46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     -23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     -46.5,
+     46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     -46,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     -23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     23,
+     0
+    ]
+   },
+   {
+    "what": "base slab",
+    "item": "c058",
+    "name": "Milky Way Simply Caramel \u2014 standard",
+    "d": [
+     93,
+     23,
+     30
+    ],
+    "p": [
+     46.5,
+     46,
+     0
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     22,
+     75,
+     145
+    ],
+    "p": [
+     -57.5,
+     -17.25,
+     87.5
+    ]
+   },
+   {
+    "what": "tall red pillar",
+    "item": "c234",
+    "name": "Swedish Fish assorted \u2014 theater box",
+    "d": [
+     22,
+     75,
+     145
+    ],
+    "p": [
+     -35.5,
+     -17.25,
+     87.5
+    ]
+   },
+   {
+    "what": "blue ball",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -46.5,
+     -17.25,
+     190
+    ]
+   },
+   {
+    "what": "yellow cone",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     50,
+     120
+    ],
+    "p": [
+     46.5,
+     23,
+     75
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c259",
+    "name": "Junior Mints peppermint crunch \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -16.5,
+     -17.25,
+     75
+    ]
+   },
+   {
+    "what": "green sheet",
+    "item": "c259",
+    "name": "Junior Mints peppermint crunch \u2014 mini box",
+    "d": [
+     16,
+     81,
+     54
+    ],
+    "p": [
+     -16.5,
+     -17.25,
+     129
+    ]
+   },
+   {
+    "what": "orange rod",
+    "item": "c389",
+    "name": "Old-fashioned candy sticks orange \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     46.5,
+     23,
+     198.5
+    ]
+   },
+   {
+    "what": "pink disc",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     46.5,
+     33,
+     236.6
+    ]
+   },
+   {
+    "what": "purple ring cookie",
+    "item": "c195",
+    "name": "Nerds Big Chewy \u2014 small box",
+    "d": [
+     47,
+     51,
+     15
+    ],
+    "p": [
+     116.5,
+     0,
+     -7.5
+    ]
+   }
+  ]
+ }
+]

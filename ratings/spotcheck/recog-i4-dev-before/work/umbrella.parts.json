@@ -1,0 +1,806 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.29337978942132,
+  "cost": 13.065000000000001,
+  "scale": 1.9,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     -75,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     -75,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     -75,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     -75,
+     33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     75,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     75,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     75,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     230,
+     75,
+     22
+    ],
+    "p": [
+     0,
+     75,
+     33
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c317",
+    "name": "PayDay peanut caramel \u2014 snack size",
+    "d": [
+     20,
+     20,
+     56
+    ],
+    "p": [
+     0,
+     0,
+     72
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     -5,
+     -234.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     -5,
+     -107.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     5,
+     -234.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -5,
+     5,
+     -107.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     -5,
+     -234.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     -5,
+     -107.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     5,
+     -234.5
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     5,
+     5,
+     -107.5
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -5,
+     -313
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     -5,
+     -303
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     5,
+     -313
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     5,
+     -303
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c053",
+    "name": "Milky Way original \u2014 fun size",
+    "d": [
+     20,
+     22,
+     53
+    ],
+    "p": [
+     50.800000000000004,
+     0,
+     -271.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2949628722399835,
+  "cost": 9.965,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     -75,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     -75,
+     0,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     -75,
+     0,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     -75,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     75,
+     0,
+     -33
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     75,
+     0,
+     -11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     75,
+     0,
+     11
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c278",
+    "name": "Red Vines original red \u2014 standard pouch",
+    "d": [
+     75,
+     230,
+     22
+    ],
+    "p": [
+     75,
+     0,
+     33
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c339",
+    "name": "Werther's Original classic caramel \u2014 single wrapped",
+    "d": [
+     11,
+     19,
+     28
+    ],
+    "p": [
+     0,
+     0,
+     58
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c405",
+    "name": "Twizzlers black licorice twist \u2014 single twist",
+    "d": [
+     14,
+     14,
+     175
+    ],
+    "p": [
+     0,
+     0,
+     -131.5
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     0,
+     0,
+     -225.5
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c151",
+    "name": "Tootsie Roll original \u2014 mini roll",
+    "d": [
+     12,
+     14,
+     36
+    ],
+    "p": [
+     17.6,
+     0,
+     -201
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.302788543815542,
+  "cost": 7.675,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     -43.5,
+     0,
+     -22
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     -43.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     -43.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     43.5,
+     0,
+     -22
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     43.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "canopy",
+    "item": "c092",
+    "name": "Skittles original \u2014 sharing pouch",
+    "d": [
+     87,
+     160,
+     22
+    ],
+    "p": [
+     43.5,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "tip ferrule",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     12,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     44
+    ]
+   },
+   {
+    "what": "shaft",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     0,
+     0,
+     -96.5
+    ]
+   },
+   {
+    "what": "hook base",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     -165
+    ]
+   },
+   {
+    "what": "hook curl",
+    "item": "c391",
+    "name": "Old-fashioned candy sticks licorice \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     50.800000000000004,
+     0,
+     -96.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,144 @@
+{
+ "name": "piano",
+ "parts": [
+  {
+   "what": "body",
+   "parent": -1,
+   "dims": [
+    150.0,
+    100.0,
+    35.0
+   ],
+   "shape": "box",
+   "color": "#111111"
+  },
+  {
+   "what": "front left leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.8,
+    0.8
+   ],
+   "dims": [
+    16.0,
+    16.0,
+    75.0
+   ],
+   "shape": "cylinder",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "front right leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    0.8,
+    -0.8
+   ],
+   "dims": [
+    16.0,
+    16.0,
+    75.0
+   ],
+   "shape": "cylinder",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "back leg",
+   "parent": 0,
+   "face": "-z",
+   "at": [
+    -0.8,
+    0
+   ],
+   "dims": [
+    16.0,
+    16.0,
+    75.0
+   ],
+   "shape": "cylinder",
+   "color": "#1a1a1a"
+  },
+  {
+   "what": "white keys",
+   "parent": 0,
+   "face": "+x",
+   "at": [
+    0,
+    0.3
+   ],
+   "dims": [
+    40.0,
+    85.0,
+    8.0
+   ],
+   "shape": "box",
+   "color": "#fffff0"
+  },
+  {
+   "what": "black keys",
+   "parent": 4,
+   "face": "+z",
+   "at": [
+    0.5,
+    0
+   ],
+   "dims": [
+    20.0,
+    75.0,
+    6.0
+   ],
+   "shape": "box",
+   "color": "#000000"
+  },
+  {
+   "what": "raised lid",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    -0.2,
+    0.85
+   ],
+   "dims": [
+    110.0,
+    6.0,
+    65.0
+   ],
+   "shape": "sheet",
+   "color": "#0a0a0a"
+  },
+  {
+   "what": "music stand",
+   "parent": 0,
+   "face": "+z",
+   "at": [
+    0.6,
+    0
+   ],
+   "dims": [
+    6.0,
+    60.0,
+    35.0
+   ],
+   "shape": "sheet",
+   "color": "#222222"
+  },
+  {
+   "what": "bench",
+   "parent": 4,
+   "face": "+x",
+   "at": [
+    0,
+    0
+   ],
+   "dims": [
+    30.0,
+    60.0,
+    30.0
+   ],
+   "shape": "box",
+   "color": "#7a4a25"
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "red propeller airplane",
+  "pick": "airplane"
+ },
+ "02": {
+  "open": "castle tower with spires",
+  "pick": "tower"
+ },
+ "03": {
+  "open": "small brick house",
+  "pick": "house"
+ },
+ "04": {
+  "open": "satellite with solar panels",
+  "pick": "satellite"
+ },
+ "05": {
+  "open": "boxy robot",
+  "pick": "robot"
+ },
+ "06": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "07": {
+  "open": "Formula One race car",
+  "pick": "race car"
+ },
+ "08": {
+  "open": "wooden chair",
+  "pick": "chair"
+ },
+ "09": {
+  "open": "backpack beside a broom",
+  "pick": "abstract sculpture"
+ },
+ "10": {
+  "open": "four-wheeled wagon",
+  "pick": "bridge"
+ },
+ "11": {
+  "open": "brown dog",
+  "pick": "dog"
+ },
+ "12": {
+  "open": "pink flower",
+  "pick": "flower"
+ },
+ "13": {
+  "open": "yellow dog",
+  "pick": "dog"
+ },
+ "14": {
+  "open": "red propeller airplane",
+  "pick": "airplane"
+ },
+ "15": {
+  "open": "small house",
+  "pick": "house"
+ },
+ "16": {
+  "open": "boxy robot",
+  "pick": "robot"
+ },
+ "17": {
+  "open": "blue cab box truck",
+  "pick": "truck"
+ },
+ "18": {
+  "open": "Formula One race car",
+  "pick": "race car"
+ },
+ "19": {
+  "open": "green tower with red dome",
+  "pick": "tower"
+ },
+ "20": {
+  "open": "blue cab box truck",
+  "pick": "truck"
+ },
+ "21": {
+  "open": "steam locomotive",
+  "pick": "locomotive"
+ },
+ "22": {
+  "open": "backpack beside a broom",
+  "pick": "abstract sculpture"
+ },
+ "23": {
+  "open": "suspension bridge",
+  "pick": "bridge"
+ },
+ "24": {
+  "open": "satellite with solar panels",
+  "pick": "satellite"
+ },
+ "25": {
+  "open": "steam locomotive",
+  "pick": "locomotive"
+ },
+ "26": {
+  "open": "sailboat",
+  "pick": "sailboat"
+ },
+ "27": {
+  "open": "camera on a stand",
+  "pick": "butterfly"
+ },
+ "28": {
+  "open": "pink flower",
+  "pick": "flower"
+ },
+ "29": {
+  "open": "camera on a stand",
+  "pick": "butterfly"
+ },
+ "30": {
+  "open": "wooden chair",
+  "pick": "chair"
+ }
+}

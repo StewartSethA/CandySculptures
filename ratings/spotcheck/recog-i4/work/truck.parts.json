@@ -1,0 +1,1001 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.6670378420366638,
+  "cost": 9.72,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -30
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     75,
+     20
+    ],
+    "p": [
+     0,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     83.5,
+     -18,
+     -24
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     83.5,
+     18,
+     -24
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     105.5,
+     -18,
+     -24
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     105.5,
+     18,
+     -24
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     127.5,
+     -18,
+     -24
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     22,
+     36,
+     80
+    ],
+    "p": [
+     127.5,
+     18,
+     -24
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     140,
+     -15,
+     -8
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     140,
+     15,
+     -8
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     143,
+     -15,
+     -8
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     143,
+     15,
+     -8
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     140.5,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     144.5,
+     0,
+     -56
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     118.7,
+     41,
+     -64
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     118.7,
+     -41,
+     -64
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     42.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -43.5,
+     -42.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     41.5,
+     -40
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -41.5,
+     -40
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     85.7,
+     28.8,
+     38
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6872004132642765,
+  "cost": 6.854999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     -20,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     -19,
+     -35.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     -19,
+     -9.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     0,
+     -35.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     0,
+     -9.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     19,
+     -35.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c313",
+    "name": "Almond Joy coconut almond \u2014 snack size",
+    "d": [
+     46,
+     19,
+     26
+    ],
+    "p": [
+     95.5,
+     19,
+     -9.5
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     120,
+     0,
+     -12.100000000000001
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     123,
+     0,
+     -12.100000000000001
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     120.5,
+     0,
+     -43.3
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c118",
+    "name": "Airheads cherry \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     124.5,
+     0,
+     -43.3
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     104.7,
+     32.5,
+     -48.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     104.7,
+     -32.5,
+     -48.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     -34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -34,
+     -37.5
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     81.7,
+     22.8,
+     25.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.6920253929241355,
+  "cost": 5.984999999999998,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     -20,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cargo box",
+    "item": "c252",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 theater box",
+    "d": [
+     145,
+     20,
+     75
+    ],
+    "p": [
+     0,
+     20,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     85,
+     -12.5,
+     -35
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     85,
+     -12.5,
+     -10
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     85,
+     12.5,
+     -35
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     85,
+     12.5,
+     -10
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     110,
+     -12.5,
+     -35
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     110,
+     -12.5,
+     -10
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     110,
+     12.5,
+     -35
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c455",
+    "name": "Gumballs blue \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     110,
+     12.5,
+     -10
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     124,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "windshield",
+    "item": "c447",
+    "name": "Chocolate coins silver foil \u2014 single coin",
+    "d": [
+     3,
+     30,
+     30
+    ],
+    "p": [
+     127,
+     0,
+     -12.5
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c124",
+    "name": "Airheads white mystery \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     124.5,
+     0,
+     -42.5
+    ]
+   },
+   {
+    "what": "hood",
+    "item": "c124",
+    "name": "Airheads white mystery \u2014 mini",
+    "d": [
+     4,
+     65,
+     21
+    ],
+    "p": [
+     128.5,
+     0,
+     -42.5
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     107.5,
+     29,
+     -47.5
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     107.5,
+     -29,
+     -47.5
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -43.5,
+     -34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid left wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     34,
+     -37.5
+    ]
+   },
+   {
+    "what": "rear mid right wheel",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     8,
+     30
+    ],
+    "p": [
+     -7.25,
+     -34,
+     -37.5
+    ]
+   },
+   {
+    "what": "exhaust stack",
+    "item": "c149",
+    "name": "Smarties X-treme sour \u2014 roll",
+    "d": [
+     13,
+     13,
+     44
+    ],
+    "p": [
+     82.5,
+     20,
+     24.5
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,1316 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.7477678825889194,
+  "cost": 19.244999999999987,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -18
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -6
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     6
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     18
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     92,
+     38,
+     -70.5
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     92,
+     -38,
+     -70.5
+    ]
+   },
+   {
+    "what": "back leg",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -92,
+     0,
+     -70.5
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     129.5,
+     0,
+     4.699999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     129.5,
+     0,
+     9.7
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     158.5,
+     0,
+     4.699999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c427",
+    "name": "Airheads white mystery \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     158.5,
+     0,
+     9.7
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     158.5,
+     0,
+     14.7
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     158.5,
+     0,
+     19.7
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     4,
+     75
+    ],
+    "p": [
+     -60.5,
+     38.375,
+     61.5
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     4,
+     75
+    ],
+    "p": [
+     -60.5,
+     42.375,
+     61.5
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     4,
+     75
+    ],
+    "p": [
+     14.5,
+     38.375,
+     61.5
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     75,
+     4,
+     75
+    ],
+    "p": [
+     14.5,
+     42.375,
+     61.5
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     4,
+     75,
+     75
+    ],
+    "p": [
+     67,
+     0,
+     61.5
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c433",
+    "name": "After Eight dark chocolate thin mint \u2014 single thin",
+    "d": [
+     4,
+     75,
+     75
+    ],
+    "p": [
+     71,
+     0,
+     61.5
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     177,
+     0,
+     7.199999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     185,
+     0,
+     7.199999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     193,
+     0,
+     7.199999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     201,
+     0,
+     7.199999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     209,
+     0,
+     7.199999999999999
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9263055674688346,
+  "cost": 10.550000000000004,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -18
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     -9
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     9
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     -29,
+     18
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -18
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     -9
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     9
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c010",
+    "name": "Hershey's Symphony milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     29,
+     18
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     58,
+     46.400000000000006,
+     -69
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     58,
+     -46.400000000000006,
+     -69
+    ]
+   },
+   {
+    "what": "back leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -58,
+     0,
+     -69
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c434",
+    "name": "Lindt Classic Recipe white chocolate \u2014 large bar",
+    "d": [
+     80,
+     180,
+     9
+    ],
+    "p": [
+     112.5,
+     0,
+     6.75
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     132.5,
+     0,
+     13.75
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     132.5,
+     0,
+     18.75
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -56.5,
+     49.3,
+     64
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     -14.5,
+     49.3,
+     64
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     42,
+     8,
+     83
+    ],
+    "p": [
+     27.5,
+     49.3,
+     64
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c001",
+    "name": "Hershey's milk chocolate \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     43.5,
+     0,
+     43.5
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     156.5,
+     0,
+     6.75
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     164.5,
+     0,
+     6.75
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     172.5,
+     0,
+     6.75
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     180.5,
+     0,
+     6.75
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c005",
+    "name": "Hershey's Cookies 'n' Creme \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     188.5,
+     0,
+     6.75
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9921597198512178,
+  "cost": 18.199999999999992,
+  "scale": 1.55,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -75,
+     0,
+     -19
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -75,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -75,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     -19
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     0,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     75,
+     0,
+     -19
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     75,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c258",
+    "name": "Junior Mints classic mint \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     75,
+     0,
+     19
+    ]
+   },
+   {
+    "what": "front left leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     90,
+     58,
+     -75
+    ]
+   },
+   {
+    "what": "front right leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     90,
+     -58,
+     -75
+    ]
+   },
+   {
+    "what": "back leg",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     -90,
+     0,
+     -75
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     139.5,
+     -48,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     139.5,
+     -24,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     139.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     139.5,
+     24,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "white keys",
+    "item": "c323",
+    "name": "Baby Ruth original \u2014 fun size",
+    "d": [
+     54,
+     24,
+     19
+    ],
+    "p": [
+     139.5,
+     48,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     153,
+     0,
+     20.549999999999997
+    ]
+   },
+   {
+    "what": "black keys",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     29,
+     114,
+     5
+    ],
+    "p": [
+     153,
+     0,
+     25.549999999999997
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -90,
+     61.625,
+     51
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -90,
+     61.625,
+     96
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -45,
+     61.625,
+     51
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -45,
+     61.625,
+     96
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     61.625,
+     51
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     0,
+     61.625,
+     96
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     45,
+     61.625,
+     51
+    ]
+   },
+   {
+    "what": "raised lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     45,
+     61.625,
+     96
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     65,
+     0,
+     43
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     65,
+     0,
+     72
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     70,
+     0,
+     43
+    ]
+   },
+   {
+    "what": "music stand",
+    "item": "c432",
+    "name": "Airheads black \u2014 unwrapped bar",
+    "d": [
+     5,
+     114,
+     29
+    ],
+    "p": [
+     70,
+     0,
+     72
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     170.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     178.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     186.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     194.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     202.5,
+     0,
+     8.549999999999999
+    ]
+   },
+   {
+    "what": "bench",
+    "item": "c003",
+    "name": "Hershey's Special Dark \u2014 snack size",
+    "d": [
+     8,
+     83,
+     42
+    ],
+    "p": [
+     210.5,
+     0,
+     8.549999999999999
+    ]
+   }
+  ]
+ }
+]

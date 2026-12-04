@@ -1,0 +1,122 @@
+{
+ "01": {
+  "open": "red kick scooter",
+  "pick": "bicycle"
+ },
+ "02": {
+  "open": "snowman in a top hat",
+  "pick": "snowman"
+ },
+ "03": {
+  "open": "coin-operated binocular viewer",
+  "pick": "mushroom"
+ },
+ "04": {
+  "open": "bird in a nest atop a tree",
+  "pick": "pine tree"
+ },
+ "05": {
+  "open": "red umbrella",
+  "pick": "umbrella"
+ },
+ "06": {
+  "open": "pink toy tank",
+  "pick": "teapot"
+ },
+ "07": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "08": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ },
+ "09": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "10": {
+  "open": "orange propeller airplane",
+  "pick": "fish"
+ },
+ "11": {
+  "open": "jetpack with four tanks",
+  "pick": "coffee mug"
+ },
+ "12": {
+  "open": "upright piano",
+  "pick": "piano"
+ },
+ "13": {
+  "open": "jetpack with four tanks",
+  "pick": "coffee mug"
+ },
+ "14": {
+  "open": "red kick scooter",
+  "pick": "bicycle"
+ },
+ "15": {
+  "open": "coin-operated binocular viewer",
+  "pick": "mushroom"
+ },
+ "16": {
+  "open": "red umbrella",
+  "pick": "umbrella"
+ },
+ "17": {
+  "open": "single bed with blue blanket",
+  "pick": "bed"
+ },
+ "18": {
+  "open": "acoustic guitar",
+  "pick": "guitar"
+ },
+ "19": {
+  "open": "snowman in a top hat",
+  "pick": "snowman"
+ },
+ "20": {
+  "open": "single bed with blue pillow",
+  "pick": "bed"
+ },
+ "21": {
+  "open": "orange floor lamp",
+  "pick": "desk lamp"
+ },
+ "22": {
+  "open": "red helicopter",
+  "pick": "helicopter"
+ },
+ "23": {
+  "open": "orange propeller airplane",
+  "pick": "fish"
+ },
+ "24": {
+  "open": "bird perched in a tree",
+  "pick": "pine tree"
+ },
+ "25": {
+  "open": "orange floor lamp",
+  "pick": "desk lamp"
+ },
+ "26": {
+  "open": "purple toy tank",
+  "pick": "teapot"
+ },
+ "27": {
+  "open": "red-and-white rocket",
+  "pick": "rocket"
+ },
+ "28": {
+  "open": "upright piano",
+  "pick": "piano"
+ },
+ "29": {
+  "open": "red-and-white rocket",
+  "pick": "rocket"
+ },
+ "30": {
+  "open": "giraffe",
+  "pick": "giraffe"
+ }
+}

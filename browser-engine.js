@@ -134,7 +134,7 @@ function render(parts,azimuth,elevation=.43,size=256){
  const lights=[.76,.93,.66,.88,.58,1.12],faces=[],points=[];
  for(const part of parts){for(const f of partMesh(part)){const q=f.vertices.map(project);points.push(...q);faces.push({q,depth:q.reduce((s,p)=>s+p[2],0)/q.length,color:shade(part.item.color,f.light),part})}}
  const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),xmin=Math.min(...xs),xmax=Math.max(...xs),ymin=Math.min(...ys),ymax=Math.max(...ys);const scale=(size-34)/Math.max(1,xmax-xmin,ymax-ymin),ox=size/2-(xmax+xmin)/2*scale,oy=size/2-(ymax+ymin)/2*scale;
- faces.sort((a,b)=>a.depth-b.depth);
+ faces.sort((a,b)=>b.depth-a.depth);
  for(const f of faces){ctx.beginPath();f.q.forEach((p,i)=>i?ctx.lineTo(ox+p[0]*scale,oy+p[1]*scale):ctx.moveTo(ox+p[0]*scale,oy+p[1]*scale));ctx.closePath();ctx.fillStyle=f.color;ctx.fill();ctx.strokeStyle="#28212a20";ctx.lineWidth=.35;ctx.stroke()}
  return c
 }

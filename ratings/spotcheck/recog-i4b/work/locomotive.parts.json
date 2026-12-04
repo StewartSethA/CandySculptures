@@ -1,0 +1,1061 @@
+[
+ {
+  "dropped": 0,
+  "err": 0.9692813062254046,
+  "cost": 6.364999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -22.5
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -13.5
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -4.5
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     4.5
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     13.5
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     22.5
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     27,
+     83,
+     53
+    ],
+    "p": [
+     -113,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c255",
+    "name": "Whoppers malted milk \u2014 mini carton",
+    "d": [
+     27,
+     83,
+     53
+    ],
+    "p": [
+     -86,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     -120.5,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c007",
+    "name": "Hershey's almond \u2014 snack size",
+    "d": [
+     42,
+     83,
+     8
+    ],
+    "p": [
+     -78.5,
+     0,
+     30.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c004",
+    "name": "Hershey's Special Dark \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -31.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     38.5,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     48.5,
+     0,
+     49.5
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c379",
+    "name": "Lindt Lindor sea salt \u2014 single wrapped",
+    "d": [
+     29,
+     29,
+     29
+    ],
+    "p": [
+     -7.25,
+     0,
+     41.5
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     31,
+     44,
+     35
+    ],
+    "p": [
+     88,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.875,
+     34,
+     -32.85
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.875,
+     -34,
+     -32.85
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -29,
+     34,
+     -32.85
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -29,
+     -34,
+     -32.85
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c291",
+    "name": "Laffy Taffy blue raspberry \u2014 mini",
+    "d": [
+     20,
+     54,
+     7
+    ],
+    "p": [
+     82.5,
+     0,
+     -31.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 0.9699097198472676,
+  "cost": 29.750000000000014,
+  "scale": 1.25,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     -30,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     -18,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     -6,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     6,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     18,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     12,
+     95
+    ],
+    "p": [
+     0,
+     30,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     84,
+     53
+    ],
+    "p": [
+     -174.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     84,
+     53
+    ],
+    "p": [
+     -157.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     84,
+     53
+    ],
+    "p": [
+     -140.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c251",
+    "name": "Hot Tamales Fierce Cinnamon \u2014 small box",
+    "d": [
+     17,
+     84,
+     53
+    ],
+    "p": [
+     -123.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     62,
+     125,
+     4
+    ],
+    "p": [
+     -149,
+     0,
+     28.5
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c439",
+    "name": "Keebler chocolate graham cracker \u2014 full sheet",
+    "d": [
+     62,
+     125,
+     4
+    ],
+    "p": [
+     -149,
+     0,
+     32.5
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c436",
+    "name": "Hershey's milk chocolate giant bar \u2014 unwrapped giant bar",
+    "d": [
+     230,
+     95,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     -53.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     51.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     59.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     67.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     75.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     83.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     30,
+     30,
+     8
+    ],
+    "p": [
+     69,
+     0,
+     91.5
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c373",
+    "name": "Ferrero Rocher hazelnut chocolate \u2014 single wrapped",
+    "d": [
+     31,
+     31,
+     31
+    ],
+    "p": [
+     -11.5,
+     0,
+     63
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     22,
+     24,
+     24
+    ],
+    "p": [
+     126,
+     -12,
+     -12
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     22,
+     24,
+     24
+    ],
+    "p": [
+     126,
+     -12,
+     12
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     22,
+     24,
+     24
+    ],
+    "p": [
+     126,
+     12,
+     -12
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c467",
+    "name": "Hershey's Kisses milk chocolate unwrapped \u2014 single kiss",
+    "d": [
+     22,
+     24,
+     24
+    ],
+    "p": [
+     126,
+     12,
+     12
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     63.25000000000001,
+     52.5,
+     -55.3
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     63.25000000000001,
+     -52.5,
+     -55.3
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -46,
+     52.5,
+     -55.3
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -46,
+     -52.5,
+     -55.3
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c321",
+    "name": "Butterfinger original \u2014 fun size",
+    "d": [
+     23,
+     57,
+     14
+    ],
+    "p": [
+     126.5,
+     0,
+     -53.5
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.0334093045073307,
+  "cost": 3.3850000000000007,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     -25,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     -15,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     -5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     15,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "boiler",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     10,
+     45,
+     45
+    ],
+    "p": [
+     25,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -52.5,
+     0,
+     -10
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -52.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "cab",
+    "item": "c013",
+    "name": "Kit Kat milk chocolate \u2014 snack size",
+    "d": [
+     45,
+     51,
+     10
+    ],
+    "p": [
+     -52.5,
+     0,
+     10
+    ]
+   },
+   {
+    "what": "cab roof",
+    "item": "c443",
+    "name": "Oreo original cookie \u2014 single cookie",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     -52.5,
+     0,
+     20
+    ]
+   },
+   {
+    "what": "chassis",
+    "item": "c002",
+    "name": "Hershey's milk chocolate \u2014 standard",
+    "d": [
+     145,
+     58,
+     9
+    ],
+    "p": [
+     0,
+     0,
+     -27
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     14,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "smokestack",
+    "item": "c444",
+    "name": "Oreo mini cookie \u2014 single cookie",
+    "d": [
+     8,
+     30,
+     30
+    ],
+    "p": [
+     22,
+     0,
+     37.5
+    ]
+   },
+   {
+    "what": "steam dome",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     -3,
+     0,
+     35
+    ]
+   },
+   {
+    "what": "front cone",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     31,
+     35,
+     44
+    ],
+    "p": [
+     45.5,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "front left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.875,
+     34,
+     -28.35
+    ]
+   },
+   {
+    "what": "front right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     39.875,
+     -34,
+     -28.35
+    ]
+   },
+   {
+    "what": "rear left wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -29,
+     34,
+     -28.35
+    ]
+   },
+   {
+    "what": "rear right wheel",
+    "item": "c442",
+    "name": "Haribo red licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     10,
+     45
+    ],
+    "p": [
+     -29,
+     -34,
+     -28.35
+    ]
+   },
+   {
+    "what": "cowcatcher",
+    "item": "c281",
+    "name": "Laffy Taffy banana \u2014 mini",
+    "d": [
+     20,
+     54,
+     7
+    ],
+    "p": [
+     82.5,
+     0,
+     -27
+    ]
+   }
+  ]
+ }
+]

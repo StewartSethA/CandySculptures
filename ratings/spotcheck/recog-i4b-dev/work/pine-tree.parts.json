@@ -1,0 +1,581 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.2910301934764463,
+  "cost": 2.7050000000000005,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "trunk",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     120,
+     50
+    ],
+    "p": [
+     -50,
+     0,
+     71.5
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     120,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     71.5
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     50,
+     120,
+     50
+    ],
+    "p": [
+     50,
+     0,
+     71.5
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     -25,
+     121.5
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     25,
+     121.5
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     171.5
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     31,
+     44,
+     35
+    ],
+    "p": [
+     0,
+     0,
+     214
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     244
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3613843713620615,
+  "cost": 13.510000000000003,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     -10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "trunk",
+    "item": "c154",
+    "name": "Tootsie Roll vanilla \u2014 large roll",
+    "d": [
+     20,
+     22,
+     93
+    ],
+    "p": [
+     10,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -37.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -37.5,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     -37.5,
+     0,
+     94
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     37.5,
+     0,
+     56
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     37.5,
+     0,
+     75
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c260",
+    "name": "Junior Mints peppermint crunch \u2014 theater box",
+    "d": [
+     75,
+     145,
+     19
+    ],
+    "p": [
+     37.5,
+     0,
+     94
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     -26.5,
+     0,
+     112
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     -26.5,
+     0,
+     129
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     -26.5,
+     0,
+     146
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     26.5,
+     0,
+     112
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     26.5,
+     0,
+     129
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c247",
+    "name": "Mike and Ike sour mega mix \u2014 small box",
+    "d": [
+     53,
+     84,
+     17
+    ],
+    "p": [
+     26.5,
+     0,
+     146
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     70,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     179.5
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c357",
+    "name": "Ring Pop blue raspberry \u2014 single wrapped",
+    "d": [
+     31,
+     44,
+     35
+    ],
+    "p": [
+     0,
+     0,
+     222
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     252
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.3989964398106716,
+  "cost": 4.324999999999999,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "trunk",
+    "item": "c152",
+    "name": "Tootsie Roll original \u2014 large roll",
+    "d": [
+     22,
+     20,
+     93
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     -25,
+     71.5
+    ]
+   },
+   {
+    "what": "bottom tier",
+    "item": "c465",
+    "name": "Joy sugar cone \u2014 single cone",
+    "d": [
+     120,
+     50,
+     50
+    ],
+    "p": [
+     0,
+     25,
+     71.5
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c239",
+    "name": "Mike and Ike original fruits \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     -26.5,
+     105
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c239",
+    "name": "Mike and Ike original fruits \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     -26.5,
+     122
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c239",
+    "name": "Mike and Ike original fruits \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     26.5,
+     105
+    ]
+   },
+   {
+    "what": "middle tier",
+    "item": "c239",
+    "name": "Mike and Ike original fruits \u2014 small box",
+    "d": [
+     84,
+     53,
+     17
+    ],
+    "p": [
+     0,
+     26.5,
+     122
+    ]
+   },
+   {
+    "what": "upper tier",
+    "item": "c466",
+    "name": "Joy cake cup cone \u2014 single cone",
+    "d": [
+     50,
+     70,
+     50
+    ],
+    "p": [
+     0,
+     0,
+     155.5
+    ]
+   },
+   {
+    "what": "top tip",
+    "item": "c461",
+    "name": "Brach's gumdrops lime \u2014 single drop",
+    "d": [
+     22,
+     20,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     191.5
+    ]
+   },
+   {
+    "what": "star",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     215
+    ]
+   }
+  ]
+ }
+]

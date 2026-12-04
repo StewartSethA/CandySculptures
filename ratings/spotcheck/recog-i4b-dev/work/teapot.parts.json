@@ -1,0 +1,896 @@
+[
+ {
+  "dropped": 0,
+  "err": 1.159498272597086,
+  "cost": 10.684999999999997,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     -30,
+     -30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     -30,
+     30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     30,
+     -30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     -30,
+     30,
+     30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     -30,
+     -30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     -30,
+     30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     30,
+     -30
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c453",
+    "name": "Jawbreaker giant \u2014 single ball",
+    "d": [
+     60,
+     60,
+     60
+    ],
+    "p": [
+     30,
+     30,
+     30
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     -33,
+     -71
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     -11,
+     -71
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     11,
+     -71
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     33,
+     -71
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     66
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     84.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c356",
+    "name": "Ring Pop strawberry \u2014 single wrapped",
+    "d": [
+     44,
+     31,
+     35
+    ],
+    "p": [
+     82,
+     0,
+     -12
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     114,
+     0,
+     -6.75
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c464",
+    "name": "Brach's gumdrops grape \u2014 single drop",
+    "d": [
+     20,
+     22,
+     22
+    ],
+    "p": [
+     134,
+     0,
+     -6.75
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -93,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -71,
+     0,
+     30
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -109,
+     0,
+     30
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2016530391683207,
+  "cost": 10.799999999999999,
+  "scale": 1,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     -47.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     -28.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     -9.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     9.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     28.5,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c200",
+    "name": "Nerds Gummy Clusters very berry \u2014 theater box",
+    "d": [
+     145,
+     19,
+     75
+    ],
+    "p": [
+     0,
+     47.5,
+     0
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     -33,
+     -48.5
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     -11,
+     -48.5
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     11,
+     -48.5
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c140",
+    "name": "Life Savers five flavors \u2014 roll",
+    "d": [
+     78,
+     22,
+     22
+    ],
+    "p": [
+     0,
+     33,
+     -48.5
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c312",
+    "name": "York dark chocolate peppermint \u2014 standard",
+    "d": [
+     55,
+     55,
+     12
+    ],
+    "p": [
+     0,
+     0,
+     43.5
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     62
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c359",
+    "name": "Ring Pop cherry \u2014 single wrapped",
+    "d": [
+     44,
+     31,
+     35
+    ],
+    "p": [
+     94.5,
+     0,
+     -7.5
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     120.5,
+     0,
+     -2.25
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     128.5,
+     0,
+     -2.25
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     136.5,
+     0,
+     -2.25
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     144.5,
+     0,
+     -2.25
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c141",
+    "name": "Life Savers wild cherry \u2014 single wrapped",
+    "d": [
+     8,
+     23,
+     23
+    ],
+    "p": [
+     152.5,
+     0,
+     -2.25
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -105.5,
+     0,
+     18.75
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c108",
+    "name": "Starburst original \u2014 single wrapped chew",
+    "d": [
+     22,
+     12,
+     22
+    ],
+    "p": [
+     -83.5,
+     0,
+     18.75
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c399",
+    "name": "Sour Punch straws lemonade \u2014 single straw",
+    "d": [
+     10,
+     10,
+     140
+    ],
+    "p": [
+     -121.5,
+     0,
+     18.75
+    ]
+   }
+  ]
+ },
+ {
+  "dropped": 0,
+  "err": 1.2020048058028425,
+  "cost": 5.4300000000000015,
+  "scale": 0.8,
+  "parts": [
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     -36,
+     0,
+     -22
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     -36,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     -36,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     -22
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     0,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     36,
+     0,
+     -22
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     36,
+     0,
+     0
+    ]
+   },
+   {
+    "what": "body",
+    "item": "c314",
+    "name": "Almond Joy coconut almond \u2014 standard",
+    "d": [
+     36,
+     80,
+     22
+    ],
+    "p": [
+     36,
+     0,
+     22
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     66,
+     31,
+     8
+    ],
+    "p": [
+     0,
+     -15.5,
+     -37
+    ]
+   },
+   {
+    "what": "base ring",
+    "item": "c325",
+    "name": "Crunch milk chocolate \u2014 fun size",
+    "d": [
+     66,
+     31,
+     8
+    ],
+    "p": [
+     0,
+     15.5,
+     -37
+    ]
+   },
+   {
+    "what": "lid",
+    "item": "c441",
+    "name": "Haribo black licorice wheel \u2014 single wheel",
+    "d": [
+     45,
+     45,
+     10
+    ],
+    "p": [
+     0,
+     0,
+     38
+    ]
+   },
+   {
+    "what": "lid knob",
+    "item": "c456",
+    "name": "Gumballs yellow \u2014 single gumball",
+    "d": [
+     25,
+     25,
+     25
+    ],
+    "p": [
+     0,
+     0,
+     55.5
+    ]
+   },
+   {
+    "what": "spout base",
+    "item": "c333",
+    "name": "Hershey's Kisses milk chocolate \u2014 single wrapped",
+    "d": [
+     25,
+     24,
+     24
+    ],
+    "p": [
+     66.5,
+     0,
+     -6.600000000000001
+    ]
+   },
+   {
+    "what": "spout tip",
+    "item": "c147",
+    "name": "Smarties original \u2014 roll",
+    "d": [
+     44,
+     13,
+     13
+    ],
+    "p": [
+     101,
+     0,
+     -3
+    ]
+   },
+   {
+    "what": "handle top bar",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     127,
+     10,
+     10
+    ],
+    "p": [
+     -117.5,
+     0,
+     16.5
+    ]
+   },
+   {
+    "what": "handle upright",
+    "item": "c385",
+    "name": "Old-fashioned candy sticks lemon \u2014 single stick",
+    "d": [
+     10,
+     10,
+     127
+    ],
+    "p": [
+     -186,
+     0,
+     16.5
+    ]
+   }
+  ]
+ }
+]
