@@ -50,6 +50,7 @@ freely. Anything else: read it, use it, but check the notes column first.
 |---|---|---|
 | `browser.html`, `browser-engine.js`, `index.html`, `BROWSER_RULESETS.md`, `assets/` | Seth | Jaden's rating UI reads the Export file `browser-engine.js` produces. Fields it relies on are listed below. |
 | `run.py`, `RULESETS.md`, `experiment.html`, `inventory.csv` | Seth | The rating UI can also read `results.json` from `run.py`. |
+| `recog/` | Jaden | Recognizability loop: an Opus agent on manticore iterates (brief: `recog/PROGRAM.md`, log: `recog/PROGRESS.md`), blind Sonnet spot-checks, held-out validation in `recog/VALIDATION.log`. It may append candies to the catalog and add COORD(jaden) opt-in hooks per its brief. Stop it by creating `recog/STOP`. |
 | `blueprints.js` | Jaden | Per-family templates loaded over `grammars` by one COORD(jaden) line; see recognizability section. |
 | `rating/`, `ratings/`, `human-link.js`, `ads.js` | Jaden | Human rating UI, its server, the learned judge, the lab-side link module, and the collected votes. Do not rewrite, move or reformat. `ratings/votes.jsonl` and `ratings/pool.jsonl` are data: append-only, never regenerate. |
 | `coordination/jaden.md`, `coordination/seth.md` | each their own | |
