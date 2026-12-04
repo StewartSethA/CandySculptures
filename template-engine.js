@@ -102,17 +102,23 @@
   // Candies come in fixed sizes, so the plan's overall scale is free: each seed tries one of
   // SCALES (seed 0..4 greedy, later seeds also sample among the closest candies for variety).
   const SCALES = [1, .8, 1.25, 1.55, 1.9];
-  function assemble(plan, seed = 0, budget = 30) {
-    const scale = SCALES[seed % SCALES.length];
+  // T3: a genome = {scale, jit:{key:factor}, rank:{key:int}} fully determines an assembly (key = the part's
+  // [dims, shape, color], so mirrored parts share one entry and stay mirrored). assemble() returns the genome it
+  // used; mutate() perturbs one; passing it back reproduces the build, so evolution acts on the template instance.
+  function assemble(plan, seed = 0, budget = 30, genome = null) {
+    const scale = genome ? genome.scale : SCALES[seed % SCALES.length], used = { scale, jit: {}, rank: {} };
     const L = window.candyLab, inv = L.inventory, rand = rng(seed * 7919 + 17), groups = [], map = new Map(), same = new Map();
     let err = 0, dropped = 0, spent = 0;
     plan.parts.forEach((spec, i) => {
       const parentIdx = i === 0 ? -1 : map.get(spec.parent);
       if (i > 0 && parentIdx === undefined) { dropped++; return; }
-      const key = JSON.stringify([spec.dims, spec.shape, spec.color]);
+      const key = JSON.stringify([spec.dims, spec.shape, spec.color]), jf = genome ? (genome.jit[key] ?? 1) : 1;
+      if (jf !== 1) spec = { ...spec, dims: spec.dims.map(v => v * jf) };
+      used.jit[key] = jf;
       let list = candidates(inv, spec, budget - spent, scale);
       if (same.has(key)) list = [same.get(key), ...list];  // symmetric parts share a candy
-      else if (seed >= SCALES.length) { const top = list.slice(0, 8); const w = top.map(c => Math.exp(-(c.err - top[0].err) / .25)); let r = rand() * w.reduce((a, b) => a + b, 0); const k = w.findIndex(x => (r -= x) <= 0); list = [top[Math.max(0, k)], ...list]; }
+      else if (genome) { const k = Math.min(genome.rank[key] || 0, list.length - 1); used.rank[key] = k; if (k > 0) list = [list[k], ...list]; }
+      else if (seed >= SCALES.length) { const top = list.slice(0, 8); const w = top.map(c => Math.exp(-(c.err - top[0].err) / .25)); let r = rand() * w.reduce((a, b) => a + b, 0); const k = w.findIndex(x => (r -= x) <= 0); used.rank[key] = Math.max(0, k); list = [top[Math.max(0, k)], ...list]; }
       const order = axisOrder(spec);
       for (const c of list.filter(Boolean).slice(0, 10)) {
         if (c.N * c.item.unit_cost_usd > budget - spent) continue;
@@ -146,7 +152,7 @@
           axis: root ? g.axis : 2, sign: root ? g.sign : 1, contact: null });
       }
     }
-    return { parts, groups: groups.length, dropped, scale, err: groups.length ? err / groups.length : 9, cost: L.cost(parts, L.defaults.R) };
+    return { parts, genome: used, groups: groups.length, dropped, scale, err: groups.length ? err / groups.length : 9, cost: L.cost(parts, L.defaults.R) };
   }
   // Two front 3/4 views from above: the camera sits at -(sin az, cos az) horizontally, so az in
   // (pi, 2pi) sees the plan's front (+x). (Before iteration 4 the lab renderer painted far faces
@@ -167,12 +173,20 @@
       const sig = r.parts.map(p => p.item.id).join(",");
       if (seen.has(sig) || !r.parts.length) continue;
       seen.add(sig);
-      out.push({ family, parts: r.parts, failed: r.dropped, cost: r.cost, err: r.err, scale: r.scale,
+      out.push({ family, parts: r.parts, genome: r.genome, failed: r.dropped, cost: r.cost, err: r.err, scale: r.scale,
         minutes: 2 + 1.25 * (r.parts.length - 1) + .35 * r.parts.filter(p => p.axis === 2 && p.sign < 0).length });
       if (out.length === keep) break;
     }
     return out;
   }
-  window.templateEngine = { assemble, build, montage };
+  // Child genome: overall scale +-10% (kept in .7-2.1x), each distinct part size jittered up to 15% (cumulative
+  // .75-1.3x) with p .4, each candy swapped for another of its top 5 fits with p .2. Colours are never changed.
+  function mutate(g, r = Math.random) {
+    const c = { scale: Math.min(2.1, Math.max(.7, g.scale * (1 + (r() * .2 - .1)))), jit: { ...g.jit }, rank: { ...g.rank } };
+    for (const k of Object.keys(c.jit)) if (r() < .4) c.jit[k] = Math.min(1.3, Math.max(.75, c.jit[k] * (1 + (r() * .3 - .15))));
+    for (const k of Object.keys(c.jit)) if (r() < .2) c.rank[k] = Math.floor(r() * 5);
+    return c;
+  }
+  window.templateEngine = { assemble, build, montage, mutate };
   window.recogAssemble = window.templateEngine;  // alias for recog/author.py
 })();

@@ -69,7 +69,7 @@ Reorder only with a reason.
   Generate button runs), not a private call. Tests: no console errors on load; in a
   headless lab choose "teapot", generate, and the best candidate is the teapot; Sol
   numbers on both sets not below T0. After this the Pages site makes these objects.
-- [ ] **T3 evolution that keeps the object.** The lab evolves candidates over
+- [x] **T3 evolution that keeps the object.** (iteration 4 kept: genome + `mutate` in template-engine.js, `recog/evo_test.py`; Sol open 70% g0 -> 90% last gen, mismatch 1.11 -> 0.87, 39-48/48 distinct; colour mutation not done) The lab evolves candidates over
   generations. For template candidates the mutations act on the template instance:
   overall scale, per-part size jitter up to 15%, swapping a candy for another of its
   top-5 fits, mirrored parts stay mirrored, colours only within a small Lab distance.

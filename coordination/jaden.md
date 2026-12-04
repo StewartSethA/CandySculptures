@@ -78,6 +78,7 @@ Only Jaden and his agent edit this file. Rules are in `/AGENTS.md`.
   `recog/add_candies.py`. Default behaviour change: the lab's pool includes them (2026-12-03, recog iteration 5).
 - `browser-engine.js` `partMesh()`: new mesh `dome` (half ball, flat side down along the shortest axis),
   one line marked `COORD(jaden)`, used only by the new dome candies (2026-12-03, recog iteration 5).
+- `browser-engine.js` `generate()`: template candidates carry `genome`; with a template parent the child is built from `mutate(parent.genome)` (one COORD(jaden) line, 2026-12-03, recog iteration 4). Changes evolution of template families only.
 - `browser.html`, `index.html`: one `<script src="ads.js">` line at the end of each (2026-12-03).
 - `README.md`: added a "Human rating UI" section at the end (2026-12-03).
 - `.gitignore`: dropped `index.html` (now tracked on `main`), added `ratings/runs/`.
