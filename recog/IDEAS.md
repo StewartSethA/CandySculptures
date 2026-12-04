@@ -100,7 +100,7 @@ first, reuse them, and find out by running them what really works.
   judge. Print PASS or FAIL per step. This proves the loop closes without waiting for
   Jaden. Then tell him in PROGRESS.md and `coordination/jaden.md` exactly what to open
   and click, and restart the real server if its code changed (`bash /tmp/serve.sh`).
-- [ ] **H2 check the proxies against the votes.** For the votes that exist, how often
+- [~] **H2 (iteration 9 partial: `recog/h2_proxies.py`; judge 0.56 on 66 real votes = chance, lab score/CLIP not in pool so untestable; next: store them per candidate)** check the proxies against the votes.** For the votes that exist, how often
   does each proxy agree with the human pick: the lab's score, its CLIP recognizability,
   the learned judge (held-out folds)? Print a table with vote counts and intervals
   (`rating/judge.py` has most of this). With 66 votes the honest answer may be "cannot
